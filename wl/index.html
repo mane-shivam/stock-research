@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WL Desk</title>
-<meta name="claude:search" content="A private research desk page for an Indian equity watchlist. It shows the latest morning or evening brief with a date picker and newer/older buttons, plus tabs for surveillance status, an event log filterable by symbol and class, and open threads. Reads like a daily markets briefing or analyst note archive.">
+<meta name="claude:search" content="A private research desk page for an Indian equity watchlist. It shows the latest morning or evening brief with a date picker and newer/older buttons, plus tabs for surveillance status, an event log filterable by symbol and class, global market mood with a theme board of tailwinds and headwinds, and open threads. Reads like a daily markets briefing or analyst note archive.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600&display=swap" rel="stylesheet">
 <style>
@@ -51,6 +51,7 @@ a{color:var(--accent)}
   <a href="#brief" aria-current="page">Brief</a>
   <a href="#status">Status</a>
   <a href="#events">Events</a>
+  <a href="#global">Global and themes</a>
   <a href="#threads">Threads</a>
 </div></nav>
 
@@ -116,6 +117,28 @@ h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
   <div id="evlist"><p class="empty">No events logged yet.</p></div>
 </section>
 
+<style>
+.th{padding:12px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.th h3{font:600 1rem/1.25 var(--display);margin:0}
+.th p{margin:0;font-size:.92rem}
+.th .k{color:var(--muted)}
+#view-global h2.sec{margin-top:22px}
+#view-global h2.sec:first-child{margin-top:0}
+</style>
+<section class="view" id="view-global" hidden>
+  <h2 class="sec">Global mood</h2>
+  <p class="hint" id="moodline">No mood block recorded yet. The next run writes it.</p>
+  <div class="prose"><div class="tablebox" id="gauges"></div></div>
+  <h2 class="sec">Theme board</h2>
+  <p class="hint">Standing tailwinds and headwinds for watchlist names, each with its latest dated evidence. Briefs carry only the changes.</p>
+  <div class="bar"><label for="thstance">Show</label><select id="thstance"><option value="">All themes</option><option value="tailwind">Tailwinds</option><option value="headwind">Headwinds</option><option value="mixed">Mixed</option><option value="not assessed">Not assessed yet</option></select><label for="thsym">Symbol</label><input id="thsym" type="search" placeholder="e.g. HAL" autocomplete="off" size="10"></div>
+  <p class="hint" id="thcount"></p>
+  <div id="thlist"><p class="empty">No themes recorded yet.</p></div>
+  <h2 class="sec">Linked guidance</h2>
+  <p class="hint">What parents, customers, suppliers and global peers have said about the future that bears on watchlist names.</p>
+  <div id="lglist"><p class="empty">Nothing logged yet.</p></div>
+</section>
+
 <section class="view" id="view-threads" hidden>
   <article class="prose" id="threads"><p class="empty">No open threads yet.</p></article>
 </section>
@@ -149,7 +172,7 @@ h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
   function kind(mode, s){ var d = ymd(s); if (mode === "PM") return "evening"; if (mode === "AM") return d && d.getDay() === 6 ? "deep dive" : "morning"; return String(mode || "").toLowerCase(); }
 
   /* tabs */
-  var tabs = ["brief","status","events","threads"];
+  var tabs = ["brief","status","events","global","threads"];
   function show(){
     var h = (location.hash || "#brief").slice(1), t = tabs.indexOf(h) >= 0 ? h : "brief";
     tabs.forEach(function(x){
@@ -238,6 +261,63 @@ h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
     events.sort(function(a, b){ return String(b.date || "").localeCompare(String(a.date || "")) || (b._i - a._i); });
     if (!events.length) return;
     $("#evsym").addEventListener("input", drawEvents); $("#evclass").addEventListener("change", drawEvents); drawEvents();
+  });
+
+  /* global mood, theme board, linked guidance */
+  function line(k, v){ var p = el("p"); p.appendChild(el("span","k",k + ": ")); p.appendChild(document.createTextNode(v)); return p; }
+  function src(u){ if (!/^https:\/\//.test(u || "")) return null; var a = el("a","meta","Source"); a.href = u; a.rel = "noopener"; return a; }
+  getText("WL-Global.csv").then(function(t){
+    var r = rows(t); if (!r.length) return; var last = r[r.length - 1];
+    var cur = r.filter(function(x){ return x.date === last.date && x.run === last.run; });
+    var mood = cur.filter(function(x){ return String(x.gauge).toLowerCase() === "mood"; })[0];
+    $("#moodline").textContent = dm(last.date) + ", " + kind(last.run, last.date) + " run" + (mood ? ". " + mood.value + (mood.note ? ": " + mood.note : "") : ".");
+    var tb = el("table"), hr = el("tr"); ["Gauge","Level","Change","Note","As of"].forEach(function(h){ hr.appendChild(el("th", null, h)); }); tb.appendChild(hr);
+    cur.forEach(function(x){ if (x === mood) return; var tr = el("tr"); [x.gauge, x.value, x.change, x.note, x.source_date ? dm(x.source_date) + (x.source ? ", " + x.source : "") : (x.source || "")].forEach(function(v){ tr.appendChild(el("td", null, v || "")); }); tb.appendChild(tr); });
+    var box = $("#gauges"); box.textContent = ""; box.appendChild(tb);
+  });
+  var themes = [];
+  function drawThemes(){
+    var st = $("#thstance").value, s = $("#thsym").value.trim().toUpperCase(), box = $("#thlist");
+    var hit = themes.filter(function(x){ return (!st || String(x.stance).toLowerCase() === st) && (!s || String(x.wl_symbols).toUpperCase().split(/[;,\s]+/).some(function(y){ return y.indexOf(s) === 0; })); });
+    box.textContent = ""; $("#thcount").textContent = hit.length + " of " + themes.length + " themes";
+    if (!hit.length){ box.appendChild(el("p","empty","No themes match.")); return; }
+    hit.forEach(function(x){
+      var d = el("div","th"), h = el("div","evhead"), stance = String(x.stance || "not assessed").toLowerCase();
+      h.appendChild(el("span","pill " + ({tailwind:"positive", headwind:"negative", mixed:"neutral"}[stance] || ""), stance.charAt(0).toUpperCase() + stance.slice(1)));
+      if (+x.strength) h.appendChild(el("span","meta","Strength " + x.strength + " of 3"));
+      if (x.status && x.status !== "active") h.appendChild(el("span","meta",x.status));
+      if (x.updated) h.appendChild(el("span","meta","Updated " + dm(x.updated)));
+      d.appendChild(el("h3", null, x.theme || "")); d.appendChild(h);
+      if (x.evidence) d.appendChild(line("Evidence" + (x.evidence_date ? " (" + dm(x.evidence_date) + ")" : ""), x.evidence));
+      if (x.wl_symbols) d.appendChild(line("Names", String(x.wl_symbols).split(/\s*;\s*/).join(", ")));
+      if (x.exposure) d.appendChild(line("Exposure", x.exposure));
+      if (x.flips_if) d.appendChild(line("Flips if", x.flips_if));
+      if (x.indicators) d.appendChild(line("Watch", x.indicators));
+      var a = src(x.source_url); if (a) d.appendChild(a);
+      box.appendChild(d);
+    });
+  }
+  getText("WL-Themes.csv").then(function(t){
+    themes = rows(t); if (!themes.length) return;
+    var ord = {active:0, fading:1, closed:2};
+    themes.forEach(function(x, i){ x._i = i; });
+    themes.sort(function(a, b){ return ((ord[a.status] || 0) - (ord[b.status] || 0)) || ((+b.strength || 0) - (+a.strength || 0)) || String(b.evidence_date || "").localeCompare(String(a.evidence_date || "")) || (a._i - b._i); });
+    $("#thstance").addEventListener("change", drawThemes); $("#thsym").addEventListener("input", drawThemes); drawThemes();
+  });
+  getText("WL-LinkedGuidance.csv").then(function(t){
+    var r = rows(t); if (!r.length) return;
+    r.sort(function(a, b){ return String(b.date || "").localeCompare(String(a.date || "")); });
+    var box = $("#lglist"); box.textContent = "";
+    r.slice(0, 150).forEach(function(x){
+      var d = el("div","th"), h = el("div","evhead");
+      h.appendChild(el("span","meta",dm(x.date))); if (x.relation) h.appendChild(el("span","meta",x.relation)); if (x.status) h.appendChild(el("span","pill",x.status));
+      d.appendChild(el("h3", null, x.entity || "")); d.appendChild(h);
+      d.appendChild(el("p", null, [x.metric, x.target].filter(Boolean).join(": ") + (x.previous ? " (before: " + x.previous + ")" : "") + (x.by_when ? ", by " + x.by_when : "")));
+      if (x.read_across) d.appendChild(line("For " + String(x.wl_symbols || "").split(/\s*;\s*/).join(", "), x.read_across));
+      if (x.speaker || x.venue) d.appendChild(el("div","meta",[x.speaker, x.venue].filter(Boolean).join(", ")));
+      var a = src(x.source_url); if (a) d.appendChild(a);
+      box.appendChild(d);
+    });
   });
 
   /* threads */
