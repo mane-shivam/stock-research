@@ -1,0 +1,165 @@
+symbol,tier,thesis_status,broker_trend_30d,last_broker_action,next_catalyst,open_risks,ecosystem_signal,updated
+BSE,2,"Draft 19 Dec; intact; Call 2026-12-17: Case stronger, Medium","n=14: up 10, down 1",2026-12-21 Chola Securities pick_list Buy on dips TP n/a,2026-12-22 SEBI board (T08); 1 Jan new charges (T48),T08; T09; T10; T48; rumour: Budget 2027 may scrap LTCG tax on listed,"US10y 4.98%, DXY ~106, BoJ 1.5% (multiple cap)",2026-12-21
+NSE,2,not written,"n=2: up 2, down 0",2026-12-17 Morgan Stanley target_up Overweight TP 2785,"2026-12-21 Anchor 50% (90-day) lock-in expiry, 19 mn shares (0.8%); BS/Nuvama lab",T08; T10; T11,"US10y 4.98%, DXY ~106, BoJ 1.5% (multiple cap)",2026-12-19
+MCX,2,not written,none logged,none logged,2026-12-21 Amin Family Office virtual investor meeting (Tapetide AI digest; BSE f,T08,none this week,2026-12-19
+CDSL,2,not written,none logged,none logged,"2026-12-22 SEBI board meeting: FPI disclosure easing, SME IPO reforms, IPO fund-u",T08; rumour: Budget 2027 may scrap LTCG tax on listed,none this week,2026-12-19
+NSDL,2,not written,none logged,none logged,"2026-12-22 SEBI board meeting: FPI disclosure easing, SME IPO reforms, IPO fund-u",T08; T53,none this week,2026-12-19
+KFINTECH,2,not written,none logged,none logged,"2027-02-01 Union Budget 2027: LTCG-scrap / options-STT report (FE, unnamed source",rumour: Budget 2027 may scrap LTCG tax on listed,none this week,2026-12-19
+CRISIL,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+GROWW,2,not written,"n=1: up 0, down 0",2026-12-16 Jefferies pick_list n/a TP n/a,2026-12-29 NSE circular with F&O lot sizes for new stocks,T10; T30; rumour: Budget 2027 may scrap LTCG tax on listed,none this week,2026-12-19
+ANANDRATHI,2,not written,none logged,none logged,2027-04-08 SEBI common advertisement code takes effect,T43,none this week,2026-12-19
+NUVAMA,2,not written,none logged,none logged,"2026-12-22 SEBI board meeting: FPI disclosure easing, SME IPO reforms, IPO fund-u",T10; rumour: Budget 2027 may scrap LTCG tax on listed,none this week,2026-12-19
+MOTILALOFS,2,not written,none logged,none logged,2026-12-19 Suresh Shukla WTD from 19 Dec (Ajay Menon exits close 18 Dec),T10; rumour: Budget 2027 may scrap LTCG tax on listed,none this week,2026-12-19
+HDFCBANK,2,not written,"n=5: up 1, down 0",2026-12-17 Motilal Oswal pick_list n/a TP n/a,2026-12-29 Comments close on RBI draft rules for disclosure of loan interest rate,none open,"US10y 4.98%, DXY ~106, BoJ 1.5% (multiple cap)",2026-12-19
+ICICIBANK,2,not written,"n=2: up 0, down 0",2026-12-17 Motilal Oswal pick_list n/a TP n/a,2026-12-29 Comments close on RBI draft rules for disclosure of loan interest rate,none open,"US10y 4.98%, DXY ~106, BoJ 1.5% (multiple cap)",2026-12-19
+AXISBANK,2,not written,"n=4: up 0, down 1",2026-12-18 ICICI Direct pick_list n/a TP 1725,2026-12-29 Comments close on RBI draft rules for disclosure of loan interest rate,none open,"US10y 4.98%, DXY ~106, BoJ 1.5% (multiple cap)",2026-12-19
+KOTAKBANK,2,not written,"n=2: up 1, down 0",2026-12-17 Motilal Oswal pick_list n/a TP n/a,"Shareholder approval for Rs 50,000 cr FY28 bond enabling; IndusInd stake build (T49)",T49,"US10y 4.98%, DXY ~106, BoJ 1.5% (multiple cap)",2026-12-19 PM
+INDUSINDBK,2,Draft 19 Dec; intact,"n=6: up 0, down 1",2026-12-16 Bernstein downgrade Market-Perform TP n/a,2027-12-18 RBI approval for Kotak to acquire up to 9.99% of IndusInd lapses if un,T49; T53,none this week,2026-12-19
+SBIN,2,Draft 19 Dec; intact,"n=3: up 0, down 0",2026-12-18 Citi reiterate Buy TP 1300,2026-12-21 Parliament winter session opens; Banking Corporate Governance Reforms ,T52 (bill may go to standing committee - rumour); T62 pension ruling,"US10y 4.98%, DXY ~106, BoJ 1.5% (multiple cap); PSB foreign-cap bill (T52)",2026-12-21
+BANKBARODA,2,not written,"n=1: up 0, down 0",2026-12-17 ICICI Securities pick_list n/a TP 375,Parliament session ends 30 Dec (T52),T52; T62 pension ruling,PSB foreign-cap bill (T52),2026-12-21
+MAHABANK,2,not written,"n=0: up 0, down 0",none logged,2026-12-21 Parliament winter session opens; Banking Corporate Governance Reforms ,T52; T59 cyber fraud (no material impact per bank); T62 pension ruling,PSB foreign-cap bill (T52),2026-12-21
+BAJFINANCE,2,not written,none logged,none logged,2026-12-29 Comments close on RBI draft rules for disclosure of loan interest rate,none open,"US10y 4.98%, DXY ~106, BoJ 1.5% (multiple cap)",2026-12-19
+POONAWALLA,2,"not written; Call 2026-12-04: No change, Medium","n=1: up 1, down 0",2026-12-17 Jefferies target_up Buy TP 620,2026-12-29 Comments close on RBI draft rules for disclosure of loan interest rate,T05,none this week,2026-12-19
+SGFIN,2,not written,none logged,none logged,2026-12-29 Comments close on RBI draft rules for disclosure of loan interest rate,none open,none this week,2026-12-19
+PAYTM,2,not written,none logged,none logged,2026-12-31 NPCI 30% UPI market-share cap deadline,T07; T20,none this week,2026-12-19
+POLICYBZR,H,Draft (owner to confirm); intact,none logged,none logged,2026-12-31 IRDAI expert committee report due (commission caps),T06; T38; rumour: IRDAI may dilute proposed distribution r,none this week,2026-12-19
+MEDIASSIST,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+COFORGE,2,not written,"n=3: up 1, down 1",2026-12-18 Nomura pick_list n/a TP n/a,none in calendar (Q3 dates not yet filed),none open,Rupee 92.35 supportive; Accenture targets trimmed on FX,2026-12-19
+PERSISTENT,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,Rupee 92.35 supportive; Accenture targets trimmed on FX,2026-12-19
+RATEGAIN,2,"not written; Call 2026-12-07: No change, High",none logged,none logged,none in calendar (Q3 dates not yet filed),T26,Accenture targets trimmed on FX,2026-12-19
+INDGN,2,not written,none logged,none logged,2026-12-21 Investor 1x1s: Axis Mutual Fund and Wasatch Global Advisors (virtual),none open,Accenture targets trimmed on FX,2026-12-19
+IKS,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,Accenture targets trimmed on FX,2026-12-19
+EMUDHRA,2,not written,none logged,none logged,FY27 guide Rs 800 cr revenue / Rs 125 cr PAT (cut 7 Dec),none open,none this week,2026-12-19 PM
+IVALUE,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+GVT&D,2,not written,"n=1: up 0, down 0",2026-12-16 Jefferies pick_list Buy TP n/a,"2026-12-21 BSE index reconstitution effective: MCX, LAURUSLABS into BSE 100 + Sen",none open,"US AI trade held 18 Dec (S&P +1.46%, Nvidia +2.5%); Micron -6.2% contained; LME copper +3%, zinc +3.4% (input cost)",2026-12-19
+POWERINDIA,2,not written,"n=2: up 0, down 0",2026-12-16 Jefferies pick_list Buy TP n/a,none in calendar (Q3 dates not yet filed),none open,"US AI trade held 18 Dec (S&P +1.46%, Nvidia +2.5%); Micron -6.2% contained; Hitachi Ltd +1.6% (18 Dec); LME copper +3%, zinc +3.4% (input cost)",2026-12-19
+CGPOWER,2,not written,"n=1: up 0, down 0",2026-12-16 Jefferies pick_list Buy TP n/a,none in calendar (Q3 dates not yet filed),none open,"US AI trade held 18 Dec (S&P +1.46%, Nvidia +2.5%); Micron -6.2% contained; LME copper +3%, zinc +3.4% (input cost)",2026-12-19
+TARIL,2,not written,"n=0: up 0, down 0",none logged,none in calendar (Q3 dates not yet filed),T64 late SMP-resignation disclosure; NSE clarification on Q2 results,"LME copper +3%, zinc +3.4% (input cost)",2026-12-21
+TDPOWERSYS,2,not written,"n=1: up 0, down 0",2026-12-16 Ventura reiterate n/a TP n/a,2026-12-29 NSE circular with F&O lot sizes for new stocks,T30,none this week,2026-12-19
+CUMMINSIND,2,not written,none logged,none logged,"2026-12-21 BSE index reconstitution effective: MCX, LAURUSLABS into BSE 100 + Sen",none open,"US AI trade held 18 Dec (S&P +1.46%, Nvidia +2.5%); Micron -6.2% contained",2026-12-19
+QPOWER,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,"US AI trade held 18 Dec (S&P +1.46%, Nvidia +2.5%); Micron -6.2% contained; LME copper +3%, zinc +3.4% (input cost)",2026-12-19
+SKIPPER,2,"not written; Rs 1,520 cr orders, book >Rs 12,000 cr (21 Dec)","n=0: up 0, down 0",none logged,2026-12-31 Sansha Fastener completion,none open,Transmission buildout 47% of target (21 Dec AM); copper +1.1%,2026-12-21
+DIACABS,2,"not written; Call 2026-12-18: Case stronger, Medium",none logged,none logged,none in calendar (Q3 dates not yet filed),none open,"US AI trade held 18 Dec (S&P +1.46%, Nvidia +2.5%); Micron -6.2% contained; LME copper +3%, zinc +3.4% (input cost)",2026-12-19
+OSWALPUMPS,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+SBCL,2,not written,none logged,none logged,2026-12-24 Bonus 2:1 record date,none open,none this week,2026-12-19
+HEGAM,2,not written,none logged,none logged,2026-12-21 One-to-one with Baroda BNP Paribas MF (virtual),none open,none this week,2026-12-19
+PTC,2,not written,none logged,none logged,2027-01-14 Postal ballot e-voting closes 17:00 (PGCIL nominee director Amol Taori,none open,none this week,2026-12-19
+CLEANMAX,2,not written,none logged,none logged,2027-02-28 Promoter lock-in ends (Feb 2027; 20% to Feb 2029) per map build; exact,none open,none this week,2026-12-19
+HAL,H,"Draft (owner to confirm); intact; KPI 2 progress reported, unconfirmed","n=11: up 2, down 0",2026-12-21 Elara Securities estimate_change n/a TP n/a,"HTT-40 induction 22 Dec; first five Tejas Mk1A due by 31 Dec (reported, T12); PhillipCapital meet 28 Dec",T12; T25; rumour: IAF cleared HAL/CEMILAC to supply Tejas ; rumour: Govt weighing ~$3.6 bn incentive for air,"Defence index record 21 Dec; supplementary demands +Rs 13,674 cr defence",2026-12-21
+DATAPATTNS,2,not written,"n=1: up 0, down 0",2026-12-15 Jefferies reiterate Buy TP 5545,none in calendar (Q3 dates not yet filed),none open,"Rheinmetall orders, stock -1.3% (neutral)",2026-12-19
+APOLLO,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),T55,"Rheinmetall orders, stock -1.3% (neutral)",2026-12-19
+ASTRAMICRO,2,not written,"n=1: up 1, down 0",2026-12-15 Jefferies target_up n/a TP 2075,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+ZENTEC,2,not written,"n=4: up 2, down 0",2026-12-18 ICICI Direct pick_list n/a TP 2300,Traana close 15 Jan; Dashagriv tranche 1 by 2 Feb,"T56 (ARI DGMA debarment, unconfirmed)","Rheinmetall orders, stock -1.3% (neutral)",2026-12-19 PM
+SIGMAADV,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),T58,US Sec 232 aircraft-parts relief (T58),2026-12-19
+AXISCADES,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+GRSE,2,"not written; L1 Rs 1,028.8 cr Coast Guard boats (21 Dec, T65)","n=0: up 0, down 0",none logged,Contract signing (T65),T65,Defence index record; Scorpene MDL lead (unconfirmed),2026-12-21
+CENTUM,2,"not written; Call 2026-12-07: Case stronger, Low",none logged,none logged,none in calendar (Q3 dates not yet filed),T18,none this week,2026-12-19
+AZAD,2,"not written; GE Vernova LTSA extended to 2032 (+Rs 1,481 cr) 21 Dec","n=1: up 1, down 0",2026-12-21 Motilal Oswal initiate Buy TP 3600,Investor meeting 23 Dec (Hyderabad),T15; T58,GE Vernova (customer) LTSA amendment,2026-12-21
+MTARTECH,2,not written,"n=1: up 0, down 0",2026-12-16 Motilal Oswal pick_list n/a TP n/a,none in calendar (Q3 dates not yet filed),T34,"US AI trade held 18 Dec (S&P +1.46%, Nvidia +2.5%); Micron -6.2% contained; Bloom >70% of FY26 revenue (ICRA); no Bloom news 18 Dec",2026-12-19
+PTCIL,2,not written; HAL titanium bar/billet order (value n/d) 21 Dec,"n=0: up 0, down 0",none logged,none in calendar (Q3 dates not yet filed),T29; T32; T58,HAL as customer; Tejas ramp reports,2026-12-21
+UNIMECH,2,not written,"n=2: up 2, down 0",2026-12-17 Nuvama initiate Buy TP 2282,none in calendar (Q3 dates not yet filed),T58,US Sec 232 aircraft-parts relief (T58),2026-12-19
+M&M,2,not written,"n=2: up 0, down 0",2026-12-16 Jefferies pick_list n/a TP n/a,2027-01-11 Beacon flagship electric SUV unveil,none open,none this week,2026-12-19
+TVSMOTOR,2,Draft 19 Dec; intact,"n=3: up 0, down 1",2026-12-16 Kotak Institutional Equities downgrade Reduce TP 4600,2026-12-31 Times Cricket (RCB) Rs 500 cr investment completion; STPL sale to TVS ,T46; T61 (SC verdict reserved in chairman emeritus idol FIR case),"Vahan Nov e2W: TVS 26.2%, Ather 14.7%, Greaves 5.7%",2026-12-20 AM
+ATHERENERG,2,not written,"n=1: up 1, down 0",2026-12-17 JPMorgan target_up Overweight TP 2510,2027-02-09 MSCI Feb-2027 review announcement (after hours; effective 1 Mar); JM F,none open,"Vahan Nov e2W: TVS 26.2%, Ather 14.7%, Greaves 5.7%",2026-12-19
+BOSCHLTD,2,not written,none logged,none logged,2026-12-23 Split Rs 10 -> Rs 2: ex-date and record date (NSE Corporate_action RSS,none open,none this week,2026-12-19
+MOTHERSON,2,"Draft 19 Dec; intact; Call 2026-12-14: Case stronger, Medium (G15)","n=1: up 0, down 0",2026-12-17 CLSA reiterate Outperform TP 217,2026-12-21 Citadel one-on-one 11:30-12:00 (virtual),T41,"Europe auto sentiment soft (Stellantis cut, unverified)",2026-12-19
+TIINDIA,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+ENDURANCE,2,not written,"n=0: up 0, down 0",none logged,none in calendar (Q3 dates not yet filed),T63 Group CFO exit 28 Feb 2027,"Europe auto sentiment soft (Stellantis cut, unverified)",2026-12-21
+CRAFTSMAN,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,"Europe auto sentiment soft (Stellantis cut, unverified)",2026-12-19
+BALKRISIND,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,Brent $90 (input cost),2026-12-19
+GREAVESCOT,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,"Vahan Nov e2W: TVS 26.2%, Ather 14.7%, Greaves 5.7%",2026-12-19
+SONACOMS,2,"not written; Call 2026-12-14: Case stronger, Medium (G15)","n=2: up 0, down 0",2026-12-16 Nomura pick_list Buy TP n/a,none in calendar (Q3 dates not yet filed),none open,"Europe auto sentiment soft (Stellantis cut, unverified)",2026-12-19
+UNOMINDA,2,not written,none logged,none logged,2027-02-09 MSCI Feb-2027 review announcement (after hours; effective 1 Mar); JM F,none open,none this week,2026-12-19
+MINDACORP,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+PRICOLLTD,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),T22,none this week,2026-12-19
+SJS,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+SANSERA,2,not written,"n=1: up 0, down 0",2026-12-16 Nomura pick_list Buy TP n/a,2026-12-21 Goldman Sachs group meeting 14:30 (virtual),T42,"Europe auto sentiment soft (Stellantis cut, unverified)",2026-12-19
+HAPPYFORGE,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+RKFORGE,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+NELCAST,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+MENONBE,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+MANINDS,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+VENUSPIPES,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+RATNAVEER,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+SUNPHARMA,2,not written,"n=2: up 1, down 0","2026-12-20 Citi Buy TP 2,280; HDFC Sec Buy TP 2,160 (per BS)",none in calendar (Q3 dates not yet filed),none open,"Novo CagriSema approved, $299 cash price (neutral)",2026-12-20 PM
+MANKIND,2,not written,"n=1: up 0, down 0",2026-12-17 ICICI Securities pick_list n/a TP 3450,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+GLENMARK,2,not written,none logged,none logged,2027-02-09 MSCI Feb-2027 review announcement (after hours; effective 1 Mar); JM F,none open,"Novo CagriSema approved, $299 cash price (neutral)",2026-12-19
+BIOCON,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,"Novo CagriSema approved, $299 cash price (neutral)",2026-12-19
+WOCKPHARMA,2,"not written; Call 2026-12-07: No change, Low",none logged,none logged,2026-12-29 NSE circular with F&O lot sizes for new stocks,T02; T30,none this week,2026-12-19
+CAPLIPOINT,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+AKUMS,2,not written,none logged,none logged,Baddi Plant-II ramp to 700 crore units by end Q2 FY28,none open,none this week,2026-12-19 PM
+ENTERO,2,not written,none logged,none logged,2027-03-31 GenWorks Health Rs 20 cr investment completion,T26,none this week,2026-12-19
+RUBICON,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+JUBLPHARMA,2,not written,none logged,none logged,2027-02-01 Marcel Velterop joins as Jubilant Biosys CEO,none open,none this week,2026-12-19
+DIVISLAB,2,not written,"n=1: up 1, down 0",2026-12-16 Goldman Sachs target_up Buy TP n/a,"2026-12-21 BSE index reconstitution effective: MCX, LAURUSLABS into BSE 100 + Sen",T54,"BIOSECURE OMB list pending (T54); Novo CagriSema approved, $299 cash price (neutral)",2026-12-19
+LAURUSLABS,2,not written,none logged,none logged,"2026-12-21 BSE index reconstitution effective: MCX, LAURUSLABS into BSE 100 + Sen",T54,"BIOSECURE OMB list pending (T54); Novo CagriSema approved, $299 cash price (neutral)",2026-12-19
+SYNGENE,2,not written,"n=1: up 1, down 0",2026-12-16 Goldman Sachs target_up Buy TP n/a,2026-12-31 BIOSECURE: check whether OMB published the companies-of-concern list (,T54,BIOSECURE OMB list pending (T54),2026-12-19
+SAILIFE,2,not written,none logged,none logged,2026-12-31 BIOSECURE: check whether OMB published the companies-of-concern list (,T54,BIOSECURE OMB list pending (T54),2026-12-19
+NEULANDLAB,2,not written,"n=1: up 1, down 0",2026-12-16 Goldman Sachs target_up Buy TP n/a,"2026-12-22 360 One roadshow, Hyderabad",T54,BIOSECURE OMB list pending (T54),2026-12-19
+COHANCE,2,not written,"n=1: up 1, down 0",2026-12-16 Goldman Sachs target_up Buy TP n/a,2026-12-31 BIOSECURE: check whether OMB published the companies-of-concern list (,T50; T54,BIOSECURE OMB list pending (T54),2026-12-19
+SUVEN,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+AARTIPHARM,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),T53,none this week,2026-12-19
+SYMBIOTEC,2,not written,none logged,none logged,"2027-02-28 Pre-IPO non-promoter 6-month lock-in expiry, size n/f (computed from a",none open,none this week,2026-12-19
+SUDEEPPHRM,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+SOLARA,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),T57,none this week,2026-12-19
+INDSWFTLAB,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+BAJAJHCARE,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+SHILPAMED,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+AARTIIND,2,not written,"n=1: up 0, down 0",2026-12-16 PL Capital sector_note n/a TP n/a,none in calendar (Q3 dates not yet filed),none open,Brent $90 (input cost),2026-12-19
+NAVINFLUOR,2,not written,"n=1: up 0, down 0",2026-12-16 PL Capital sector_note n/a TP n/a,2027-01-15 Postal ballot result on 1:2 share split,none open,Brent $90 (input cost),2026-12-19
+FLUOROCHEM,2,not written,"n=2: up 0, down 0",2026-12-18 ICICI Direct pick_list n/a TP 6790,none in calendar (Q3 dates not yet filed),none open,Brent $90 (input cost),2026-12-19
+ACUTAAS,2,not written,"n=1: up 0, down 0",2026-12-16 PL Capital sector_note n/a TP n/a,"2026-12-21 Group investor/analyst meet and plant visit, Sachin (also 23 Dec)",none open,none this week,2026-12-19
+PRIVISCL,2,not written,"n=1: up 0, down 0",2026-12-16 PL Capital sector_note n/a TP n/a,2027-01-14 NCLT Mumbai hearing on amalgamation of Privi Fine Sciences and Privi B,none open,none this week,2026-12-19
+NEOGEN,2,not written,"n=1: up 0, down 0",2026-12-16 PL Capital sector_note n/a TP n/a,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+PIIND,2,not written,"n=4: up 0, down 2",2026-12-16 PL Capital sector_note n/a TP n/a,none in calendar (Q3 dates not yet filed),T35,none this week,2026-12-19
+AETHER,2,not written,"n=1: up 0, down 0",2026-12-16 PL Capital sector_note n/a TP n/a,"2026-12-22 Investor meets: HDFC MF, Marcellus (22 Dec); Trust MF (23 Dec); Avendu",none open,none this week,2026-12-19
+APOLLOHOSP,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+MAXHEALTH,2,not written,"n=2: up 0, down 0",2026-12-16 Jefferies pick_list n/a TP n/a,2027-01-21 NCLT Cuttack hearing on petitions against subsidiary Kalinga Hospital,none open,none this week,2026-12-19
+NEPHROPLUS,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+SMT,2,not written,none logged,none logged,2026-12-24 One-on-one with InCred,none open,none this week,2026-12-19
+SWIGGY,2,not written,"n=3: up 0, down 0",2026-12-14 Emkay Global reiterate Buy TP 310,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+URBANCO,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+CARTRADE,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+BLACKBUCK,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),T28,none this week,2026-12-19
+SHADOWFAX,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+SAREGAMA,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+PWL,2,not written,1 positive (SBI Sec),2026-12-20 SBI Securities Buy TP 167,College Vidya 30% done 19 Dec; further tranches FY29-FY32,none open,none this week,2026-12-20 PM
+BHARTIARTL,2,not written,"n=4: up 0, down 0",2026-12-17 CLSA reiterate Outperform TP n/a,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+TATACOMM,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+TATACONSUM,2,not written,"n=1: up 0, down 0",2026-12-18 Systematix reiterate Buy TP 1265,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+PIDILITIND,2,not written,"n=2: up 0, down 0",2026-12-17 ICICI Securities pick_list n/a TP 1990,2026-12-28 Balyasny AM virtual meet 10:00-11:00,none open,Brent $90 (input cost),2026-12-19
+MILKYMIST,2,not written,none logged,none logged,"2027-02-14 Pre-IPO non-promoter 6-month lock-in expiry, size n/f (computed from a",none open,none this week,2026-12-19
+PARAGMILK,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+LENSKART,2,not written,none logged,none logged,2026-12-29 NSE circular with F&O lot sizes for new stocks,T30,none this week,2026-12-19
+RENTOMOJO,2,not written,"n=1: up 1, down 0",2026-12-14 Motilal Oswal initiate Buy TP 750,"2027-03-15 Pre-IPO non-promoter 6-month lock-in expiry, size n/f (computed from a",T11,none this week,2026-12-19
+CHALET,2,not written,"n=1: up 1, down 0",2026-12-17 Nomura upgrade Buy TP 1100,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+EIHOTEL,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+ADVENTHTL,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+SENCO,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,"Gold -1.3% to $3,648 (2nd weekly fall)",2026-12-19
+IGIL,2,not written,none logged,none logged,Q3 FY27 results (date n/a); FY27 guidance raised 20 Dec (figure n/a),none open,"Gold -1.3% to $3,648 (2nd weekly fall)",2026-12-20 PM
+DIXON,2,not written,"n=2: up 0, down 0",2026-12-17 Emkay Global meet_takeaway Buy TP n/a,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+AMBER,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+KRN,2,not written,none logged,none logged,2026-12-23 Investor meet (MOSL),none open,none this week,2026-12-19
+SHAILY,2,not written,"n=1: up 0, down 0",2026-12-17 Motilal Oswal reiterate Buy TP 4074,none in calendar (Q3 dates not yet filed),none open,"Novo CagriSema approved, $299 cash price (neutral)",2026-12-19
+AEROFLEX,2,not written,none logged,none logged,"2026-12-23 Board meeting 11:30: preferential fund raise (amount not stated), capa",none open,none this week,2026-12-19
+ACE,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+JYOTICNC,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+MACPOWER,2,not written,none logged,none logged,2026-12-21 Investor meet: Kriis (virtual); Trust MF 22 Dec,none open,none this week,2026-12-19
+INOXINDIA,2,not written,none logged,none logged,2026-12-21 One-on-one with Goldman Sachs Research (virtual),none open,none this week,2026-12-19
+ZETWERK,2,not written,none logged,none logged,"2027-01-18 Anchor 50% (90-day) lock-in expiry, approx 74.5 mn shares (4.4%), size",T11,none this week,2026-12-19
+RAYMOND,2,not written,none logged,none logged,none in calendar (Q3 dates not yet filed),none open,none this week,2026-12-19
+PGIL,2,"not written; Call 2026-12-14: Case stronger, Medium (G15)","n=1: up 0, down 0",2026-12-15 ICICI Securities pick_list n/a TP n/a,2026-12-31 RoSCTL scheme expiry (extension reported),T17; rumour: Government to extend RoSCTL export rebat,17% US tariff can only fall (Goyal 18 Dec); Nike -6.6%,2026-12-19
+KPRMILL,2,"not written; Call 2026-12-14: Case stronger, Medium (G15)","n=1: up 0, down 0",2026-12-15 ICICI Securities pick_list n/a TP n/a,2026-12-31 RoSCTL scheme expiry (extension reported),T17; rumour: Government to extend RoSCTL export rebat,17% US tariff can only fall (Goyal 18 Dec); Nike -6.6%,2026-12-19
+ICIL,2,"not written; Call 2026-12-14: Case stronger, Medium (G15)","n=1: up 0, down 0",2026-12-15 ICICI Securities pick_list n/a TP n/a,2026-12-31 RoSCTL scheme expiry (extension reported),T17; rumour: Government to extend RoSCTL export rebat,17% US tariff can only fall (Goyal 18 Dec); Nike -6.6%,2026-12-19
+ADANIENT,2,not written,"n=0: up 0, down 0",none logged,none in calendar (Q3 dates not yet filed),T27 (GQG exit 2.27-3.15% sold 21 Dec); T51; rumour (Gangwal) denied 21 Dec,GQG Dec Adani disposals >$2 bn; APSEZ 2.77% residual,2026-12-21
+ADANIPORTS,2,not written,"n=1: up 0, down 0",2026-12-15 Macquarie pick_list n/a TP n/a,none in calendar (Q3 dates not yet filed),T27 (GQG residual 2.77%),none this week,2026-12-21
+INDIGO,2,not written,none logged,none logged,2027-01-28 Supreme Court next hearing on the Air India crash investigation (secto,T47; T51; rumour: Adani Group in exploratory talks with In,CFM LEAP deal approved 19 Dec (510 jets); Brent $90; Gulf ship strikes; slot proposal (T51),2026-12-20 AM
+POLYMED,2,not written (added 20 Dec),none logged,none logged,Q3 FY27 results (date n/a),baseline pending (flags file Mon 21 Dec),none logged,2026-12-20 PM
+VINYAS,2,not written (added 20 Dec),none logged,none logged,Q3 FY27 results (date n/a),baseline pending (flags file Mon 21 Dec),none logged,2026-12-20 PM
+SGRL,2,not written (added 20 Dec),none logged,none logged,Q3 FY27 results (date n/a),baseline pending (flags file Mon 21 Dec),none logged,2026-12-20 PM
+AARTIDRUGS,2,not written (added 20 Dec),none logged,none logged,Q3 FY27 results (date n/a),baseline pending (flags file Mon 21 Dec),none logged,2026-12-20 PM
+DEEPAKNTR,2,not written (added 20 Dec),none logged,none logged,Q3 FY27 results (date n/a),baseline pending (flags file Mon 21 Dec),none logged,2026-12-20 PM
+CARBORUNIV,2,not written (added 20 Dec),none logged,none logged,Q3 FY27 results (date n/a),baseline pending (flags file Mon 21 Dec),10 Dec Infineon partnership + acquisition filings (unread); $141 mn SiC wafer plant,2026-12-20 PM
+WINDLAS,2,not written (added 20 Dec),none logged,none logged,Q3 FY27 results (date n/a),baseline pending (flags file Mon 21 Dec),none logged,2026-12-20 PM
+GLAND,2,not written (added 20 Dec),none logged,none logged,Q3 FY27 results (date n/a),baseline pending (flags file Mon 21 Dec),"USFDA VAI for Dundigal formulation site (EIR, 19 Dec)",2026-12-20 PM
+BLUEJET,2,not written (added 20 Dec),none logged,none logged,Q3 FY27 results (date n/a),baseline pending (flags file Mon 21 Dec),none logged,2026-12-20 PM

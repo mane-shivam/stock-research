@@ -1,0 +1,169 @@
+# WL theses
+
+One entry per WL name, H names first. Each entry: why it is on the list, the 3-5 KPIs that prove it, what strengthens it, what breaks it, linked entities (see WL-Ecosystem.csv), open threads, last checked. Entries marked **Draft** were written by the desk from the state files and await the owner's corrections; runs test every item on these names against the KPIs and breakers. Facts carry the date and source they came from; nothing here is a recommendation.
+
+Format for new entries (built on Saturdays, H names and names with three or more Thesis/Estimates items in a week first):
+
+```
+## SYMBOL | tier | status (Draft / Confirmed by owner) | last checked YYYY-MM-DD
+Why on the list:
+KPIs:
+Strengthens:
+Breaks:
+Linked entities:
+Open threads:
+```
+
+## HAL | H | Draft (17 Dec 2026, awaiting owner) | last checked 2026-12-21 PM
+
+Why on the list (desk draft, to correct): India's main military aircraft and helicopter maker with a large, government-funded order book; earnings visibility comes from executing that book as supply constraints ease.
+
+KPIs:
+1. Order inflow and order book. Rs 2,58,942 cr in Sep 2025 (CARE Mar-26, dossier); new contracts such as the Rs 650 cr Coast Guard EO/IR deal (9 Dec 2026).
+2. Tejas Mk1A deliveries against the reported commitment of 16-18 jets by 31 Mar 2027 (T12, unnamed officials).
+3. Engine supply: GE F404/F414 for Tejas (shortfall delayed deliveries, dossier) and Honeywell TPE331 for the HTT-40 trainer (event log 16 Dec 2026).
+4. Execution and margins: quarterly revenue growth and EBITDA margin (from results).
+5. Government holding: 71.64% (Sep-26 SHP); any OFS or stake sale.
+
+Strengthens: large DAC approvals or signed contracts (LCA Mk1A follow-on, helicopters, engines, AMCA; T25 consortium news), faster engine deliveries, export orders, margin gains.
+
+Breaks: sustained engine shortfall or penalties for late Tejas deliveries, order cancellations or diversion of programmes to private rivals, a government OFS that adds large supply, governance issues (exchange fines over unfilled independent-director seats noted by CARE Mar-26).
+
+Linked entities: GE Aerospace, Honeywell, Safran (suppliers and partners); Indian defence peers (BEL, BEML, Data Patterns and others); European defence stocks (sentiment); Government of India (DIPAM) as seller.
+
+Open threads: T12 (Tejas deliveries), T25 (AMCA prototypes).
+
+Log 18 Dec AM: Jefferies kept HAL its preferred defence pick, TP 6,800 unchanged, near-term trigger Tejas deliveries (BT 15 Dec) - KPI 2; Sagar Defence Rs 3,409.5 cr IPO adds defence supply (Flows); PhillipCapital meet 28 Dec.
+
+Log 18 Dec PM: stock +2.50% (2x its average move) on a Reuters report (unnamed officials) of a ~$3.6 bn incentive for India-made small passenger jets, no HAL allocation stated [Unverified] - multiple/sentiment, not a KPI; after the close ANI (unnamed defence sources) said the IAF cleared Tejas Mk1A supply "with concessions", ~25 jets ready, inductions in FY27 - KPI 2 (T12), unconfirmed. No breaker seen. HTT-40 induction 22 Dec.
+
+Log 19 Dec SAT: KPI 5 (ownership) - November MF portfolios show MFs net +4.18 mn shares (~+0.62% of equity) to 6.97%, 27 new funds incl. four Franklin schemes, 9 exits (StockScans, as of 30 Nov) - Flows positive, no breaker. US removal of extra Sec 232 tariffs on Indian aircraft parts (15 Dec, T58) names HAL but states no benefit. Nothing new on Tejas (T12). HTT-40 induction 22 Dec; PhillipCapital meet 28 Dec. Thesis intact.
+
+Log 19 Dec PM: KPI 2 (T12) - Zee Business 19 Dec 16:35 (third outlet, unnamed basis): first five Tejas Mk1A expected by end-December, No 3 Sqn fully equipped by March 2027 [Unverified]; no HAL or MoD statement. Risk search and GE Aerospace check: nothing dated. No breaker seen.
+
+Log 20 Dec PM: nothing on KPIs 1-5. HTT-40 induction confirmed for 22 Dec (PTI, officials) - KPI 3 context (Honeywell engine), no order; Egypt defence minister visit 21-22 Dec (sentiment); Sagar Defence Rs 3,409.5 cr IPO 22-24 Dec competes for defence money (Flows); PSU disinvestment Rs 60,262 cr YTD (KPI 5 context, no HAL OFS named). Risk search: nothing dated. No breaker seen.
+
+Log 21 Dec PM: KPI 2 (T12) - six listed outlets report the IAF cleared Tejas Mk1A for induction (first 5 by Dec-26, 18 by Mar-27), citing reports/ANI; HSBC says clearances came with radar concessions to be fixed by Mar-27; DGAQA signal-out still needed; no HAL or MoD statement yet. Brokers: Emkay TP 5,950->6,700, CLSA 5,625->6,270, GS 5,870 (15 deliveries FY27E), Citi 6,770, HSBC 6,350, Jefferies 6,800, Kotak Add 5,890, JM Add 5,210 (below price); Elara sees 3-5% EPS upgrade if 16-18 delivered. Stock +3.61% (record intraday +7.3%) on 5.5x volume. KPI 1 context: supplementary demands add Rs 13,674 cr for defence; IAF reportedly plans to seek nod for 180-200 Mk2 [Unverified]. Breakers: none seen. Strengthens if the first five are handed over by 31 Dec.
+
+Log 22 Dec AM: nothing dated on KPIs 1-5 since the 21 Dec PM run; Tejas Mk1A still rests on media reports (T12), first-five handover by 31 Dec is the test; HTT-40 induction today (KPI 3 context); Sagar Defence raised Rs 1,508 cr from anchors before its Rs 3,409.5 cr IPO (Flows, sector supply). No breaker seen.
+
+## POLICYBZR | H | Draft (17 Dec 2026, awaiting owner) | last checked 2026-12-21 PM
+
+Why on the list (desk draft, to correct): India's largest online insurance and credit marketplace (Policybazaar, Paisabazaar); grows with insurance penetration, renewal income and operating leverage.
+
+KPIs:
+1. Insurance premium and credit disbursal growth (FY26: premium Rs 29,934 cr, disbursals Rs 30,740 cr, revenue Rs 6,794 cr; AR FY26).
+2. New health and term protection premiums, and renewal revenue share.
+3. Take rates and commissions under IRDAI's expense-of-management and commission rules (T06; committee report due 31 Dec 2026).
+4. Adjusted profit margin and operating leverage (from results).
+5. Ownership: no promoter; FII holding fell from 37.29% (Jun-26) to 27.12% (Sep-26) (Screener, dossier).
+
+Strengthens: IRDAI softening the proposed caps (reported, T06), strong health and term growth, Bima Sugam failing to win volumes, profitable new lines (PB Partners, UAE, PB Pay).
+
+Breaks: hard commission caps that cut take rates, Bima Sugam's motor or health platform pulling volumes away at lower prices (T38: motor beta live 15 Dec with 12 insurers), regulatory action on mis-selling, sustained FII selling.
+
+Linked entities: Bima Sugam (BSIF); insurers (HDFC Life, ICICI Pru Life, SBI Life, Star Health, ICICI Lombard, Go Digit, Niva Bupa) as partners; Turtlemint and other unlisted rivals.
+
+Open threads: T06 (IRDAI caps), T38 (Bima Sugam).
+
+Log 18 Dec AM: IRDAI may re-consult under Sec 26, pushing caps past 1 Apr 2027 (Moneycontrol, KPI 3, positive if true); PB Health targets ~1,000 beds by Mar 2027 and ~$1 bn over 3-5 yrs (CNBC-TV18) - PB Fintech funding share unknown (capital-allocation question); Bima Sugam 1.4% fee unclear (T38).
+
+Log 18 Dec PM: stock +2.49% on 3.0x volume with no catalyst found (filings none; web search; ET/MC/StockScans not readable tonight). No KPI or breaker item. IRDAI thread T06 unchanged.
+
+Log 19 Dec SAT: KPI 5 (ownership) - MFs net +3.73 mn shares (~+0.80% of equity) to 37.17% in November (ABSL Flexi Cap, PGIM Midcap new; Tata BFSI, Mahindra Manulife Mid Cap exited) - Flows positive. KPI 3 (T06): Institute for Competitiveness study (18 Dec) says the proposed caps put 20.67 lakh distributor livelihood-equivalents at risk - industry pushback, no IRDAI response; committee report due 31 Dec. No breaker seen. Owner-reported Rs 221 cr block still not found (no PB Fintech deal rows 9-19 Dec in StockScans).
+
+Log 19 Dec PM: nothing new dated 19 Dec (StockScans batch, Bima Sugam query, one web risk search); Moneycontrol 2027 insurance outlook (Bima Vahan beta) is background. No KPI or breaker item.
+
+Log 20 Dec PM: nothing on KPIs 1-5. IRDAI Public Insurance Registry guidelines reported near-final (BusinessLine, sources) - registry, not the commission caps (KPI 3, T06 unchanged; committee report due 31 Dec). Razorpay DRHP projects digitally routed insurance premiums at Rs 5.48-6.17 trn by FY31 (>3x) - sector context only. Risk search: only 2025 IRDAI fine coverage. No breaker seen.
+
+Log 21 Dec PM: nothing on KPIs; +0.61%. Lead not confirmed: Zee (17 Dec) lists PB Fintech among FTSE December weight changes (direction cut off), effective 21 Dec - check FTSE notice. Risk search: nothing dated.
+
+Log 22 Dec AM: Strengthener check - Kotak Institutional Equities motor-quote study (FE 21 Dec, ET 22 Dec) finds Policybazaar generally cheaper than Bima Sugam, with exceptions (HDFC ERGO cheaper on Bima Vahan); no volume or take-rate data yet (T38). KPI 3 (T06) unchanged; committee report due 31 Dec. No breaker seen.
+
+## BSE | 2 | Draft (19 Dec 2026, desk; three or more Thesis/Estimates items this week) | last checked 2026-12-19
+
+Why on the list (desk draft, to correct): India's second exchange, regaining equity-derivatives share through Sensex/Bankex options; earnings are highly geared to options premium turnover and pricing.
+
+KPIs:
+1. Options premium turnover and market share vs NSE (monthly exchange data).
+2. Pricing: Sensex/Bankex options charge Rs 3,550 per cr of premium from 1 Jan 2027 (+9.2%); cash Rs 300 per cr (-20%) (NSE filing 17 Dec; T48).
+3. New products: MSCI-index F&O (T09), midcap and Next 30 derivatives (Macquarie 18 Dec).
+4. Regulation: SEBI F&O and MII governance (T08; SEBI board 22 Dec).
+5. Value of other holdings (CDSL stake) and cash (Elara uses Rs 6,100 cr cash + Rs 4,000 cr CDSL stake in its SOTP).
+
+Strengthens: share gains after the price rise, new contracts, SEBI leaving expiries alone.
+Breaks: SEBI curbs on weekly expiries or options, an NSE price cut, a fall in Sensex options share after 1 Jan.
+
+Brokers (30 days, WL-Brokers.csv): 12 views; targets Rs 4,050 (Macquarie, Outperform) to Rs 5,150 (IIFL, Buy); Jefferies Underperform (~40x FY28E). Call 17 Dec: Case stronger, Medium (close Rs 3,953); reverses if Sensex options premium share falls after 1 Jan.
+Linked entities: NSE, CDSL, MCX (peers); CME/ICE/Nasdaq (global); SEBI.
+Open threads: T08, T09, T10, T48.
+
+Log 21 Dec PM: PL Capital downgraded to Accumulate (TP 4,850) after a 15% 1-month run - first downgrade logged since the fee revision; Chola buy-on-dips; stock -0.67%.
+
+## SBIN | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
+
+Why on the list (desk draft, to correct): India's largest bank; earnings track credit growth and margins, the multiple tracks rates and state ownership.
+
+KPIs:
+1. Credit growth 14-15% in FY27 and domestic NIM above 3% (management to Citi, 18 Dec; WL-Guidance.csv).
+2. Repricing after the RBI +50 bp hike: EBLR/RLLR +50 bp from 15 Dec, deposits +25 bp (Mint 16 Dec).
+3. Asset quality: Maharashtra drought restructuring (by 30 Apr 2027) and unsecured retail.
+4. Ownership and flows: PSB foreign-investment cap 20% -> 49% (T52; IIFL sees up to $1.79 bn passive inflow); government holding.
+5. Recoveries: Rs 8,751 cr Mallya/UBL claim (SC stay 17 Dec).
+
+Strengthens: the PSB bill passing, NIM holding above 3%, recoveries.
+Breaks: deposit costs outrunning loan repricing, farm or MSME stress, a government stake sale.
+Brokers (30 days): Citi Buy, TP 1,300 (18 Dec); Motilal Oswal and Ambit 2027 pick lists.
+Linked entities: BANKBARODA, MAHABANK (PSB peers); RBI; US rates and FII flows.
+Open threads: T16, T52.
+
+Log 21 Dec PM: T52 rumour that the PSB bill may go to a standing committee (delay) and the caught-up Supreme Court pension ruling (~Rs 3,520 cr/yr industry, T62) both hit the multiple; PSU Bank index -4.3%, SBIN -2.61%.
+
+## INDUSINDBK | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
+
+Why on the list (desk draft, to correct): a recovery and ownership story after accounting lapses; new management targets RoA of 1.5% by FY30, and Kotak now has RBI approval to buy up to 9.99%.
+
+KPIs:
+1. RoA path to 1.5% by FY30 (Investor Day 16 Dec; WL-Guidance.csv).
+2. Asset quality in microfinance and vehicle loans; credit costs.
+3. Deposits and liquidity (CD rates at 8.54%, highest since 2018).
+4. Ownership: Kotak may buy up to 9.99% within one year (RBI letter 18 Dec, T49); promoter IIHL (Hinduja) funding.
+
+Strengthens: Kotak buying in the market; RoA delivery; clean audits.
+Breaks: new accounting issues, promoter-group stress, deposit flight.
+Brokers (30 days): Bernstein downgrade to Market-Perform (16 Dec); Jefferies Buy TP 1,170; Antique Buy TP 1,185.
+Linked entities: KOTAKBANK (potential holder), IIHL/Hinduja group, RBI.
+Open threads: T49.
+
+## TVSMOTOR | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
+
+Why on the list (desk draft, to correct): a leading two-wheeler maker with the largest electric two-wheeler share and a growing export business; capital allocation and family governance are the open questions.
+
+KPIs:
+1. Volumes and e2W share (Vahan Nov-26: TVS 26.24%, Bajaj 23.41%, Ather 14.65%; WL-Series.csv).
+2. Overseas share of sales toward at least 40% by 2030 (incoming CEO Peyman Kargar, Mint 15 Dec).
+3. Margins vs regulatory cost (MoRTH ABS draft for some 2Ws from Apr 2028).
+4. Capital allocation outside the core: Rs 500 cr for 44.64% of Times Cricket LLP (RCB), completed 17 Dec; group investments ~Rs 11,647 cr vs standalone net worth ~Rs 11,234 cr (CARE Jul-26).
+5. Control: TVS Holdings 50.26%; Venu family partition suit (T46, next hearing 7 Jan).
+
+Strengthens: e2W share gains, export growth, a clean end to the family suit.
+Breaks: more non-core investments, Norton losses, a court order that unsettles control.
+Brokers (30 days): Kotak IE downgrade to Reduce, TP 4,600 (16 Dec); Macquarie and Jefferies pick lists.
+Linked entities: TVS Holdings (parent), Bajaj Auto, Hero MotoCorp, Ather, Ola (peers).
+Open threads: T46.
+
+## MOTHERSON | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
+
+Why on the list (desk draft, to correct): a global auto-components consolidator; growth comes from acquisitions and content gains, the risk from European volumes and integration.
+
+KPIs:
+1. Acquisitions: ~52.7% of IMI (Philippines EMS) and Akebono; target revenue $1.92 bn, ~12.7% of MOTHERSON revenue; completion by 30 Sep 2027 (T41).
+2. US exposure 18-20% of revenue (CNBC-TV18 15 Dec) under the 17% US tariff and auto-parts quota.
+3. Leverage and ratings: AAA/Stable reaffirmed by India Ratings, ICRA, Crisil (1-8 Dec).
+4. European light-vehicle production (Stellantis cut to Underweight by JPMorgan, 18 Dec, unverified).
+
+Strengthens: trade-deal relief, accretive deals, margin gains in non-auto.
+Breaks: integration losses, a European downturn, leverage rising.
+Brokers (30 days): CLSA Outperform TP 217 (17 Dec).
+Linked entities: European and US car makers (customers), SONACOMS, UNOMINDA (peers).
+Open threads: T41.

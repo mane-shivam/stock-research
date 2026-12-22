@@ -4,6 +4,7 @@ A library of business files on listed Indian companies, one page per company.
 
 - `index.html` is the library page with search, filters and reading marks. Its `LIST` holds every company in order. A company is readable once its last value is 1.
 - `f/<slug>.html` holds one company file, loaded by the library page.
+- `wl/` is the watchlist desk: its page, the morning and evening briefs and the files the briefs are built from.
 
 The site is plain HTML and needs no build step. To read it locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
 

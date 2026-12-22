@@ -1,0 +1,251 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WL Desk</title>
+<meta name="claude:search" content="A private research desk page for an Indian equity watchlist. It shows the latest morning or evening brief with a date picker and newer/older buttons, plus tabs for surveillance status, an event log filterable by symbol and class, and open threads. Reads like a daily markets briefing or analyst note archive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: one narrow reading column, sticky tab bar, entries as ledger lines */
+  --paper:#f3f5f1; --panel:#ffffff; --ink:#16212b; --muted:#5b6973; --line:#d6dbd5; --accent:#0d5c63;
+  --good:#1f7a4d; --bad:#b3372e; --warn:#96600a;
+  --display:"IBM Plex Sans Condensed","Arial Narrow",sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#10171d;--panel:#172129;--ink:#e6ebee;--muted:#93a1ab;--line:#2b3842;--accent:#5fbcc3;--good:#5cc08c;--bad:#f0857b;--warn:#e0a94a;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#10171d;--panel:#172129;--ink:#e6ebee;--muted:#93a1ab;--line:#2b3842;--accent:#5fbcc3;--good:#5cc08c;--bad:#f0857b;--warn:#e0a94a;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--body)}
+.wrap{max-width:44rem;margin:0 auto;padding:0 16px}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:20px 0 12px}
+.top h1{font:600 1.75rem/1.1 var(--display);letter-spacing:.01em;margin:0 0 6px;text-wrap:balance}
+.runline{margin:0;color:var(--muted);font-size:.875rem}
+.bottomline{margin:8px 0 0;padding:10px 12px;background:var(--panel);border-left:3px solid var(--accent);font-size:.95rem}
+.bottomline:empty{display:none}
+</style>
+<header class="top"><div class="wrap">
+  <h1>WL Desk</h1>
+  <p class="hint" style="margin:0"><a href="../">All business files</a></p>
+  <p class="runline" id="runline">No runs recorded yet.</p>
+  <p class="bottomline" id="bottomline"></p>
+</div></header>
+
+<style>
+.tabs{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:2}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto}
+.tabs a{padding:10px 12px;text-decoration:none;color:var(--muted);font-weight:500;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+</style>
+<nav class="tabs" aria-label="Sections"><div class="wrap">
+  <a href="#brief" aria-current="page">Brief</a>
+  <a href="#status">Status</a>
+  <a href="#events">Events</a>
+  <a href="#threads">Threads</a>
+</div></nav>
+
+<style>
+main{padding:16px 16px 48px}
+.view[hidden]{display:none}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.bar label{font-size:.8rem;color:var(--muted)}
+select,input{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:7px 9px;min-width:0}
+#briefpick{flex:1 1 13rem;min-height:44px}
+.bar button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:7px 14px;min-height:44px;cursor:pointer}
+.bar button:disabled{opacity:.4;cursor:default}
+.empty{color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:8px;padding:14px}
+.prose{max-width:65ch}
+.prose h1,.prose h2,.prose h3{font-family:var(--display);line-height:1.2;text-wrap:balance;margin:1.4em 0 .4em}
+.prose h1{font-size:1.4rem}.prose h2{font-size:1.2rem}.prose h3{font-size:1.05rem}
+.prose p,.prose li{margin:.45em 0}
+.prose pre,.prose code{font-family:var(--mono);font-size:.85rem}
+.prose pre{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px}
+.prose .tablebox{overflow-x:auto}
+.prose table{border-collapse:collapse;font-size:.85rem;font-variant-numeric:tabular-nums}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:6px 10px 6px 0;text-align:left;vertical-align:top}
+</style>
+<main class="wrap">
+<section class="view" id="view-brief">
+  <div class="bar"><label for="briefpick">Brief</label><select id="briefpick" disabled><option>No briefs yet</option></select><button type="button" id="briefnewer" disabled>Newer</button><button type="button" id="briefolder" disabled>Older</button></div>
+  <article class="prose" id="brief"><p class="empty">No brief yet. The first one appears here after the next scheduled run.</p></article>
+</section>
+
+<style>
+h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
+.hint{color:var(--muted);font-size:.875rem;margin:0 0 12px}
+.rows{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:7.5rem 1fr;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.sym{font:500 .9rem var(--mono)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:2px 9px;background:var(--panel)}
+.chip b{font-weight:600}
+.meta{color:var(--muted);font-size:.8rem}
+@media (max-width:420px){.row{grid-template-columns:1fr}}
+</style>
+<section class="view" id="view-status" hidden>
+  <h2 class="sec">Standing roster</h2>
+  <p class="hint">WL names with a recorded status: surveillance stage, F&amp;O ban, F&amp;O membership, trade-for-trade, price band or a lock-in date. A name missing here had nothing recorded at the last check.</p>
+  <div class="rows" id="roster"><p class="empty">Nothing recorded yet. The first run writes the baseline.</p></div>
+</section>
+
+<style>
+.ev{padding:10px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:3px}
+.evhead{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.pill{font-size:.72rem;font-weight:600;border-radius:4px;padding:1px 7px;border:1px solid currentColor;color:var(--muted)}
+.pill.positive{color:var(--good)}.pill.negative{color:var(--bad)}.pill.neutral{color:var(--warn)}
+.evtext{margin:0}
+</style>
+<section class="view" id="view-events" hidden>
+  <h2 class="sec">Event log</h2>
+  <div class="bar">
+    <label for="evsym">Symbol</label><input id="evsym" type="search" placeholder="e.g. HAL" autocomplete="off" size="10">
+    <label for="evclass">Class</label>
+    <select id="evclass"><option value="">All</option><option>Thesis</option><option>Estimates</option><option>Ownership</option><option>Trading status</option><option>Legal</option><option>Rumour</option><option>Sentiment</option><option>Read-across</option><option>Noise</option></select>
+  </div>
+  <p class="hint" id="evcount"></p>
+  <div id="evlist"><p class="empty">No events logged yet.</p></div>
+</section>
+
+<section class="view" id="view-threads" hidden>
+  <article class="prose" id="threads"><p class="empty">No open threads yet.</p></article>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.6/purify.min.js"></script>
+<script>
+(function(){
+  var $ = function(s){ return document.querySelector(s); };
+  function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function getText(path){ return fetch(path, {cache:"no-store"}).then(function(r){ return r.ok ? r.text() : null; }).catch(function(){ return null; }); }
+  function rows(text){
+    if (!text || !window.Papa) return [];
+    return Papa.parse(text.trim(), {header:true, skipEmptyLines:true}).data.filter(function(r){ return r && Object.keys(r).length > 1; });
+  }
+  function renderMd(target, text){
+    target.textContent = "";
+    if (window.marked && window.DOMPurify){
+      target.innerHTML = DOMPurify.sanitize(marked.parse(text));
+      target.querySelectorAll("table").forEach(function(t){ var box = el("div","tablebox"); t.parentNode.insertBefore(box, t); box.appendChild(t); });
+      target.querySelectorAll("a").forEach(function(a){ if (!/^https:\/\//.test(a.getAttribute("href") || "")) a.removeAttribute("href"); else a.rel = "noopener"; });
+    } else { target.appendChild(el("pre", null, text)); }
+  }
+
+  /* dates shown as "2 Dec" (year only when not this year); runs as morning, evening or deep dive */
+  var MONS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  function ymd(s){ var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || "")); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
+  function dm(s){ var d = ymd(s); if (!d) return String(s || ""); return d.getDate() + " " + MONS[d.getMonth()] + (d.getFullYear() !== new Date().getFullYear() ? " " + d.getFullYear() : ""); }
+  function kind(mode, s){ var d = ymd(s); if (mode === "PM") return "evening"; if (mode === "AM") return d && d.getDay() === 6 ? "deep dive" : "morning"; return String(mode || "").toLowerCase(); }
+
+  /* tabs */
+  var tabs = ["brief","status","events","threads"];
+  function show(){
+    var h = (location.hash || "#brief").slice(1), t = tabs.indexOf(h) >= 0 ? h : "brief";
+    tabs.forEach(function(x){
+      $("#view-" + x).hidden = x !== t;
+      var a = document.querySelector('.tabs a[href="#' + x + '"]');
+      if (x === t) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("hashchange", show); show();
+
+  /* last run */
+  getText("WL-RunLog.csv").then(function(t){
+    var r = rows(t); if (!r.length) return; var last = r[r.length - 1];
+    var rt = String(last.run_ist || "");
+    $("#runline").textContent = "Last run " + (rt ? dm(rt) + ", " + kind(last.mode, rt) + (rt.length > 10 ? " (" + rt.slice(11, 16) + " IST)" : "") : "?") +
+      ". Sources: " + (last.sources_fresh || 0) + " fresh, " + (last.sources_stale || 0) + " stale, " + (last.sources_failed || 0) + " failed.";
+    if (last.bottom_line) $("#bottomline").textContent = last.bottom_line;
+  });
+
+  /* briefs */
+  getText("briefs/index.json").then(function(t){
+    var list = []; try { list = JSON.parse(t || "[]"); } catch(e) { list = []; }
+    if (!Array.isArray(list) || !list.length) return;
+    list = list.filter(function(b){ return b && /^briefs\/[A-Za-z0-9._-]+\.md$/.test(String(b.file)); });
+    if (!list.length) return;
+    /* newest first: by date, then evening above morning on the same day */
+    var rank = {PM: 1, AM: 0};
+    list.sort(function(a,b){ var d = String(b.date || "").localeCompare(String(a.date || "")); return d || ((rank[b.mode] || 0) - (rank[a.mode] || 0)); });
+    function label(b){ return dm(b.date) + ", " + kind(b.mode, b.date); }
+    var pick = $("#briefpick"), newer = $("#briefnewer"), older = $("#briefolder");
+    pick.textContent = ""; pick.disabled = false;
+    list.forEach(function(b, i){ var o = el("option", null, label(b, i)); o.value = b.file; pick.appendChild(o); });
+    pick.selectedIndex = 0;
+    function load(){
+      newer.disabled = pick.selectedIndex <= 0;
+      older.disabled = pick.selectedIndex >= pick.options.length - 1;
+      var f = pick.value; if (!/^briefs\/[A-Za-z0-9._-]+\.md$/.test(f)) return;
+      getText(f).then(function(md){ if (md) renderMd($("#brief"), md); else { $("#brief").textContent = ""; $("#brief").appendChild(el("p","empty","This brief could not be loaded.")); } });
+    }
+    newer.addEventListener("click", function(){ if (pick.selectedIndex > 0){ pick.selectedIndex -= 1; load(); } });
+    older.addEventListener("click", function(){ if (pick.selectedIndex < pick.options.length - 1){ pick.selectedIndex += 1; load(); } });
+    pick.addEventListener("change", load); load();
+  });
+
+  /* status roster */
+  var labels = {asm_lt:"Long-term ASM", asm_st:"Short-term ASM", gsm:"GSM", esm:"ESM", fno_ban:"F&O ban", fno_member:"F&O", series:"Series", price_band:"Price band"};
+  getText("WL-Status.csv").then(function(t){
+    var r = rows(t); if (!r.length) return;
+    var by = {}; r.forEach(function(x){ (by[x.symbol] = by[x.symbol] || []).push(x); });
+    var box = $("#roster"); box.textContent = "";
+    Object.keys(by).sort().forEach(function(sym){
+      var row = el("div","row"); row.appendChild(el("div","sym",sym));
+      var right = el("div"), chips = el("div","chips"), newest = "";
+      by[sym].forEach(function(x){
+        var c = el("span","chip"); c.appendChild(el("b", null, (labels[x.field] || x.field) + ": ")); c.appendChild(document.createTextNode(x.value + (x.since ? " since " + dm(x.since) : "")));
+        chips.appendChild(c); if (x.checked && x.checked > newest) newest = x.checked;
+      });
+      right.appendChild(chips); if (newest) right.appendChild(el("div","meta","Last checked " + dm(newest)));
+      row.appendChild(right); box.appendChild(row);
+    });
+  });
+
+  /* events */
+  var events = [];
+  function drawEvents(){
+    var s = $("#evsym").value.trim().toUpperCase(), c = $("#evclass").value, box = $("#evlist");
+    var hit = events.filter(function(e){ return (!s || String(e.symbol).toUpperCase().indexOf(s) === 0) && (!c || e["class"] === c); });
+    box.textContent = ""; $("#evcount").textContent = hit.length + " of " + events.length + " events";
+    if (!hit.length){ box.appendChild(el("p","empty","No events match.")); return; }
+    hit.slice(0, 300).forEach(function(e){
+      var d = el("div","ev"), h = el("div","evhead");
+      h.appendChild(el("span","meta",dm(e.date) + (e.run ? " \u00b7 " + kind(e.run, "") + " run" : "")));
+      h.appendChild(el("span","sym",e.symbol || ""));
+      var dir = String(e.direction || "").toLowerCase();
+      h.appendChild(el("span","pill " + (["positive","negative","neutral"].indexOf(dir) >= 0 ? dir : ""), e["class"] || "Unclassified"));
+      if (e.tag) h.appendChild(el("span","meta",e.tag));
+      d.appendChild(h); d.appendChild(el("p","evtext",e.event || ""));
+      var foot = [e.size, e.call].filter(Boolean).join(" · "); if (foot) d.appendChild(el("div","meta",foot));
+      if (/^https:\/\//.test(e.source_url || "")){ var a = el("a","meta","Source"); a.href = e.source_url; a.rel = "noopener"; d.appendChild(a); }
+      box.appendChild(d);
+    });
+  }
+  getText("WL-EventLog.csv").then(function(t){
+    /* newest first by the item's own date; ties keep the latest logged on top */
+    events = rows(t).map(function(e, i){ e._i = i; return e; });
+    events.sort(function(a, b){ return String(b.date || "").localeCompare(String(a.date || "")) || (b._i - a._i); });
+    if (!events.length) return;
+    $("#evsym").addEventListener("input", drawEvents); $("#evclass").addEventListener("change", drawEvents); drawEvents();
+  });
+
+  /* threads */
+  getText("WL-Threads.md").then(function(t){ if (t && !/No open threads yet/.test(t)) renderMd($("#threads"), t); });
+})();
+</script>
+</body>
+</html>
+
+
+</body></html>
