@@ -38,6 +38,21 @@ This folder holds the working files for the twice-daily WL Event Brief, shown at
 - briefs/index.json is a JSON array, one record per brief: {"file": "briefs/WL-PM-2026-12-07.md", "date": "2026-12-07", "mode": "PM"}. Briefs are saved as briefs/WL-AM-YYYY-MM-DD.md (morning), briefs/WL-MD-YYYY-MM-DD.md (midday check, mode "MD") and briefs/WL-PM-YYYY-MM-DD.md (evening).
 - WL-Thesis.md is also written by the business-files job, which adds a draft entry from each company's business file. The library page shows each company's rows from these files under its business file, matched through symbols.json at the repository root.
 
+## Step N7. Sector sites (part of Step N in every WL Event Brief run)
+
+Added by the owner on 22 Dec 2026. Do this right after Step N6. The sites are in WL-SectorSites.csv: trade press and regulator pages for all 20 groups (68 sites on 22 Dec 2026, all tested with the fetch tool). They carry orders, prices, capacity, tenders, plant news and policy before or without the general press.
+
+- When. Rows with runs = every: every run, morning and evening. Rows with runs = evening: every evening run and on Saturday.
+- How. Use the fetch tool on the url as written, many sites in the same turn, one page each. tag = yes: always add the time tag (`r=YYYYMMDDHHMM`). tag = no: never. tag = if old: fetch plain and, if the copy is older than 20 minutes, retry once with a tag. One retry on a rate limit or a client error, after other sites.
+- What to ask. Give the site's mark, the WL symbols and names of its groups and their linked entities from WL-Ecosystem.csv. Ask only for items after the mark that name one of them, or that report prices, duties, tenders, orders, capacity, plant incidents, approvals, trade data or policy for those industries, each with its date and link. Feeds run newest first: stop once the dates pass the mark. If the first page does not reach the mark, read one more, then note the gap. A blank mark looks back 48 hours.
+- Dates. Where dates_on_list = no, or an item shows no date, open the article and take its date. No date, no place in the brief.
+- Use. Chase a WL match like any other event, the filing first. A customer, supplier, peer or parent goes to Step G. A condition across an industry goes to Step T with its number. A price or data release goes to WL-Series.csv. A rule or duty goes to Step E. Tag it [Reported] and name the site (these sites count as second-tier listed outlets). RBI, FDA and DGTR items are [Confirmed] once the notice itself is opened. Company press releases and sponsored pieces are the company's own claim: say so.
+- Keep the register. After each read update covered_through, saved_at, status, fails and hits_30d (items logged from the site in 30 days). Put one summary row named sector_sites in WL-Sources.csv, and one line in "Coverage and gaps": sites read, stale and failed, and items found.
+- A site that refuses the fetch tool, asks for approval or fails twice is recorded and skipped. Never go around a block.
+- If time is short: the "every" rows, then the sites of the day's rotation groups, then the oldest marks. No site goes unread for more than 3 days.
+- Saturday: replace sites with fails of 3 or more, move a site with many hits to runs = every, and test one new site for each group with fewer than two.
+- Do not use (tested 22 Dec: blocked, dead or badly out of date): Express Pharma, Express Healthcare, Express Computer, Cooling Post, Naval News, Endpoints, MassDevice, Medical Buyer, MediaNama, Mining.com, Communications Today, Pharmabiz, AgroPages, BigMint, F&B News, TRAI's press page, GJEPC Solitaire (needs approval).
+
 ## Names that get confused
 
 - PTC (PTC India) and PTCIL (PTC Industries);

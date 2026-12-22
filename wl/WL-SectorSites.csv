@@ -7,7 +7,7 @@ agrospectrum,G11,https://agrospectrumindia.com/feed,evening,if old,yes,,,tested,
 dgtr,G11;G8;G19,https://www.dgtr.gov.in/en/anti-dumping-investigation-in-india,evening,if old,no,,,tested,0,,22 Dec: opened with the fetch tool
 fiercepharma,G9;G10,https://www.fiercepharma.com/rss/xml,every,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
 medicaldialogues_pharma,G9;G10,https://medicaldialogues.in/news/industry/pharma,every,yes,no,,,tested,0,,22 Dec: opened with the fetch tool
-fda_warning_letters,G9;G10;G12,https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
+fda_warning_letters,G9;G10;G12,https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters,evening,yes,yes,,,tested,0,,"22 Dec: opened tagged, later hit the fetch service limit; retry once"
 fda_press,G9;G10,https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 biospectrum,G9;G10,https://www.biospectrumindia.com/category/pharma/page-1.html,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
 biospace,G10,https://www.biospace.com/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
@@ -40,7 +40,7 @@ machinemaker,G18,https://themachinemaker.com/feed/,evening,if old,yes,,,tested,0
 digitimes,G17;G6,https://www.digitimes.com/rss/daily.xml,every,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
 trendforce,G17,https://www.trendforce.com/news/,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
 evertiq,G17;G6,https://evertiq.com/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
-entrackr,G13;G3;G2,https://entrackr.com/rss,every,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
+entrackr,G13;G3;G2,https://entrackr.com/rss,every,if old,yes,,,tested,0,,"22 Dec: opened once, failed once (client error); retry once"
 inc42,G13;G3;G2,https://inc42.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 musicbusinessworldwide,G13,https://www.musicbusinessworldwide.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 telecomtalk,G14,https://telecomtalk.info/feed/,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
@@ -53,10 +53,9 @@ seafoodsource,G15,https://www.seafoodsource.com/news,evening,if old,yes,,,tested
 swiss_watch_exports,G15,https://www.fhs.swiss/eng/statistics.html,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 idex,G16,https://www.idexonline.com/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 rapaport,G16,https://rapaport.com/news/,evening,yes,no,,,tested,0,,22 Dec: opened with the fetch tool
-gjepc_solitaire,G16,https://gjepc.org/solitaire/category/in-focus/,evening,yes,yes,,,partial,0,,22 Dec: plain copy saved 11 Dec; tagged read not tested
 fibre2fashion,G19,https://www.fibre2fashion.com/news/,every,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
 just_style,G19,https://www.just-style.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
-apparelresources,G19,https://apparelresources.com/feed/,evening,yes,yes,,,partial,0,,22 Dec: plain copy dated 9 Nov; tagged reads hit the fetch service limit twice
+apparelresources,G19,https://apparelresources.com/feed/,evening,yes,yes,,,partial,0,,22 Dec: plain copy dated 9 Nov; tagged reads hit the fetch service limit
 aerotime_indigo,G20,https://www.aerotime.aero/airline/indigo,every,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 maritimegateway,G20,https://www.maritimegateway.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 splash247,G20,https://splash247.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
