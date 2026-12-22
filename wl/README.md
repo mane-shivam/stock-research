@@ -35,7 +35,8 @@ This folder holds the working files for the twice-daily WL Event Brief, shown at
 - CSV fields that contain a comma, quote or line break are quoted. CSVs use `\n` line endings.
 - class is one of Thesis, Estimates, Ownership, Trading status, Legal, Rumour, Sentiment, Read-across, Noise. direction is positive, negative or neutral.
 - Do not rename files or columns: the page reads them by name.
-- briefs/index.json is a JSON array, one record per brief: {"file": "briefs/WL-PM-2026-12-07.md", "date": "2026-12-07", "mode": "PM"}. Briefs are saved as briefs/WL-AM-YYYY-MM-DD.md and briefs/WL-PM-YYYY-MM-DD.md.
+- briefs/index.json is a JSON array, one record per brief: {"file": "briefs/WL-PM-2026-12-07.md", "date": "2026-12-07", "mode": "PM"}. Briefs are saved as briefs/WL-AM-YYYY-MM-DD.md (morning), briefs/WL-MD-YYYY-MM-DD.md (midday check, mode "MD") and briefs/WL-PM-YYYY-MM-DD.md (evening).
+- WL-Thesis.md is also written by the business-files job, which adds a draft entry from each company's business file. The library page shows each company's rows from these files under its business file, matched through symbols.json at the repository root.
 
 ## Names that get confused
 

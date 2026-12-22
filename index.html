@@ -129,6 +129,10 @@ footer{padding:26px 0 60px;color:var(--muted);font-size:.84rem;border-top:1px so
 .prog b{color:var(--ink);font-weight:600}
 .sync{white-space:nowrap;margin-left:4px}
 .sync::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--muted);margin-right:6px;vertical-align:1px}
+.dk{list-style:none;padding:0;margin:8px 0 14px}
+.dk li{padding:9px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.dk a,#desk a{color:var(--accent)}
+#desk h3{margin-top:20px}
 .lk{font:inherit;font-size:.88rem;color:var(--accent);background:none;border:0;padding:6px 0;margin-left:6px;text-decoration:underline;cursor:pointer}
 #syncDlg{border:1px solid var(--line);border-radius:10px;padding:18px;max-width:min(28rem,92vw);background:var(--bg);color:var(--ink)}
 #syncDlg::backdrop{background:rgba(0,0,0,.45)}
@@ -347,13 +351,45 @@ async function show(slug){
       const hero=file.querySelector('.hero'); if(hero)hero.insertAdjacentHTML('afterend',nb); else file.insertAdjacentHTML('afterbegin',nb);
       $('#noteTa').value=mk(slug).n||'';
       current=slug; autoDone=!!mk(slug).r; openedAt=Date.now(); document.title=LIST[i][1]+' · Niveshak business file';
-      setMark(slug,{o:Date.now()});
+      setMark(slug,{o:Date.now()}); drawDesk(slug);
     }catch(e){ file.innerHTML='<p class="msg">This file could not be opened. <a href="#library">Back to all files</a></p>'; current=null; drawFileBar(); return }
     if(!pendingSec)scrollTo(0,0);
   }
   if(pendingSec){ const el=file.querySelector('#'+CSS.escape(pendingSec)); pendingSec=null; pendingY=null; if(el){ if(el.tagName==='DETAILS')el.open=true; el.scrollIntoView() } }
   else if(pendingY!=null){ const y=pendingY; pendingY=null; requestAnimationFrame(()=>scrollTo(0,y)) }
   drawFileBar(); spy();
+}
+/* Watchlist desk: what the daily runs have logged for this company, shown under its file. */
+let SYM=null; const wlc={};
+function csv(t){ const R=[]; let r=[],c='',q=false;
+  for(let i=0;i<t.length;i++){ const ch=t[i];
+    if(q){ if(ch==='"'){ if(t[i+1]==='"'){c+='"';i++} else q=false } else c+=ch }
+    else if(ch==='"')q=true; else if(ch===','){r.push(c);c=''} else if(ch==='\n'){r.push(c);R.push(r);r=[];c=''} else if(ch!=='\r')c+=ch }
+  if(c||r.length){r.push(c);R.push(r)}
+  const h=R.shift()||[]; return R.filter(x=>x.length>1).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]||'']))) }
+const wl=f=>wlc[f]||(wlc[f]=fetch('wl/'+f,{cache:'no-store'}).then(r=>r.ok?r.text():'').catch(()=>''));
+const dmy=v=>{ const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(v||''); return m?new Date(+m[1],m[2]-1,+m[3]).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'2-digit'}):(v||'') };
+const srcA=u=>/^https:\/\//.test(u||'')?` <a href="${esc(u)}" rel="noopener" target="_blank">Source</a>`:'';
+async function drawDesk(slug){
+  if(!SYM)SYM=fetch('symbols.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+  const sym=(await SYM)[slug]; if(!sym||current!==slug)return;
+  const [ev,br,gd,cal,sc,th]=await Promise.all(['WL-EventLog.csv','WL-Brokers.csv','WL-Guidance.csv','WL-Calendar.csv','WL-Scorecard.csv','WL-Thesis.md'].map(wl));
+  if(current!==slug||file.querySelector('#desk'))return;
+  const has=r=>String(r.symbol||'').split(/[;,\s]+/).includes(sym), byDate=(a,b)=>String(b.date||'').localeCompare(String(a.date||''));
+  const today=new Date().toISOString().slice(0,10);
+  const E=csv(ev).filter(r=>has(r)&&r['class']!=='Noise').sort(byDate), B=csv(br).filter(has).sort(byDate), G=csv(gd).filter(has).sort(byDate);
+  const C=csv(cal).filter(r=>has(r)&&r.date>=today).sort((a,b)=>a.date.localeCompare(b.date)), S=csv(sc).filter(has)[0];
+  const T=(th||'').split(/^## /m).find(x=>x.startsWith(sym+' |'));
+  let h=`<section id="desk"><h2>From the watchlist desk</h2><p class="note">What the daily watchlist runs have logged for ${esc(sym)}. The file above is a snapshot of its date. This part updates every day.</p>`;
+  if(S)h+=`<div class="key">${[['Thesis',S.thesis_status],['Brokers, 30 days',S.broker_trend_30d],['Next catalyst',S.next_catalyst],['Open risks',S.open_risks],['Ecosystem',S.ecosystem_signal]].filter(x=>x[1]).map(x=>`<p><b>${x[0]}:</b> ${esc(x[1])}</p>`).join('')}</div>`;
+  if(T){ const nl=T.indexOf('\n'); h+=`<details class="mynote"><summary>Desk thesis and KPIs <span class="note">${esc(T.slice(0,nl).split('|').slice(2).join(' · ').trim())}</span></summary><p style="white-space:pre-line">${esc(T.slice(nl+1).trim())}</p></details>` }
+  if(C.length)h+=`<h3>Coming up</h3><ul class="dk">${C.slice(0,6).map(r=>`<li><span class="note">${dmy(r.date)}</span> ${esc(r.event)}${srcA(r.source_url)}</li>`).join('')}</ul>`;
+  if(B.length)h+=`<h3>Broker calls</h3><div class="tbl"><table><tr><th>Date</th><th>Broker</th><th>Action</th><th>Rating</th><th>Target</th></tr>${B.slice(0,10).map(r=>`<tr><td>${dmy(r.date)}</td><td>${esc(r.broker)}</td><td>${esc(r.action.replace(/_/g,' '))}</td><td>${esc(r.rating_from&&r.rating_from!==r.rating_to&&r.rating_from!=='n/a'?r.rating_from+' to '+r.rating_to:r.rating_to)}</td><td>${esc(r.tp_from&&r.tp_from!=='n/a'&&r.tp_to!=='n/a'&&r.tp_from!==r.tp_to?r.tp_from+' to '+r.tp_to:(r.tp_to!=='n/a'?r.tp_to:r.tp_from))}</td></tr>`).join('')}</table></div>`;
+  if(G.length)h+=`<h3>Management guidance</h3><ul class="dk">${G.slice(0,8).map(r=>`<li><span class="note">${dmy(r.date)} · ${esc(r.status||'open')}</span> <b>${esc(r.metric)}:</b> ${esc(r.target)}${r.by_when?' by '+esc(r.by_when):''} <span class="note">${esc(r.speaker)}</span>${srcA(r.source_url)}</li>`).join('')}</ul>`;
+  h+=`<h3>Events</h3>`+(E.length?`<ul class="dk">${E.slice(0,25).map(r=>`<li><span class="note">${dmy(r.date)} · ${esc(r['class']||r.category)}${r.direction&&r.direction!=='neutral'?' · '+esc(r.direction):''}</span> ${esc(r.event)}${r.size?` <span class="note">${esc(r.size)}</span>`:''}${r.call?` <span class="note"><b>Call:</b> ${esc(r.call)}</span>`:''}${srcA(r.source_url)}</li>`).join('')}</ul>${E.length>25?`<p class="note">Showing the latest 25 of ${E.length}.</p>`:''}`:'<p class="note">Nothing logged for this company yet.</p>');
+  h+=`<p class="note"><a href="wl/#events">Open the full watchlist desk</a></p></section>`;
+  const pn=file.querySelector('nav.pn'); if(pn)pn.insertAdjacentHTML('beforebegin',h); else file.insertAdjacentHTML('beforeend',h);
+  const sub=file.querySelector('.sub'); if(sub)sub.insertAdjacentHTML('beforeend','<a href="#desk">Desk log</a>');
 }
 function route(){ show(decodeURIComponent(location.hash.slice(1))||'library') }
 

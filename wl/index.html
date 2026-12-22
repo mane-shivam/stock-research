@@ -51,7 +51,8 @@ a{color:var(--accent)}
   <a href="#brief" aria-current="page">Brief</a>
   <a href="#status">Status</a>
   <a href="#events">Events</a>
-  <a href="#global">Global and themes</a>
+  <a href="#global">Global</a>
+  <a href="#record">Track record</a>
   <a href="#threads">Threads</a>
 </div></nav>
 
@@ -139,6 +140,22 @@ h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
   <div id="lglist"><p class="empty">Nothing logged yet.</p></div>
 </section>
 
+<style>.tabs{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}.tabs a{flex:none;white-space:nowrap}</style>
+<section class="view" id="view-record" hidden>
+  <h2 class="sec">Calls</h2>
+  <p class="hint">Every call the desk has made, with the price at the call and the latest close the desk holds. Price since the call is one rough check. It does not prove a call right or wrong.</p>
+  <p class="hint" id="rcsum"></p>
+  <div id="rclist"><p class="empty">No calls logged yet.</p></div>
+  <h2 class="sec" style="margin-top:22px">Rumours</h2>
+  <p class="hint" id="rrsum">None logged yet.</p>
+  <div class="prose"><div class="tablebox" id="rrtab"></div></div>
+  <h2 class="sec" style="margin-top:22px">Guidance: said and done</h2>
+  <p class="hint" id="rgsum">None logged yet.</p>
+  <h2 class="sec" style="margin-top:22px">Misses</h2>
+  <p class="hint" id="rmsum">None logged yet.</p>
+  <div id="rmlist"></div>
+</section>
+
 <section class="view" id="view-threads" hidden>
   <article class="prose" id="threads"><p class="empty">No open threads yet.</p></article>
 </section>
@@ -169,10 +186,10 @@ h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
   var MONS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   function ymd(s){ var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || "")); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
   function dm(s){ var d = ymd(s); if (!d) return String(s || ""); return d.getDate() + " " + MONS[d.getMonth()] + (d.getFullYear() !== new Date().getFullYear() ? " " + d.getFullYear() : ""); }
-  function kind(mode, s){ var d = ymd(s); if (mode === "PM") return "evening"; if (mode === "AM") return d && d.getDay() === 6 ? "deep dive" : "morning"; return String(mode || "").toLowerCase(); }
+  function kind(mode, s){ var d = ymd(s); if (mode === "PM") return "evening"; if (mode === "MD") return "midday"; if (mode === "AM") return d && d.getDay() === 6 ? "deep dive" : "morning"; return String(mode || "").toLowerCase(); }
 
   /* tabs */
-  var tabs = ["brief","status","events","global","threads"];
+  var tabs = ["brief","status","events","global","record","threads"];
   function show(){
     var h = (location.hash || "#brief").slice(1), t = tabs.indexOf(h) >= 0 ? h : "brief";
     tabs.forEach(function(x){
@@ -199,7 +216,7 @@ h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
     list = list.filter(function(b){ return b && /^briefs\/[A-Za-z0-9._-]+\.md$/.test(String(b.file)); });
     if (!list.length) return;
     /* newest first: by date, then evening above morning on the same day */
-    var rank = {PM: 1, AM: 0};
+    var rank = {PM: 2, MD: 1, AM: 0};
     list.sort(function(a,b){ var d = String(b.date || "").localeCompare(String(a.date || "")); return d || ((rank[b.mode] || 0) - (rank[a.mode] || 0)); });
     function label(b){ return dm(b.date) + ", " + kind(b.mode, b.date); }
     var pick = $("#briefpick"), newer = $("#briefnewer"), older = $("#briefolder");
@@ -318,6 +335,49 @@ h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
       var a = src(x.source_url); if (a) d.appendChild(a);
       box.appendChild(d);
     });
+  });
+
+  /* track record */
+  function num(v){ var m = /-?\d[\d,]*\.?\d*/.exec(String(v || "")); return m ? parseFloat(m[0].replace(/,/g, "")) : NaN; }
+  function tally(list, key){ var o = {}; list.forEach(function(x){ var k = String(x[key] || "open").toLowerCase().split(/[ (]/)[0] || "open"; o[k] = (o[k] || 0) + 1; }); return o; }
+  function tallyText(o){ return Object.keys(o).sort().map(function(k){ return o[k] + " " + k; }).join(", "); }
+  Promise.all(["WL-EventLog.csv","WL-Tape.csv","WL-Rumours.csv","WL-Guidance.csv","WL-Misses.csv"].map(getText)).then(function(t){
+    var tape = {}; rows(t[1]).forEach(function(x){ tape[x.symbol] = x; });
+    var seen = {}, calls = rows(t[0]).filter(function(e){ var k = e.date + "|" + e.symbol; if (!String(e.call || "").trim() || seen[k]) return false; seen[k] = 1; return true; });
+    calls.sort(function(a, b){ return String(b.date).localeCompare(String(a.date)); });
+    var withc = 0, against = 0, flat = 0, none = 0, box = $("#rclist");
+    if (calls.length){ box.textContent = ""; }
+    calls.forEach(function(e){
+      var c = String(e.call), st = /broken|weaker|\btrim\b|\bexit\b/i.test(c) ? -1 : (/stronger|\badd\b/i.test(c) ? 1 : 0);
+      var p0 = num(e.close_at_call), tp = tape[e.symbol], p1 = tp ? num(tp.last_close) : NaN, mv = (p0 > 0 && p1 > 0) ? (p1 / p0 - 1) * 100 : NaN, v, cls = "";
+      if (!st) v = "No change call";
+      else if (isNaN(mv)){ v = "No price since"; none++; }
+      else if (Math.abs(mv) < 2){ v = "Flat since"; flat++; }
+      else if ((mv > 0) === (st > 0)){ v = "Moved with the call"; cls = "positive"; withc++; }
+      else { v = "Moved against the call"; cls = "negative"; against++; }
+      var d = el("div","th"), h = el("div","evhead");
+      h.appendChild(el("span","meta",dm(e.date))); h.appendChild(el("span","sym",e.symbol || "")); h.appendChild(el("span","pill " + cls, v));
+      if (!isNaN(mv)) h.appendChild(el("span","meta",(mv > 0 ? "+" : "") + mv.toFixed(1) + "% (" + p0 + " to " + p1 + (tp && tp.last_date ? ", " + dm(tp.last_date) : "") + ")"));
+      d.appendChild(h); d.appendChild(el("p", null, c)); if (e.event) d.appendChild(el("p","k",e.event)); box.appendChild(d);
+    });
+    var dir = withc + against + flat + none;
+    if (calls.length) $("#rcsum").textContent = calls.length + " calls, " + dir + " with a direction: " + withc + " moved with the call, " + against + " against, " + (flat + none) + " flat or without a later price." + (dir < 20 ? " This is a small sample, so read it as a log and not as a score." : "");
+    var ru = rows(t[2]);
+    if (ru.length){
+      $("#rrsum").textContent = ru.length + " rumours logged: " + tallyText(tally(ru, "status")) + ".";
+      var by = {}; ru.forEach(function(x){ var o = String(x.outlet || "Unknown").replace(/\s*\(.*$/, "").split(/[;,]/)[0].trim() || "Unknown"; (by[o] = by[o] || []).push(x); });
+      var tb = el("table"), hr = el("tr"); ["Outlet","Logged","Confirmed","Denied","Died","Open"].forEach(function(x){ hr.appendChild(el("th", null, x)); }); tb.appendChild(hr);
+      Object.keys(by).sort(function(a, b){ return by[b].length - by[a].length; }).forEach(function(o){ var c = tally(by[o], "status"), tr = el("tr"); [o, by[o].length, c.confirmed || 0, c.denied || 0, c.died || 0, c.open || 0].forEach(function(x){ tr.appendChild(el("td", null, String(x))); }); tb.appendChild(tr); });
+      $("#rrtab").appendChild(tb);
+    }
+    var gd = rows(t[3]); if (gd.length) $("#rgsum").textContent = gd.length + " management targets logged: " + tallyText(tally(gd, "status")) + ".";
+    var ms = rows(t[4]);
+    if (ms.length){
+      var fixed = ms.filter(function(x){ return /^fixed/i.test(x.status || ""); }).length;
+      $("#rmsum").textContent = ms.length + " items the briefs missed and later caught. " + fixed + " have a fix in place. Latest first.";
+      ms.slice().reverse().slice(0, 15).forEach(function(x){ var d = el("div","th"), h = el("div","evhead"); h.appendChild(el("span","meta",dm(x.found_on))); h.appendChild(el("span","sym",String(x.symbols || "").split(";").slice(0, 3).join(", "))); if (x.status) h.appendChild(el("span","meta",x.status));
+        d.appendChild(h); d.appendChild(el("p", null, x.what_was_missed || "")); if (x.why_missed){ var p = el("p"); p.appendChild(el("span","k","Why: ")); p.appendChild(document.createTextNode(x.why_missed)); d.appendChild(p); } $("#rmlist").appendChild(d); });
+    }
   });
 
   /* threads */
