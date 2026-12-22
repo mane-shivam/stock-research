@@ -26,6 +26,7 @@ This folder holds the working files for the twice-daily WL Event Brief, shown at
 | WL-Themes.csv | theme, kind, stance, strength, wl_symbols, exposure, evidence, evidence_date, source_url, flips_if, indicators, status, updated. The theme board (Step T): one row per standing tailwind or headwind. kind: demand, supply, cost, policy, capital, technology, sentiment. stance: tailwind, headwind, mixed, not assessed. strength: 1, 2 or 3. status: active, fading, closed. wl_symbols separated by semicolons. |
 | WL-LinkedGuidance.csv | date, entity, relation, wl_symbols, speaker, venue, metric, target, previous, by_when, read_across, source_url, status (open, met, missed, changed), checked_on. What parents, customers, suppliers and global peers say about the future that bears on WL names (Step G2). |
 | WL-Global.csv | date, run (AM or PM), gauge, value, change, note, source, source_date. The global mood gauges of each run (Step G1); the row whose gauge is `mood` holds the mood line. Keep the last 60 days. |
+| WL-SectorSites.csv | site, groups, url, runs (every or evening), tag (yes, no or if old), dates_on_list, covered_through, saved_at, status, fails, hits_30d, note. The trade-press and regulator pages read in Step N7, one row per site. Groups separated by semicolons. Add a row to have a site read. |
 | WL-RunLog.csv | run_ist, mode, window_start, sources_fresh, sources_stale, sources_failed, source_stamps, cuts, bottom_line. `cuts` also holds the search and StockScans call counts by bucket. Keep the last 90. |
 
 ## Rules
