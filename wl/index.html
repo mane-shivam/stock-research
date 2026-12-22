@@ -140,7 +140,7 @@ h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
   <div id="lglist"><p class="empty">Nothing logged yet.</p></div>
 </section>
 
-<style>.tabs{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}.tabs a{flex:none;white-space:nowrap}</style>
+<style>#view-record .th,#view-global .th{overflow-wrap:anywhere}</style>
 <section class="view" id="view-record" hidden>
   <h2 class="sec">Calls</h2>
   <p class="hint">Every call the desk has made, with the price at the call and the latest close the desk holds. Price since the call is one rough check. It does not prove a call right or wrong.</p>
@@ -356,7 +356,7 @@ h2.sec{font:600 1.15rem/1.2 var(--display);margin:0 0 4px}
       else if ((mv > 0) === (st > 0)){ v = "Moved with the call"; cls = "positive"; withc++; }
       else { v = "Moved against the call"; cls = "negative"; against++; }
       var d = el("div","th"), h = el("div","evhead");
-      h.appendChild(el("span","meta",dm(e.date))); h.appendChild(el("span","sym",e.symbol || "")); h.appendChild(el("span","pill " + cls, v));
+      h.appendChild(el("span","meta",dm(e.date))); var ss = String(e.symbol || "").split(/\s*;\s*/); h.appendChild(el("span","sym",ss.slice(0, 3).join(", ") + (ss.length > 3 ? " +" + (ss.length - 3) : ""))); h.appendChild(el("span","pill " + cls, v));
       if (!isNaN(mv)) h.appendChild(el("span","meta",(mv > 0 ? "+" : "") + mv.toFixed(1) + "% (" + p0 + " to " + p1 + (tp && tp.last_date ? ", " + dm(tp.last_date) : "") + ")"));
       d.appendChild(h); d.appendChild(el("p", null, c)); if (e.event) d.appendChild(el("p","k",e.event)); box.appendChild(d);
     });
