@@ -129,6 +129,13 @@ footer{padding:26px 0 60px;color:var(--muted);font-size:.84rem;border-top:1px so
 .prog b{color:var(--ink);font-weight:600}
 .sync{white-space:nowrap;margin-left:4px}
 .sync::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--muted);margin-right:6px;vertical-align:1px}
+.lk{font:inherit;font-size:.88rem;color:var(--accent);background:none;border:0;padding:6px 0;margin-left:6px;text-decoration:underline;cursor:pointer}
+#syncDlg{border:1px solid var(--line);border-radius:10px;padding:18px;max-width:min(28rem,92vw);background:var(--bg);color:var(--ink)}
+#syncDlg::backdrop{background:rgba(0,0,0,.45)}
+#syncDlg h2{font-size:1.1rem;margin:0 0 8px}
+#syncDlg p{font-size:.9rem;color:var(--muted);margin:0 0 10px}
+#syncDlg input{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);box-sizing:border-box}
+#syncDlg .row{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
 .prog.ok .sync::before{background:var(--accent)}
 #cont{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:14px}
 #cont:empty{display:none}
@@ -196,6 +203,13 @@ li.isread:hover .row,li.isread .row:focus-visible{opacity:.85}
 </main>
 <button id="up" type="button" aria-label="Back to top">↑</button>
 <div id="toast" role="status" hidden></div>
+<dialog id="syncDlg" aria-labelledby="syncH"><form id="syncForm">
+  <h2 id="syncH">Connect this device</h2>
+  <p>Read marks, saves, notes and your place are kept in one file on the website, so every device shows the same. To let this device change them, paste a GitHub token that can write to the stock-research repository. It is stored only in this browser.</p>
+  <label for="tokIn" class="note">GitHub token</label>
+  <input id="tokIn" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_...">
+  <div class="row"><button type="button" class="btn" id="syncCancel">Cancel</button><button type="submit" class="btn">Connect</button></div>
+</form></dialog>
 <noscript><p style="padding:20px">This library needs JavaScript to open the files.</p></noscript>
 
 <script>
@@ -211,18 +225,16 @@ const day=t=>new Date(t).toLocaleDateString('en-IN',{day:'numeric',month:'short'
 const IC={r:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',s:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3.5h12v17l-6-4.2-6 4.2z"/></svg>'};
 
 /* Reader state: one record per study {r:read, ra:read at, s:saved, n:note, o:opened at, t:changed at}.
-   Kept in this browser and, when signed in, in the reader's private store so it follows them across devices. */
+   Kept in this browser and in the website's shared state file (see the end of this script). */
 const LS='nv-marks-v1', LR='nv-resume-v1', LV='nv-view-v1';
 const lsGet=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
 const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-let M=lsGet(LS,{})||{}, resume=lsGet(LR,null), col=null, resRef=null, sync='local';
+let M=lsGet(LS,{})||{}, resume=lsGet(LR,null), sync='local', tok=lsGet('nv-gh-token',null);
 const V=lsGet(LV,{})||{};
 let sector=V.sector&&LIST.some(r=>r[2]===V.sector)?V.sector:'All', status=V.status||'all', sort=V.sort||'desk', current=null;
 const saveView=()=>lsSet(LV,{sector,status,sort});
 const mk=s=>M[s]||{};
-const timers={};
 function setMark(slug,patch){ M[slug]={...mk(slug),...patch,k:slug,t:Date.now()}; lsSet(LS,M); drawAll(); push(slug) }
-function push(slug){ if(!col)return; clearTimeout(timers[slug]); timers[slug]=setTimeout(()=>{ Promise.resolve(col.doc(slug).set(M[slug])).then(()=>setSync('synced'),()=>setSync('device')) },500) }
 function setSync(s){ sync=s; drawProg() }
 
 let tt;
@@ -251,9 +263,9 @@ function getDoc(slug){
 
 function drawProg(){
   const c=counts(), tot=readyIdx.length, pct=tot?c.r/tot*100:0;
-  const sl=sync==='synced'?'Synced to your account':sync==='device'?'Saved on this device only':'Saved on this device';
+  const sl={synced:'Saved to the website',view:'Showing marks from the website',pending:'Changes here are on this device only',offline:'Offline. Changes will save when you are back online',refused:'GitHub refused the token. Connect again',device:'Saved on this device only'}[sync]||'Checking the website';
   const p=$('#prog'); p.className='prog'+(sync==='synced'?' ok':'');
-  p.innerHTML=`<div class="pbar" role="progressbar" aria-label="Files read" aria-valuemin="0" aria-valuemax="${tot}" aria-valuenow="${c.r}"><i style="width:${pct.toFixed(1)}%"></i></div><p><b>${c.r}</b> of ${tot} read · <b>${c.s}</b> saved · <b>${c.n}</b> with notes <span class="sync">${sl}</span></p>`;
+  p.innerHTML=`<div class="pbar" role="progressbar" aria-label="Files read" aria-valuemin="0" aria-valuemax="${tot}" aria-valuenow="${c.r}"><i style="width:${pct.toFixed(1)}%"></i></div><p><b>${c.r}</b> of ${tot} read · <b>${c.s}</b> saved · <b>${c.n}</b> with notes <span class="sync">${sl}</span> <button type="button" class="lk" id="syncBtn">${tok?'Disconnect this device':'Connect this device'}</button></p>`;
 }
 const STATS=[['all','All'],['unread','Unread'],['saved','Saved'],['read','Read'],['notes','My notes']];
 function drawStat(){ const c=counts(), n={all:LIST.length,unread:c.u,saved:c.s,read:c.r,notes:c.n};
@@ -331,7 +343,7 @@ async function show(slug){
     file.innerHTML='<p class="msg">Opening the file…</p>';
     try{ const d=await getDoc(slug); const i=bySlug[slug], k=readyIdx.indexOf(i), p=readyIdx[k-1], n=readyIdx[k+1], nu=nextUnread(i);
       file.innerHTML=d.html+`<nav class="pn" aria-label="Other files">${p!=null?`<a href="#${LIST[p][0]}"><span>Previous file</span>${esc(LIST[p][1])}</a>`:'<span></span>'}${n!=null?`<a href="#${LIST[n][0]}"><span>Next file</span>${esc(LIST[n][1])}</a>`:'<a href="#library"><span>End of ready files</span>All files</a>'}</nav>`+(nu!=null?`<a class="nu" href="#${LIST[nu][0]}">Next unread: <b>${esc(LIST[nu][1])}</b></a>`:'');
-      const nb=`<details class="mynote" id="noteBox"${mk(slug).n?' open':''}><summary>My notes <span class="note">private to you</span></summary><textarea id="noteTa" rows="4" aria-label="My notes on ${esc(LIST[i][1])}" placeholder="Your own notes on this company. Saved as you type."></textarea><p class="note" id="noteSt">${mk(slug).n&&mk(slug).t?'Last changed '+day(mk(slug).t):''}</p></details>`;
+      const nb=`<details class="mynote" id="noteBox"${mk(slug).n?' open':''}><summary>My notes <span class="note">saved to the website, readable by anyone</span></summary><textarea id="noteTa" rows="4" aria-label="My notes on ${esc(LIST[i][1])}" placeholder="Your own notes on this company. Saved as you type."></textarea><p class="note" id="noteSt">${mk(slug).n&&mk(slug).t?'Last changed '+day(mk(slug).t):''}</p></details>`;
       const hero=file.querySelector('.hero'); if(hero)hero.insertAdjacentHTML('afterend',nb); else file.insertAdjacentHTML('afterbegin',nb);
       $('#noteTa').value=mk(slug).n||'';
       current=slug; autoDone=!!mk(slug).r; openedAt=Date.now(); document.title=LIST[i][1]+' · Niveshak business file';
@@ -347,7 +359,7 @@ function route(){ show(decodeURIComponent(location.hash.slice(1))||'library') }
 
 let rt;
 function saveResume(){ if(file.hidden||!current)return; clearTimeout(rt); const s=current;
-  rt=setTimeout(()=>{ if(s!==current)return; const on=file.querySelector('.sub a.on'); resume={slug:s,y:Math.round(scrollY),st:on?on.textContent.trim():'',t:Date.now()}; lsSet(LR,resume); if(resRef)Promise.resolve(resRef.set(resume)).catch(()=>{}) },1500) }
+  rt=setTimeout(()=>{ if(s!==current)return; const on=file.querySelector('.sub a.on'); resume={slug:s,y:Math.round(scrollY),st:on?on.textContent.trim():'',t:Date.now()}; lsSet(LR,resume); pushResume() },1500) }
 
 function spy(){
   const h=document.documentElement, max=h.scrollHeight-innerHeight;
@@ -394,28 +406,66 @@ addEventListener('claude:export',e=>{ if(e.detail&&e.detail.setRows)e.detail.set
 
 $('#ready').textContent=readyIdx.length; $('#sort').value=sort; drawChips(); drawAll(); route();
 
-/* Private per-reader store: newest change per study wins, so marks made on another device merge in. */
-(async()=>{ try{
-  const C=window.claude; if(!C||!C.use)return;
-  const [db,user]=await Promise.all([C.use('db'),C.use('user')]); if(!db||!user)return;
-  const id=await user.id(); if(!id)return;
-  const c=db.collection('data/users/'+id);
-  resRef=db.collection('data/users/'+id+'/lists/prefs').doc('resume');
-  c.onSnapshot(snap=>{
-    const cached=!!(snap.metadata&&snap.metadata.fromCache), remote={};
-    snap.docs.forEach(d=>{ const v=d.data(); const k=(v&&v.k)||d.id; if(k)remote[k]=v });
-    const up=[];
-    for(const k of new Set([...Object.keys(M),...Object.keys(remote)])){
-      const a=M[k], b=remote[k];
-      if(b&&(!a||(b.t||0)>=(a.t||0)))M[k]={...b};
-      else if(a&&(!b||(a.t||0)>(b.t||0)))up.push(k);
+/* Website-level reader store: one state file on the repository's `state` branch, shared by every device.
+   Anyone can read it; a device needs the owner's GitHub token to write. Newest change per study wins. */
+const GH={o:'mane-shivam',r:'stock-research',b:'state',p:'state.json'}, LT='nv-gh-token';
+const API=`https://api.github.com/repos/${GH.o}/${GH.r}/contents/${GH.p}`;
+let sha=null, dirty=false, busy=false, ft=null, slow=null;
+const b64e=str=>{ const u=new TextEncoder().encode(str); let o=''; for(let i=0;i<u.length;i+=8192)o+=String.fromCharCode.apply(null,u.subarray(i,i+8192)); return btoa(o) };
+const b64d=str=>new TextDecoder().decode(Uint8Array.from(atob(String(str||'').replace(/\s/g,'')),c=>c.charCodeAt(0)));
+const hdr=()=>({Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'});
+function merge(remote){
+  const R=(remote&&remote.marks)||{}; let up=false;
+  for(const k of new Set([...Object.keys(M),...Object.keys(R)])){
+    const a=M[k], b=R[k];
+    if(b&&(!a||(b.t||0)>=(a.t||0)))M[k]={...b};
+    else if(a&&(!b||(a.t||0)>(b.t||0)))up=true;
+  }
+  const d=remote&&remote.resume;
+  if(d&&d.slug&&(!resume||(d.t||0)>(resume.t||0))){ resume={...d}; lsSet(LR,resume); drawCont() }
+  else if(resume&&(!d||(resume.t||0)>(d.t||0)))up=true;
+  lsSet(LS,M); drawAll(); return up;
+}
+async function pull(){
+  try{
+    if(tok){
+      const r=await fetch(API+'?ref='+GH.b+'&t='+Date.now(),{headers:hdr(),cache:'no-store'});
+      if(r.status===401||r.status===403){ setSync('refused'); return false }
+      if(r.status===404){ sha=null; setSync('synced'); if(Object.keys(M).length||resume)queue(0); return true }
+      if(!r.ok)throw 0;
+      const j=await r.json(); sha=j.sha; let data={}; try{ data=JSON.parse(b64d(j.content)||'{}') }catch(e){}
+      const up=merge(data); setSync('synced'); if(up)queue(0); return true;
     }
-    lsSet(LS,M); col=c; if(!cached){ up.forEach(push); sync='synced' }
-    drawAll();
-  },()=>setSync('device'));
-  const s=await resRef.get();
-  if(s&&s.exists){ const d=s.data(); if(d&&d.slug&&(!resume||(d.t||0)>(resume.t||0))){ resume={...d}; lsSet(LR,resume); drawCont() } }
-}catch(e){ setSync('device') } })();
+    const r=await fetch(`https://raw.githubusercontent.com/${GH.o}/${GH.r}/${GH.b}/${GH.p}?t=`+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw 0;
+    setSync(merge(await r.json())?'pending':'view'); return true;
+  }catch(e){ setSync(tok?'offline':'device'); return false }
+}
+function queue(ms){ dirty=true; if(!tok){ setSync('pending'); return } clearTimeout(ft); ft=setTimeout(flush,ms==null?1200:ms) }
+async function flush(){
+  if(busy||!dirty||!tok)return; busy=true; dirty=false; clearTimeout(slow); slow=null;
+  try{
+    for(let i=0;i<4;i++){
+      const body={message:'Reader state',branch:GH.b,content:b64e(JSON.stringify({marks:M,resume}))}; if(sha)body.sha=sha;
+      const r=await fetch(API,{method:'PUT',headers:{...hdr(),'Content-Type':'application/json'},body:JSON.stringify(body)});
+      if(r.ok){ sha=(await r.json()).content.sha; setSync('synced'); break }
+      if(r.status===409||r.status===422){ if(!(await pull()))throw 0; dirty=false; clearTimeout(ft); continue }
+      if(r.status===401||r.status===403||r.status===404){ dirty=true; setSync('refused'); break }
+      throw 0;
+    }
+  }catch(e){ dirty=true; setSync('offline') }
+  busy=false; if(dirty&&sync==='synced')queue();
+}
+function push(){ queue() }
+function pushResume(){ dirty=true; if(tok&&!slow)slow=setTimeout(()=>{ slow=null; flush() },60000) }
+document.addEventListener('visibilitychange',()=>{ if(document.hidden){ if(dirty)flush() } else pull() });
+addEventListener('online',()=>{ if(dirty)flush(); else pull() });
+$('#prog').addEventListener('click',e=>{ if(!e.target.closest('#syncBtn'))return;
+  if(tok){ if(confirm('Stop saving to the website from this device? Marks already saved stay on the website.')){ tok=null; try{localStorage.removeItem(LT)}catch(x){} sha=null; pull() } }
+  else { $('#tokIn').value=''; $('#syncDlg').showModal() } });
+$('#syncForm').addEventListener('submit',e=>{ e.preventDefault(); const v=$('#tokIn').value.trim(); $('#syncDlg').close(); if(!v)return; tok=v; lsSet(LT,tok); setSync('local'); pull().then(ok=>{ if(ok&&dirty)flush() }) });
+$('#syncCancel').addEventListener('click',()=>$('#syncDlg').close());
+pull();
 }
 </script>
 </body>
