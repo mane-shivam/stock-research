@@ -1456,3 +1456,43 @@ Strengthens: Indian parent's margin recovers from 10.5%; operating cash holds wi
 Breaks: margin stays below 11.7%; supplier credit reverses; sold-bill balance rises above ₹423 crore; launches slip again.
 Linked entities: Anurang Jain (managing director), Bajaj Auto, Honda, Royal Enfield, Volkswagen, Mercedes (customers), Stöferle, Fondalpress, Maxwell (subsidiaries), Bosch, Continental (ABS rivals).
 Open threads: finance chief leaves 28 Feb 2027, no successor named; final braking rule (draft date 1 Apr 2028); Chennai brake plant, Apr to Jun 2027; sold-bill balance at Sep 2026 not disclosed.
+
+## AVALON | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Indian factories earn the profit; stock, customer bills and the US arm absorb the cash; lenders and shareholders fund the gap.
+KPIs:
+1. Operating cash ÷ profit: 32% FY22 to FY26, 13% H1 FY27.
+2. Borrowings ₹311 cr Sep 2026 (₹183 cr Mar).
+3. Operating margin 12.6% Q2 FY27 (10.8% FY26).
+4. Order book ₹2,367 cr Sep 2026, 14.9 months of sales (16.8 a year earlier).
+5. US factory loss ₹4.8 cr Q2 FY27.
+Strengthens: stock falls from ₹596 cr while sales grow; US factory breaks even by Mar 2027; orders stay above sales; Zollner money arrives.
+Breaks: another year of cash well below profit; more customer bills sold to banks (₹39.6 cr Mar 2026); margin under 8% (Crisil's downgrade trigger); clean energy (29% of sales) falls as in FY24; campus funded by debt.
+Linked entities: Zollner (JV partner); Kyosan, Wabtec's Faiveley, Collins (2023 offer document); Syrma SGS, Kaynes, Cyient DLM (peers).
+Open threads: warrant allotment, ₹106.25 cr upfront; Revos closing, early Feb 2027; Q3 results about 14 Feb 2027; Srinivasan reclassification; Oragadam budget; next auditor at 2027 AGM.
+
+## SJVN | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: New plants raised operating profit from ₹2,230 cr (FY23) to ₹3,350 cr (FY26), but interest and depreciation took more than all of that gain and tax rose in FY26, so profit fell from ₹1,359 cr to ₹642 cr. Loans filled a five-year cash gap of ₹25,492 cr.
+KPIs:
+1. Cash after plant, interest and leases: −₹1,248 cr, H1 FY27.
+2. Borrowings: ₹33,428 cr, Sep 2026.
+3. Solar and Buxar companies' loss: ₹80 cr, Q2 FY27.
+4. Customer dues: ₹2,440 cr, Sep 2026.
+5. Buxar availability: 71.5%, Q1 FY27, against an 85% norm.
+Strengthens: Buxar profit in FY27; final tariff accepts most of the ₹1,337 cr under scrutiny; dues fall; Khavda's 900 MW starts by March 2027.
+Breaks: Buxar refund order; Himachal takes back projects carried at ₹4,215 cr without full repayment; new write-downs in March 2027; centre's stake below 51%.
+Linked entities: Government of India, Himachal Pradesh, NHPC, NTPC, Uttar Pradesh Power, Bihar utilities, Central Coalfields, REC, Power Finance, IREDA.
+Open threads: chairman's charge ends about 31 Jan 2027; Q3 results by mid-Feb 2027; second Buxar unit's tariff; High Court case; Etalin payment; September 2027 refinancing.
+
+## SOUTHBANK | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: a cleaned-up Kerala bank whose growth now rests on gold and corporate loans (81% of loan growth in the year to Sep 2026). The promised cut in corporate share has not happened.
+KPIs:
+1. Net interest margin 3.33% (Q2 FY27).
+2. Yield on loans 8.55% against cost of deposits 5.00% (Q2 FY27).
+3. Gold 24.3% of loans (Sep 2026), loan-to-value 65.3% (Jun 2026).
+4. Corporate 39.4% of loans (Sep 2026).
+5. New bad loans ₹231 cr (H1 FY27).
+Strengthens: margin of 3.36% or more with loan yield rising; corporate share nearing 35%; FY27 new bad loans under ₹800 cr; cards restarted with RBI clearance.
+Breaks: gold auction losses or loans above RBI value caps; deposit cost rising faster than loan yield; loans 31 to 90 days late well above ₹679 cr; digital loss above ₹46 cr a quarter.
+Linked entities: no parent or promoter; IIFL Finance, Rupeek, Fedfina, Axio, OneCard; peers Karur Vysya, City Union, CSB, Federal; Kotak and SBI mutual funds.
+Open threads: gold grams and loan count; expected-loss and risk-weight rules on 1 Apr 2027; permanent compliance head; new risk head on 30 Dec 2026; December quarter results.
+
