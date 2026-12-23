@@ -1,12 +1,12 @@
 site,groups,url,runs,tag,dates_on_list,covered_through,saved_at,status,fails,hits_30d,note
-indianchemicalnews,G11;G10;G8,https://www.indianchemicalnews.com/news/news_list,every,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
-chemicalweekly,G11;G10,https://chemicalweekly.com/latestnews,every,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
+indianchemicalnews,G11;G10;G8,https://www.indianchemicalnews.com/news/news_list,every,yes,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
+chemicalweekly,G11;G10,https://chemicalweekly.com/latestnews,every,if old,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 chemanalyst,G11,https://www.chemanalyst.com/NewsAndDeals/NewsHome,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
 chemindigest,G11,https://www.chemindigest.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 agrospectrum,G11,https://agrospectrumindia.com/feed,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 dgtr,G11;G8;G19,https://www.dgtr.gov.in/en/anti-dumping-investigation-in-india,evening,if old,no,,,tested,0,,22 Dec: opened with the fetch tool
-fiercepharma,G9;G10,https://www.fiercepharma.com/rss/xml,every,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
-medicaldialogues_pharma,G9;G10,https://medicaldialogues.in/news/industry/pharma,every,yes,no,,,tested,0,,22 Dec: opened with the fetch tool
+fiercepharma,G9;G10,https://www.fiercepharma.com/rss/xml,every,yes,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
+medicaldialogues_pharma,G9;G10,https://medicaldialogues.in/news/industry/pharma,every,yes,no,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 fda_warning_letters,G9;G10;G12,https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters,evening,yes,yes,,,tested,0,,"22 Dec: opened tagged, later hit the fetch service limit; retry once"
 fda_press,G9;G10,https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 biospectrum,G9;G10,https://www.biospectrumindia.com/category/pharma/page-1.html,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
@@ -14,18 +14,18 @@ biospace,G10,https://www.biospace.com/,evening,if old,yes,,,tested,0,,22 Dec: op
 biopharmadive,G10,https://www.biopharmadive.com/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 medicaldialogues_hospitals,G12,https://medicaldialogues.in/news/health/hospital-diagnostics,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 medtechdive,G12,https://www.medtechdive.com/topic/medical-devices/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
-mercom,G5;G20,https://www.mercomindia.com/feed,every,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
-tndindia,G5,https://www.tndindia.com/feed/,every,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
+mercom,G5;G20,https://www.mercomindia.com/feed,every,yes,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
+tndindia,G5,https://www.tndindia.com/feed/,every,if old,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 powerline,G5,https://powerline.net.in/news,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
 energetica,G5,https://www.energetica-india.net/news,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 pvmagazine_india,G5,https://www.pv-magazine-india.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 energystorage_news,G5,https://www.energy-storage.news/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 datacenterdynamics,G5;G14,https://www.datacenterdynamics.com/en/news/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
-bharatshakti,G6,https://bharatshakti.in/feed/,every,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
+bharatshakti,G6,https://bharatshakti.in/feed/,every,yes,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 raksha_anirveda,G6,https://raksha-anirveda.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 breakingdefense,G6,https://breakingdefense.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 defensenews,G6,https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
-autocarpro,G7,https://www.autocarpro.in/news,every,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
+autocarpro,G7,https://www.autocarpro.in/news,every,if old,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 evreporter,G7,https://evreporter.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 rushlane,G7,https://www.rushlane.com/feed,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 ttnews,G7,https://www.ttnews.com/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
@@ -37,10 +37,10 @@ lngprime,G18;G8,https://lngprime.com/feed/,evening,if old,yes,,,tested,0,,22 Dec
 constructionworld,G18,https://www.constructionworld.in/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 equipmentindia,G18,https://www.equipmentindia.com/,evening,if old,no,,,tested,0,,22 Dec: opened with the fetch tool
 machinemaker,G18,https://themachinemaker.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
-digitimes,G17;G6,https://www.digitimes.com/rss/daily.xml,every,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
+digitimes,G17;G6,https://www.digitimes.com/rss/daily.xml,every,yes,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 trendforce,G17,https://www.trendforce.com/news/,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
 evertiq,G17;G6,https://evertiq.com/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
-entrackr,G13;G3;G2,https://entrackr.com/rss,every,if old,yes,,,tested,0,,"22 Dec: opened once, failed once (client error); retry once"
+entrackr,G13;G3;G2,https://entrackr.com/rss,every,if old,yes,,,failed (fetch refused 23 Dec AM),1,,"22 Dec: opened once, failed once (client error); retry once"
 inc42,G13;G3;G2,https://inc42.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 musicbusinessworldwide,G13,https://www.musicbusinessworldwide.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 telecomtalk,G14,https://telecomtalk.info/feed/,evening,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
@@ -48,21 +48,21 @@ lightreading,G14,https://www.lightreading.com/rss.xml,evening,if old,yes,,,teste
 hospitalitybiz,G15,https://hospitalitybizindia.com/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 dairynews7x7,G15,https://dairynews7x7.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 dairyreporter,G15,https://www.dairyreporter.com/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
-undercurrent,G15,https://www.undercurrentnews.com/feed/,every,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
+undercurrent,G15,https://www.undercurrentnews.com/feed/,every,if old,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 seafoodsource,G15,https://www.seafoodsource.com/news,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 swiss_watch_exports,G15,https://www.fhs.swiss/eng/statistics.html,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 idex,G16,https://www.idexonline.com/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 rapaport,G16,https://rapaport.com/news/,evening,yes,no,,,tested,0,,22 Dec: opened with the fetch tool
-fibre2fashion,G19,https://www.fibre2fashion.com/news/,every,yes,yes,,,tested,0,,22 Dec: opened with the fetch tool
+fibre2fashion,G19,https://www.fibre2fashion.com/news/,every,yes,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 just_style,G19,https://www.just-style.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 apparelresources,G19,https://apparelresources.com/feed/,evening,yes,yes,,,partial,0,,22 Dec: plain copy dated 9 Nov; tagged reads hit the fetch service limit
-aerotime_indigo,G20,https://www.aerotime.aero/airline/indigo,every,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
+aerotime_indigo,G20,https://www.aerotime.aero/airline/indigo,every,if old,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 maritimegateway,G20,https://www.maritimegateway.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 splash247,G20,https://splash247.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 skift,G4;G15,https://skift.com/feed/,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
 healthcareitnews,G4,https://www.healthcareitnews.com/home/feed,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
-rbi_press,G2;G3,https://www.rbi.org.in/pressreleases_rss.xml,every,no,yes,,,tested,0,,22 Dec: opened with the fetch tool
-rbi_notifications,G2;G3,https://www.rbi.org.in/notifications_rss.xml,every,no,yes,,,tested,0,,22 Dec: opened with the fetch tool
+rbi_press,G2;G3,https://www.rbi.org.in/pressreleases_rss.xml,every,no,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
+rbi_notifications,G2;G3,https://www.rbi.org.in/notifications_rss.xml,every,no,yes,,,failed (fetch refused 23 Dec AM),1,,22 Dec: opened with the fetch tool
 asiainsurancereview,G3,https://www.asiainsurancereview.com/News,evening,yes,no,,,tested,0,,22 Dec: opened with the fetch tool
 cafemutual,G1,https://cafemutual.com/,evening,if old,no,,,tested,0,,22 Dec: opened with the fetch tool
 livelaw,all,https://www.livelaw.in/google_feeds.xml,evening,if old,yes,,,tested,0,,22 Dec: opened with the fetch tool
