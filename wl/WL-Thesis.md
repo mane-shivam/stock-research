@@ -930,3 +930,37 @@ Strengthens: Unbilled work turns into cash in H2. Company-basis margin reaches t
 Breaks: Unbilled work keeps rising. The client does not confirm the outcome-based contract. Commercial margin falls again. Goodwill is written down.
 Linked entities: No promoter; largest holder Nadathur Fareast (21.87%); acquired BioPharm, Cake, Warn and Sisua; customers and suppliers not named; reference points IQVIA, Veeva and ICON.
 Open threads: 12 Jan 2027: US lawsuit final hearing. Early 2027: Q3 results and BioPharm earn-out of up to about ₹168 cr. February to March 2027: contract confirmation. About May 2027: FY27 results. During 2027: new company secretary. 1 June 2028: Cake payment.
+
+## RAILTEL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Telecom on its own fibre earns 78% of segment profit (H1 FY27), while government projects bring most of the growth at a 4.0% margin. The question is whether the ₹12,282 cr order book turns into cash.
+KPIs:
+1. Project margin 4.0%, telecom 24.0% (H1 FY27)
+2. Bills over six months old ₹960 cr, 44% of all bills (Mar 2026)
+3. Cash after equipment and leases −₹263 cr (H1 FY27); FY26 −₹15 cr
+4. Expected credit loss ₹32 cr (Q2 FY27); FY26 ₹24 cr
+5. Sales growth 20.3% (H1 FY27) against 20% (May) and 25% (July) outlooks
+Strengthens: old bills below ₹960 cr and cash after equipment and leases above zero for FY27; project margin above 4%; data-centre sales of ₹300 cr in FY27 (FY26 ₹202 cr).
+Breaks: another quarterly credit loss of ₹32 cr or more; more lost awards (₹884 cr, Oct 2025 to Sep 2026); a rating cut from AA; first bank borrowing to fund bills.
+Linked entities: Ministry of Railways (72.84%), Techno Electric (Noida), Quadrant Future Tek (Kavach), Bihar Education Project Council, 3i Infotech (arbitration), ICRA.
+Open threads: Notes 11 and 54 differ in scope on who owes the bills; share of the Maharashtra award (estimated ₹1,136 cr); five vacant independent seats; finance director's status; Noida by May 2027.
+
+## CAPLIPOINT | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Makes, imports and distributes low-cost medicines in Latin America; sterile injections for the US. Operating margin 35.2% in H1 FY27, cash and investments ₹1,542 cr, borrowings ₹0.8 cr.
+KPIs:
+1. Operating cash ÷ profit: 57% in H1 FY27 (Sep 2026); 81% in FY26.
+2. Customer bills plus stock less supplier bills: ₹1,159 cr (Sep 2026); ₹959 cr (Mar 2026).
+3. US sales ₹264.0 cr, pre-tax margin 18.8% (H1 FY27); Q2 margin 12.6%.
+4. Operating margin 35.4% (Q2 FY27).
+5. Plant items listed as still to be spent add up to ₹720–870 cr (Nov 2026); ₹510 cr (May 2026). Not reconciled by the company.
+Strengthens: FDA lifts the plant's grade after a new inspection; FY27 operating cash nears profit; COL-II done by Aug 2027.
+Breaks: FDA warning letter or import alert at Gummidipoondi; receivables stay above 129 days with stock above ₹544 cr; borrowing to finish plants.
+Linked entities: Caplin Steriles, Caplin One Labs, Caplin Point Far East, Eight Roads and F-Prime (about 25.7% of Caplin Steriles on conversion, calculated), Gland Pharma, Balaxi.
+Open threads: The ten FDA observations; where the ₹23.0 cr credit-loss allowance was charged; El Salvador receipts; ₹27.4 cr insurance claim.
+
+## JUBLPHARMA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Sales rise on time; profit and cash come later than promised. Montreal, under an FDA warning letter, explains ₹111 cr of the ₹130 cr fall in H1 FY27 EBITDA while plant spending peaks.
+KPIs: 1) Montreal loss: ₹157 cr H1 FY27, about ₹84 cr in Q2. 2) Operating margin: 10.1% Q2 FY27; H2 guided mid-teens. 3) Net debt: ₹2,637 cr Sep 2026, about ₹4,000 cr guided for Mar 2027; plus ₹711 cr of plant bills, mostly bank-financed at Mar 2026. 4) Imaging-drug margin: 32% Q2 FY27 (50% FY24). 5) Cash after plant, interest and leases: -₹666 cr H1 FY27.
+Strengthens: FDA close-out at Montreal; SPECT supply normal by Mar 2027; line 3 commercial revenue in H2 FY28; signed line 4 contracts.
+Breaks: H2 margin near 11%; FDA import refusal; net debt above 4.25x EBITDA at 31 Mar 2027; line 3 date moves again; lowest rating at AA- or below.
+Linked entities: Bhartia family trusts, Lantheus, Curium, SHINE, Novartis, Pierre Fabre, Bracco, Gland Pharma, Syngene, Piramal Pharma, Jubilant Ingrevia, Bajaj Finance.
+Open threads: Q3 results about Feb 2027; MIBG filing and line 4 transfers by Mar 2027; bond test 31 Mar 2027; PET plants from Oct 2027; DEFINITY contract ends 31 Dec 2027.
