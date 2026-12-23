@@ -146,11 +146,11 @@
 "checked": ""
 },
 "bse": {
-"built": "2026-12-17",
+"built": "2026-12-24",
 "checked": ""
 },
 "cdsl": {
-"built": "2026-12-17",
+"built": "2026-12-24",
 "checked": ""
 },
 "mcx": {
@@ -497,7 +497,7 @@
 "checked": ""
 },
 "centum-electronics": {
-"built": "2026-12-18",
+"built": "2026-12-24",
 "checked": ""
 },
 "astra-microwave-products": {
@@ -537,7 +537,7 @@
 "checked": ""
 },
 "carborundum-universal": {
-"built": "2026-12-20",
+"built": "2026-12-24",
 "checked": ""
 },
 "windlas-biotech": {
@@ -623,7 +623,7 @@
 "errors": 3
 },
 "britannia-industries": {
-"built": "2026-12-23",
+"built": "2026-12-24",
 "checked": "2026-12-23",
 "errors": 2
 },
@@ -648,7 +648,7 @@
 "errors": 2
 },
 "caplin-point-laboratories": {
-"built": "2026-12-23",
+"built": "2026-12-24",
 "checked": "2026-12-23",
 "errors": 6
 },
@@ -763,7 +763,7 @@
 "errors": 8
 },
 "cartrade-tech": {
-"built": "2026-12-23",
+"built": "2026-12-24",
 "checked": "2026-12-23",
 "errors": 5
 },
