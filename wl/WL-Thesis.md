@@ -1496,3 +1496,159 @@ Breaks: gold auction losses or loans above RBI value caps; deposit cost rising f
 Linked entities: no parent or promoter; IIFL Finance, Rupeek, Fedfina, Axio, OneCard; peers Karur Vysya, City Union, CSB, Federal; Kotak and SBI mutual funds.
 Open threads: gold grams and loan count; expected-loss and risk-weight rules on 1 Apr 2027; permanent compliance head; new risk head on 30 Dec 2026; December quarter results.
 
+## COFORGE | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Size has been bought with new shares and debt while existing growth is modest. Q2 FY27 sales rose 53.6% on the year; the company's organic figure was 3.8% on the previous quarter.
+KPIs:
+1. Organic growth, company figure: 3.8% on the quarter (Q2 FY27)
+2. Borrowings: ₹5,646 cr (Sep 2026; Mar 2026 ₹400 cr)
+3. Parent operating cash: −₹301 cr (H1 FY27; H1 FY26 +₹148.6 cr)
+4. Margin after depreciation: 16.0% company, 14.3% desk (Q2 FY27)
+5. One outcome-based customer: 17% of group bills and contract assets (Mar 2026)
+Strengthens: Encora grows in line with the company. Free cash flow exceeds profit in FY27. The outcome-based customer's share falls as cash arrives.
+Breaks: The March 2027 quarter misses the 17% margin guide. Sales on the outcome-based contract are reversed. Another purchase is paid for in shares. Crisil cuts AA+.
+Linked entities: No promoter; Encora sellers AI Altius and Encora Holdco (21.17%); subsidiary Cigniti; customers Sabre, HMRC, SITA; partners Appian and Pega; peers Persistent, Mphasis, LTM, Globant.
+Open threads: 22 Jan 2027: Q3 results. About May 2027: FY27 results. 30 June 2027: lock-in ends on half the sellers' shares. 2027 annual meeting: auditor vote. 23 Apr 2029: USD 550 million loan due. No date: board audit outcome, final Encora accounting.
+
+## CRAFTSMAN | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Growth has cost more cash than the business makes. FY22 to FY26 operating cash was ₹2,253 cr against ₹4,550 cr of plant, interest and leases. Debt and two share sales filled the gap.
+KPIs:
+1. Cash after plant, interest and leases: −₹1,888 cr (H1 FY27; FY26 −₹1,114 cr)
+2. Aluminium segment margin: 7.50% (Q2 FY27; a year earlier 11.75%)
+3. Net debt to operating profit: 2.35× (Sep 2026; Mar 2026 2.84×)
+4. Inventory: ₹2,511 cr (Sep 2026; Mar 2026 ₹1,745 cr)
+5. Largest customer: 13.16% of sales (FY26; FY24 19.42%)
+Strengthens: Net debt reaches the guided 1.7–1.8 times by March 2027. Customers agree aluminium compensation. Stock falls.
+Breaks: Net debt to operating profit reaches 2.50 to 2.75 times on Crisil's measure, its downgrade level. Aluminium margin falls below 7.50%. New equity is raised again. The Sunbeam land is unsold at 31 March 2027.
+Linked entities: Promoter Srinivasan Ravi; subsidiaries DR Axion, Sunbeam and Fronberg Guss; customers Hyundai, Kia, Mahindra, Hero and Maruti; suppliers not named; peers Endurance and Sansera.
+Open threads: 31 Dec 2026: EATA purchase, cap ₹150 cr. 7 Jan 2027: Sunbeam ₹55 cr machinery sale. Early 2027: Q3 capex against ₹500–600 cr. FY28: operating profit against ₹1,850 cr.
+
+## IVALUE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Profit is steady but cash is not. The distributor waits for customers' money and leans on makers' credit. H1 FY27 profit was ₹39 cr while operating cash was −₹97 cr.
+KPIs:
+1. Operating cash: −₹97 cr (H1 FY27; FY26 +₹108 cr)
+2. Customer dues: ₹1,083 cr (Sep 2026; Mar 2026 ₹973 cr)
+3. Bills six months or more overdue: ₹99.82 cr (Mar 2026; Mar 2025 ₹50.85 cr)
+4. Gross billings: ₹1,372.8 cr (H1 FY27, down 8.1%)
+5. Two unnamed customers above 10% each: 25.4% of revenue booked (FY26)
+Strengthens: Second-half billings reach the ₹2,124 cr needed for the 20% FY27 target. Working capital falls below 40 days (48 in Sep 2026). Overdue bills shrink.
+Breaks: FY27 operating cash is negative. Another partner defaults. Borrowings rise above ₹70.96 cr. ICRA cuts the A+ rating.
+Linked entities: Promoters Sunilkumar Pillai and Krishna Raj Sharma; subsidiary Quantanxt; makers Check Point, Forcepoint, Hitachi Vantara, Arista, Imperva and Tenable; peers Redington and Rashi Peripherals.
+Open threads: Early 2027: Q3 billings and five to six deals above ₹100 cr. 31 Mar 2027: gross debt against ₹40–60 cr. Apr to Jun 2027: acquisition, dividend, buyback or bonus decision. Mid-2027: overdue bills in annual report.
+
+## LENSKART | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Accounting rules keep shop rent out of operating cost, so profit measures look stronger than cash. H1 FY27 operating cash was ₹848 cr, but rent took ₹461 cr and capex ₹484 cr.
+KPIs:
+1. Cash after capex, rent and interest: −₹103 cr (H1 FY27; H1 FY26 −₹17 cr)
+2. Lease liabilities: ₹3,271 cr (Sep 2026; Mar 2026 ₹2,877 cr)
+3. Group margin after rent, company figure: 13.8% (Q2 FY27; Q2 FY26 11.1%)
+4. India same-store growth: 20.8% (Q2 FY27; Q2 FY26 14.8%)
+5. Inventory: ₹1,488 cr (Sep 2026; Mar 2026 ₹1,037 cr)
+Strengthens: Cash after rent and capex turns positive for FY27. Festive stock unwinds. Margin after rent keeps rising.
+Breaks: The cash gap repeats in H2 FY27. India same-store growth falls below 14.8%. Hyderabad slips past November 2027. IPO money is spent while the gap remains.
+Linked entities: Founder Peyush Bansal; Owndays, Meller; frame supplier Baofeng (70%, now a subsidiary); customers are individuals; holders SVF II, Platinum Jasmine, Steadview; peers Titan EyeCare, Warby Parker, EssilorLuxottica.
+Open threads: Early 2027: Q3 stock, leases and cash. 31 Mar 2027: about 600 net new stores for FY27. Mid 2027: customs appeal status. About Nov 2027: Hyderabad start. Through Nov 2028: ₹1,620 cr of unspent IPO money.
+
+## M&M | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Two balance sheets are reported as one. In H1 FY27 the vehicle and tractor parent made ₹10,246 cr of operating cash while the group, with its lender, used ₹673 cr.
+KPIs:
+1. Automotive margin: 8.82% (Q2 FY27; Q2 FY26 9.50%)
+2. Parent cash after capex, leases, interest and dividends: ₹806 cr (H1 FY27; H1 FY26 ₹2,036 cr)
+3. Borrowings, Sep 2026: group ₹149,385 cr; parent ₹527 cr
+4. Government grants receivable: ₹5,693 cr (Mar 2026; Mar 2025 ₹3,197 cr)
+5. Group loans overdue above 90 days: 3.42% (Mar 2026; Mar 2025 4.07%)
+Strengthens: Automotive margin regains 9.50%. Incentive money is shown as received in cash. The parent still funds its capex and dividends in FY27.
+Breaks: Automotive margin falls below June quarter's 7.71%. Parent cash after dividends turns negative. SUV capacity misses 82,000 a month in March 2027. Lender write-offs exceed FY26's ₹2,336 cr.
+Linked entities: Mahindra Finance, SML Mahindra, Last Mile Mobility; associate Tech Mahindra; buyer Agrinas (Indonesia); suppliers not named; peers Maruti Suzuki, Tata Motors, Escorts Kubota.
+Open threads: About Feb 2027: Q3 results. Mar 2027: electric capacity of 12,000 a month. About May 2027: FY27 parent cash and grants. By June 2027: five launches. During 2027: truck and bus transfer, Last Mile listing.
+
+## PERSISTENT | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: A company that grew for ten years on its own cash raised large debt around its bid for Nagarro. In Q2 FY27 sales rose 30.2% while profit after tax fell 25.4%, partly on ₹185 cr of bid costs.
+KPIs:
+1. Operating margin before depreciation: 13.6% (Q2 FY27; Q2 FY26 19.1%)
+2. Bonds and commercial paper: ₹7,600 cr (raised Nov 2026; borrowings nil in Mar 2026)
+3. Five largest clients: 38.1% of sales (Q2 FY27; Q2 FY26 32.9%)
+4. Work done but not invoiced: ₹1,220 cr (Sep 2026; Sep 2025 ₹828 cr)
+5. Software licence purchases: ₹531 cr (Q2 FY27; Q2 FY26 ₹216 cr)
+Strengthens: Management's margin rises above 15.0%. Nagarro closes by March 2027. Quarterly sales reach $500 million.
+Breaks: Nagarro is not settled by 30 Sep 2027, so ₹4,500 cr of bonds fall due early. A rating is cut from AA+. A loan condition is missed. Bills over six months overdue exceed ₹250 cr.
+Linked entities: Founder Anand Deshpande; target Nagarro; lender Barclays; clients and partners Microsoft, AWS, Google Cloud, IBM; suppliers not named; peers Coforge, L&T Technology Services, EPAM, Globant.
+Open threads: Jan 2027: Q3 results. By 31 Mar 2027: Nagarro completion. 30 Sep 2027: first loan test. 5 Nov 2027: ₹600 cr paper due. 28 Dec 2027: bridge loan due.
+
+## PWL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Students pay first, so cash runs ahead of profit. Online earns the money while classrooms still lose it after rent. Online made ₹312 cr in H1 FY27 on management's measure.
+KPIs:
+1. Offline result after rent, management's measure: −₹108 cr (H1 FY27; H1 FY26 −₹120 cr)
+2. Sales growth: 20.8% (H1 FY27; FY27 guide above 30%)
+3. Cash after assets, interest and leases: ₹528 cr (H1 FY27); −₹30 cr without the rise in other liabilities, which include advance fees
+4. Other income: ₹201 cr against pre-tax profit of ₹126 cr (H1 FY27)
+5. Unspent IPO money, company figure: ₹1,765.46 cr (Sep 2026)
+Strengthens: Offline nears breakeven for FY27. Full-year profit is positive. Pre-tax profit exceeds other income.
+Breaks: FY27 ends in a loss. FY27 sales growth stays below 30%. IPO money again goes outside its stated uses. Learners per Vidyapeeth centre fall below 1,515.
+Linked entities: Founders Alakh Pandey and Prateek Boob; Xylem, Utkarsh, Guiding Light, College Vidya; TeamLease EdTech (pending); customers are households; suppliers include Google and Meta; rivals ALLEN and Aakash.
+Open threads: Early 2027: Q3 results, TeamLease EdTech closing. 28 Feb 2027: AI tutor paid launch. 31 Mar 2027: FY27 targets. July 2027: Punjab university admissions. June 2028: next acquisition payments.
+
+## RAYMOND | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: The clothing and property businesses have left. FY26 reported profit was ₹5,361 cr but the remaining engineering business earned ₹54 cr. It has not covered plant, interest and leases in any year from FY24.
+KPIs:
+1. Cash after plant, interest and leases: −₹71 cr (H1 FY27; FY26 −₹168 cr)
+2. Aerospace sales growth: 55.6% (H1 FY27; FY26 26.0%)
+3. Operating margin before other income: 11.5% (Q2 FY27; FY26 10.6%)
+4. Borrowings less cash, deposits and short-term investments: ₹307 cr (Sep 2026)
+5. Minority owners' share of profit: 31% (H1 FY27)
+Strengthens: Full-year cash after these costs turns positive. A funding plan for the Andhra plant is published. Warrant holders convert.
+Breaks: The new Andhra plant misses December 2027. Aerospace growth falls below the guided mid-20s. The July 2026 warrants lapse. The denim venture needs more parent cash.
+Linked entities: Promoter J K Investors; subsidiaries JK Maini Precision and JK Maini Global Aerospace; venture Raymond UCO Denim; customers Safran and Pratt & Whitney; suppliers not named; peer Sundram Fasteners.
+Open threads: Early 2027: Q3 aerospace and aftermarket sales. Jan to Mar 2027: guide vane sales. By July 2027: ₹80 cr warrant deposit matures. Jan 2028 and May 2028: warrant windows end.
+
+## SHAILY | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Pen injectors have overtaken home-furnishing parts, so growth is large but narrow. One unnamed customer was 45.66% of FY26 sales. Two audited reports give different FY25 figures for the largest customer.
+KPIs:
+1. Healthcare sales: ₹317.5 cr (H1 FY27; H1 FY26 ₹175.7 cr)
+2. Devices delivered: 1.94 crore (H1 FY27; FY27 target above 3.6 crore)
+3. Largest customer: 45.66% of sales (FY26)
+4. Cash after plant, interest and leases: ₹13.88 cr (H1 FY27; FY26 ₹23.52 cr)
+5. Net receivables: ₹273.91 cr (Sep 2026; Mar 2026 ₹214.81 cr)
+Strengthens: The FY25 customer figure is reconciled. The second new pen line passes qualification. Receivables are collected.
+Breaks: FY27 deliveries miss 3.6 crore. Healthcare sales fall below ₹175 cr a quarter. Pen prices fall more than the 15% management plans for. Promoters sell more shares.
+Linked entities: Promoters the Sanghvi family; subsidiaries in the UK, Dubai and Abu Dhabi; names listed by the company: IKEA, Dr Reddy's and Sanofi; suppliers not named; peer Ypsomed.
+Open threads: Early 2027: Q3 devices against 1.04 crore. Jan to Mar 2027: first chip-tray shipments. During 2027: Abu Dhabi funding and any use of the ₹500 cr share authority. By March 2028: Abu Dhabi plant selling.
+
+## SHILPAMED | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Profit has recovered but capital is still waiting for a return. Unfinished plant and development assets were ₹1,051 cr in Sep 2026, 38% of shareholders' funds. Most launches that would use them are dated FY28 or later.
+KPIs:
+1. Cash after assets, interest and leases: ₹6 cr (H1 FY27; FY26 −₹77 cr)
+2. Trade payables: ₹266 cr (Sep 2026; Mar 2026 ₹142 cr)
+3. Operating margin: 26.9% (Q2 FY27; FY26 28.2%)
+4. Bills over a year overdue: ₹43.49 cr (Mar 2026; Mar 2025 ₹24.41 cr)
+5. Borrowings: ₹664 cr (Sep 2026)
+Strengthens: Cash after capex stays positive without more supplier credit. US regulator clears Jadcherla Unit IV. Dated launches happen on time.
+Breaks: Operating margin falls below 26%. FY28 launches slip again. Development assets are written off. Promoters sell more shares.
+Linked entities: Promoters the Bhutada and Inani families; subsidiaries Shilpa Pharma Lifesciences and FTF Pharma; partners Unicycive, Amneal, Orion, Cristália and Sun Pharma; suppliers not named; peers Laurus Labs and Divi's.
+Open threads: Early 2027: Q3 payables and FTF accounting. 25 Mar 2027: US decision on Unicycive's drug. 31 Mar 2027: peptide lines and Aflibercept India launch. By Dec 2027: Fujifilm agreement or none.
+
+## SOLARA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Over FY22 to FY26 operating cash did not cover finance costs and shareholders paid down the debt. The recovery leans on Strides, a related buyer. In FY26 its purchases rose ₹113.33 cr while group sales rose ₹85.22 cr.
+KPIs:
+1. Strides share of sales: 24.07% (FY26; FY25 16.84%)
+2. Owed by Strides: ₹173.50 cr (Sep 2026; Mar 2026 ₹160.45 cr)
+3. Cash after plant, finance costs and leases: −₹31.95 cr (H1 FY27)
+4. Base business operating margin: 23.6% (Q2 FY27; Q2 FY26 19.2%)
+5. Promoter shares pledged: 68.02% (10 Dec 2026)
+Strengthens: Strides pays down its balance. Sales to other customers grow. Net debt falls below ₹450 cr by March 2027.
+Breaks: Lenders invoke pledged shares. Strides goes above the guided 26% of FY27 sales. The ibuprofen or Vizag review brings a write-down. Operating margin falls below about 9%, a level Crisil names for a rating cut.
+Linked entities: Promoters Arun Kumar Pillai and Devicam Capital; customer Strides Pharma Science; subsidiary Synthix; suppliers not named; peers IOL Chemicals and Aarti Drugs.
+Open threads: Mid-January 2027: ibuprofen and Vizag review. Early 2027: Q3 receivables against ₹506 cr. 31 Mar 2027: five US drug filings. Mid-2027: Strides balance and going-concern wording in annual report.
+
+## TATACONSUM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Sales tripled from FY17 to FY26 but return on equity did not move, because deals were paid for largely with new shares. It was 7.45% in FY18 and 7.38% in FY26.
+KPIs:
+1. Return on equity: 7.4% (FY26; FY23 7.7%)
+2. India branded margin: 11.14% (Q2 FY27; Q2 FY26 11.49%)
+3. Cash after plant, leases and interest: ₹33 cr (H1 FY27; H1 FY26 −₹93 cr)
+4. Goodwill and other intangibles: 56% of total assets (Sep 2026)
+5. Supplier bills financed by third parties: ₹1,140 cr (Mar 2026; Mar 2025 ₹1,251 cr)
+Strengthens: India branded margin rises toward the 17% goal. FY27 operating cash beats FY26's ₹2,422 cr. Tea sales value grows.
+Breaks: FY27 margin gain misses the guided 50 to 70 basis points. India branded margin falls again. Goodwill is written down beyond FY26's ₹16 cr. Vietnam Plant No. 2 slips past early 2027.
+Linked entities: Tata Sons; Capital Foods (80%), Organic India, Tata Starbucks (joint venture); buyer BigBasket; suppliers Amalgamated Plantations and Kanan Devan Hills; peers Hindustan Unilever, Nestlé India, Britannia.
+Open threads: Early 2027: Q3 results, Vietnam start. About Feb 2027: last 20% of Capital Foods. About May 2027: FY27 results. 2027 annual meeting: auditor vote. Mar 2028: Starbucks at 1,000 stores (505 in Sep 2026).
+
