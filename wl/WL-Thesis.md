@@ -624,3 +624,159 @@ Strengthens: volume growth holds once the GST cut is in the base; milk and nutri
 Breaks: margin below 22% with advertising still outgrowing sales; an adverse FSSAI order that changes formula sales; the ₹1,336.8 cr income tax claims upheld.
 Linked entities: Nestlé S.A., Maggi Enterprises, Dr. Reddy's (venture, 49%), Apollo Healthco, Mondelez, ITC, Hindustan Unilever, Tata Consumer, Britannia
 Open threads: new nutrition and chocolate heads 1 Jan 2027; Q3 results late Jan 2027; FY27 results Apr 2027; auditor's term ends 2027; Khordha opening date; Nanjangud consents; licence fee vote by Jul 2029
+
+## AKUMS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Contract drug maker whose FY26 cash jump came from one unnamed European customer's advance (₹954 cr per management), not from sales. No sales are booked under that contract yet.
+KPIs:
+1. Operating margin: 14.5%, Q2 FY27
+2. Contract manufacturing sales: ₹2,079 cr, H1 FY27
+3. Cash from operations: ₹256 cr, H1 FY27
+4. Pledged bank balances: ₹1,499 cr of ₹1,681 cr, Mar 2026
+5. Customer advances: ₹1,032 cr, Mar 2026
+Strengthens: European dossiers approved and a first purchase order; Zambia sales booked; pledged deposits released; API unit breaks even.
+Breaks: European supply slips past FY28; Zambia dispatch moves again; margin falls below the 14 to 15% FY27 guidance; tax (₹156 cr) or pricing (₹52.7 cr) demand upheld, neither provided for.
+Linked entities: Pure and Cure Healthcare, Akumentis (subsidiaries); Oriflame (customer); Zambian government (buyer); peers Innova Captab, Windlas Biotech, Granules India. Suppliers not named.
+Open threads: Dec quarter results, early 2027; Zambia dispatch and European approval, Jan to Mar 2027; pledge note in FY27 results, about May 2027; first Zambia sales and Baddi phase 1, Apr to Jun 2027; first European supplies, FY28.
+
+## SYNGENE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Contract research and manufacturing firm that built plant ahead of work that then slowed. Supply of one Zoetis drug stopped and the company says discovery clients left.
+KPIs:
+1. Sales: ₹832.7 cr, down 8.6%, Q2 FY27
+2. Operating margin: 17.7%, Q2 FY27
+3. Cash from operations: minus ₹143.2 cr, H1 FY27
+4. Unfinished plant: ₹1,141 cr, Sep 2026
+5. Two largest customers: 37.2% of sales, FY26
+Strengthens: Zoetis batches delivered and an FY28 order follows; Bayview manufacturing starts; a new Biocon Park customer; full-year operating cash turns positive.
+Breaks: no Zoetis order for FY28; more discovery clients leave; FY27 sales fall by more than single digits; Bayview approval slips past 2028.
+Linked entities: Biocon (parent, 52.32%); customers Zoetis, Bristol Myers Squibb, Amgen, Baxter; peers Sai Life Sciences, Aragen, Anthem Biosciences, Lonza. Suppliers not named.
+Open threads: Dec quarter results, early 2027; finance chief's exit date and successor, by Mar 2027; Zoetis deliveries, Jan to Mar 2027; FY27 results, about Apr to May 2027; Bayview manufacturing, FY28; Baxter term ends, Mar 2028; first Bayview approval, H2 2028 (management's best case).
+
+## BAJAJHCARE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Drug ingredient maker whose growth has been paid for by lenders and new shareholders more than by customers. It is building three plants while sales turn slowly into cash.
+KPIs:
+1. Cash from operations: ₹15.69 cr, H1 FY27 (FY27 guidance: above ₹30 cr)
+2. Spent on fixed assets: ₹60.96 cr, H1 FY27
+3. Borrowings: ₹267.52 cr, Sep 2026
+4. Receivable days: 135, Sep 2026 (management's count)
+5. Bills over three years overdue: ₹37.50 cr, Mar 2026
+Strengthens: receivable days reach the 110 to 120 aim; a named customer signs for a new plant; first European contract sales.
+Breaks: old bills grow again or more booked income is reversed; plant dates slip; borrowings rise or shares are sold to fund capex.
+Linked entities: Genrx (Nashik plant); Threotech (licensor, per company); Vijay Kedia (investor); peers IOL Chemicals, Granules India, Solara, Aarti Pharmalabs. No customer or supplier named in filings.
+Open threads: Dec quarter results and shareholding pattern, early 2027; peptide plant built, Genrx control and money for Dahej and Tarapur N-178, by 31 Mar 2027; FY27 accounts, about May 2027; new plants starting, Apr to Sep 2027; European sales, by Mar 2028.
+
+## ENTERO | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Medicine distributor built by buying local distributors. Margin and profit have risen but operations used ₹98 cr of cash in total over FY22 to FY26 and borrowing now funds growth.
+KPIs:
+1. Operating margin: 5.3%, Q2 FY27
+2. Cash from operations: minus ₹46.54 cr, H1 FY27
+3. Receivables: ₹1,460.69 cr, Sep 2026
+4. Borrowings: ₹793.88 cr, Sep 2026
+5. Bills over six months overdue: ₹186.90 cr, Mar 2026
+Strengthens: FY27 operating cash reaches half of operating profit, as guided; receivables fall; growth holds as acquired sales fade.
+Breaks: second-half cash stays negative; net debt passes the board's limit of 2 times operating profit; old bills rise or are written off; another large customer default.
+Linked entities: OrbiMed (promoter, 38.00%); suppliers Roche, Abbott, Servier, Biodis, Wipro GE; GenWorks (planned investment); Anand Chemiceutics (51.51% owned); MedPlus (listed, mainly retail). No large customer named.
+Open threads: Dec quarter results, about Feb 2027; GenWorks ₹20 cr investment closed or lapsed, by 31 Mar 2027; net debt and sums owed on acquisitions, 31 Mar 2027; FY27 results and FY28 guidance, about May 2027; partner buy-outs, during 2027.
+
+## PRIVISCL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Aroma chemical maker whose profit has grown faster than tonnes sold. Its plant is near full, so growth now rests on new capacity.
+KPIs:
+1. Volume growth: 4%, Q2 FY27 (management estimate)
+2. Operating margin before other income: 26.3%, Q2 FY27
+3. Sales: ₹1,427 cr, up 15.3%, H1 FY27 (FY27 guidance: at least 20%)
+4. Cash after plant, interest and leases: ₹107 cr, H1 FY27
+5. Unfinished plant: ₹453 cr, Sep 2026
+Strengthens: Phase 1 tonnes sell; named buyers commit to Phase 2; cash stays positive as capex rises.
+Breaks: volume growth stays near 4% with new capacity open; FY27 margin ends below about 25%; Phase 2 slips; capex rises above about ₹1,400 cr; promoters sell more.
+Linked entities: Privi Fine Sciences (promoter-owned, merging); Prigiv (51% owned, Givaudan 49%); customers (per company) Givaudan, Symrise, dsm-firmenich, Procter & Gamble, Reckitt; peers Oriental Aromatics, Camlin Fine Sciences; rival BASF. Suppliers not named.
+Open threads: merger hearing, 14 Jan 2027, completion due before 31 Mar 2027; Dec quarter results, early 2027; new annual contracts, Jan to Mar 2027; FY27 results with tonnes sold, about May 2027; Phase 2 completion, Jun to Sep 2027, sales from Oct 2027.
+
+## SWIGGY | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Food delivery earns a segment profit and Instamart quick commerce loses more than that. Share sales have funded the gap.
+KPIs:
+1. Food delivery segment result: ₹349 cr, Q2 FY27
+2. Instamart segment result: minus ₹764 cr, Q2 FY27
+3. Cash used after assets, leases and interest: ₹1,695 cr, H1 FY27
+4. Trade payables: ₹3,558 cr, Sep 2026
+5. Trade receivables: ₹5,124 cr, Sep 2026
+Strengthens: Instamart's loss narrows as orders grow; cash use falls after supplier balances settle; food delivery margin holds without larger discounts.
+Breaks: Instamart's rupee loss widens; cash use rises once suppliers are paid; new-venture losses grow; another share sale.
+Linked entities: no promoter; MIH India Food Holdings (21.06%); Swiggy Instamart, Swiggy Networks (subsidiaries); Trustroot (paid in its shares for Lynks); peers Eternal (Zomato, Blinkit), Zepto. Suppliers not named.
+Open threads: Dec quarter results, early 2027 (Instamart margin, cash break-even outside new ventures, store count); Toing verdict, by about Mar 2027; FY27 results, about May 2027; Instamart inventory switch, by about mid-2027; no date: ₹327 cr tax notice and Competition Commission case 16 of 2021.
+
+## SHADOWFAX | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Profit has arrived faster than spare cash. H1 FY27 profit was ₹133 cr while cash after assets, leases and interest was −₹44 cr.
+KPIs:
+1. Two unnamed customers above 10% each: 64.47% of sales (FY26; FY25 60.06%)
+2. Cash after assets, leases and interest: −₹44 cr (H1 FY27; H1 FY26 +₹54 cr)
+3. Operating margin: 6.75% (Q2 FY27)
+4. Lease liabilities: ₹364 cr (Sep 2026; Mar 2026 ₹247 cr)
+5. Lost-shipment cost, company figure: 5.0% of revenue (Q2 FY27)
+Strengthens: Audited share of the large customers falls. FY27 cash after assets, leases and interest is positive. Lost-shipment cost reaches the company's 4% goal.
+Breaks: Large-customer share rises again. The cash shortfall repeats. Rent goes above 3.5% of revenue. Capex exceeds the guided 3.8–4% of revenue.
+Linked entities: Promoters Abhishek Bansal and Vaibhav Khandelwal; subsidiary CriticaLog; customers Meesho, Flipkart, Zepto and Amazon; suppliers not named; peers Delhivery and Blue Dart.
+Open threads: Early 2027: Q3 results against the 38–40% FY27 sales guide. Jan to Mar 2027: two sorting machines and 100 dark stores (70 in Sep 2026). 31 Mar 2027: Borzo and WeFast purchase. About May 2027: customer note in FY27 results.
+
+## AARTIPHARM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Plant spending has exceeded operating cash every year since FY25 and borrowing filled the gap. H1 FY27 profit rose to ₹148 cr from ₹67 cr while operating cash fell.
+KPIs:
+1. Cash from operations: ₹30 cr (H1 FY27; H1 FY26 ₹97 cr)
+2. Stock ₹794 cr and net receivables ₹685 cr (Sep 2026)
+3. Borrowings: ₹836 cr (Sep 2026; Mar 2026 ₹686 cr)
+4. Operating margin: 22.1% (Q2 FY27; Q1 25.4%)
+5. Promoter holding: 39.66% (Sep 2026; Jun 2026 42.86%)
+Strengthens: Stock and receivables fall as H2 contract sales arrive. FY27 contract sales grow the guided 40 to 50%.
+Breaks: Stock, receivables and debt keep rising. Contract sales miss the guide. Promoters sell or pledge more. A Tarapur permit is refused.
+Linked entities: Gogri family promoters; Ganesh Polychem (50%); demerged from Aarti Industries; customers and suppliers not named; peers Shilpa Medicare, Alivus and Concord Biotech.
+Open threads: 5 and 25 Jan 2027: US tariff comments and hearing. Early 2027: Q3 results. 31 Mar 2027: capex of ₹350 to ₹400 cr and peptide laboratory. No date: Tarapur renewal (14 Dec 2026 entry, no visible outcome) and stamp duty petition.
+
+## UNOMINDA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Sales grow fast at a steady margin, but plant takes more cash than operations bring in. FY22 to FY26 ended ₹1,622 cr short after plant, interest and leases.
+KPIs:
+1. Cash after plant, interest and leases: −₹202 cr (H1 FY27; FY26 −₹60 cr)
+2. Operating margin: 11.0% (Q2 FY27)
+3. Borrowings excluding leases: ₹2,700 cr (Sep 2026)
+4. Supplier bills: ₹3,289 cr (Sep 2026; Mar 2026 ₹2,582 cr)
+5. Project list: ₹1,628 cr spent of ₹5,287 cr (Sep 2026, company figures)
+Strengthens: Operating cash grows with sales. Khed powertrain phase 1 starts by March 2027. Margin stays within the guided 10.5 to 11.5%.
+Breaks: Supplier credit reverses and debt rises. Budgets or dates slip again. A loan condition is missed again. The Inovance approval changes.
+Linked entities: Minda family promoters; Inovance, Tachi-S and TG Minda ventures; award givers Maruti Suzuki, Toyota Kirloskar and Honda Motorcycle; suppliers not named; peers Bosch, Endurance and Lumax Industries.
+Open threads: 24 Dec 2026: ₹200 cr of debt due. 4 Jan 2027: ₹50 cr debenture due. Early 2027: Q3 results. 15 Mar 2027: ₹100 cr commercial paper due. Mid-2027: annual report on the waived loan and two large customers.
+
+## LAURUSLABS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Contract work drives growth, but plant is paid for before it earns. This line fell from ₹2,167 cr in FY23 to ₹922 cr in FY24.
+KPIs:
+1. Small-molecule contract sales, company figure: ₹875 cr (Q2 FY27, up 86%)
+2. Cash from operations: ₹805 cr (H1 FY27; H1 FY26 ₹1,093 cr)
+3. Cash after plant, interest and leases: −₹147 cr (H1 FY27)
+4. Inventory: ₹2,659 cr (Sep 2026; Mar 2026 ₹2,342 cr)
+5. Receivables overdue over a year: ₹158 cr (Mar 2026; Mar 2025 ₹66 cr)
+Strengthens: Inventory unwinds into cash. Contract sales hold above ₹875 cr a quarter. Old receivables are collected.
+Breaks: Contract sales reverse as in FY24. Operating cash keeps falling while plant spending rises. Net debt passes the company's ₹3,000 cr ceiling.
+Linked entities: Promoter vehicle NSN Holdings; Laurus Synthesis and Laurus Bio; KRKA venture (49%); ImmunoAdoptive (34.89%); customers and suppliers not named; peers Divi's, Anthem and Sai Life.
+Open threads: By 31 Dec 2026: new Bio plant qualified. Early 2027: Q3 results. By 31 Mar 2027: Galenvs and SI&C deals, merger order. Mid-2027: KRKA first phase. By March 2028: plant spending against ₹3,000 cr.
+
+## SAILIFE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Operations earn cash, but plant, interest and leases have taken more in every year from FY22 to FY26. Short-term bank debt now funds much of the build.
+KPIs:
+1. Sales: ₹1,213 cr (H1 FY27, up 17.3%)
+2. Cash after plant, interest and leases: −₹422 cr (H1 FY27; H1 FY26 −₹200 cr)
+3. Bank borrowing: ₹448 cr, of which ₹418 cr due within a year (Sep 2026; Mar 2026 ₹95 cr)
+4. Net unbilled work: ₹511 cr (Mar 2026; Mar 2025 ₹396 cr)
+5. Largest customer, unnamed: about 12.2% of revenue (FY26)
+Strengthens: H2 sales beat H1. The new Bidar block brings revenue. Unbilled work falls relative to sales.
+Breaks: Short-term debt grows or is not rolled over. Unbilled work and old bills rise. Bidar's second block slips again.
+Linked entities: Promoters K Ranga Raju and K Krishnam Raju; promoter firm Marigold Partners; customers and suppliers not named; peers Divi's, Laurus Labs, Anthem and Syngene.
+Open threads: Early 2027: Q3 results. Jan or Feb 2027: Telangana ground-breaking. From Mar 2027: term loan instalments. 31 Mar 2027: capex of ₹1,100–1,300 cr and animal health phase 1. Oct to Dec 2027: second Bidar block.
+
+## ZETWERK | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Sales grow on outside money. The business used ₹4,959 cr after plant, interest and leases from April 2023 to September 2026.
+KPIs:
+1. Cash from operations: −₹675 cr (H1 FY27; H1 FY26 −₹1,260 cr)
+2. Manufacturing segment margin: 5.9% (Q2 FY27)
+3. Order backlog, company figure, unaudited: ₹14,595 cr (Sep 2026)
+4. Borrowings before offer money: ₹2,411 cr (Sep 2026)
+5. Inventory: ₹1,829 cr (Sep 2026; Mar 2026 ₹1,250 cr)
+Strengthens: FY27 operating cash is zero or better, as guided. ₹2,160 cr of loans is repaid from the offer. The civil business is sold.
+Breaks: H2 operating cash stays negative. Loan repayment is not confirmed. The civil business needs more provisions. Old unpaid invoices grow.
+Linked entities: Promoters Amrit Acharya and Srinath Ramakkrushnan; customers CG and Hitachi (management), Siemens Gamesa (press); suppliers NALCO, Hindustan Zinc and Tata Steel; alternatives Dixon, Kaynes and Jabil.
+Open threads: 18 Jan 2027: anchor lock-in ends. Early Feb 2027: OGOEnergy closing. Early 2027: Q3 results. 31 Mar 2027: loan repayment. About Apr 2027: Innoven debentures. No date: civil sale and Teesta arbitration (₹88.6 cr owed).
