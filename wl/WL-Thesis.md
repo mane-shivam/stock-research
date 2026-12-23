@@ -173,6 +173,16 @@ Brokers (30 days): Bernstein downgrade to Market-Perform (16 Dec); Jefferies Buy
 Linked entities: KOTAKBANK (potential holder), IIHL/Hinduja group, RBI.
 Open threads: T49.
 
+From the business file (23 Dec 2026):
+KPIs:
+1. Margin: 3.23% (Q2 FY27; June 3.35% without one-offs)
+2. Vehicle bad loans: ₹3,313 cr (Sep 2026; Mar 2024 ₹971 cr)
+3. CASA share: 27.93% (Sep 2026; Mar 2025 32.81%)
+4. Return on assets: 0.87% (Q2 FY27; aim 1% by the March 2027 quarter)
+5. Loan growth without dollar-deposit lending: 6.3% (year to Sep 2026; reported 11.4%)
+Breaks: A new prior-period charge. Dollar deposits leave when the lock-in ends. Core capital (15.55%) falls below 11%. Fresh micro defaults with guarantee claims refused.
+Linked entities: Hinduja promoters (15.82%; 42.78% of it pledged); BFIL; Kotak group (may hold up to 9.99%); peers Federal, Axis, HDFC and ICICI Bank.
+
 ## TVSMOTOR | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
 
 Why on the list (desk draft, to correct): a leading two-wheeler maker with the largest electric two-wheeler share and a growing export business; capital allocation and family governance are the open questions.
@@ -974,7 +984,7 @@ KPIs:
 4. CG Power unfilled orders ₹21,820 cr, power margin 25% (Sep 2026)
 5. Group operating cash less plant: −₹443 cr (H1 FY27); parent +₹321 cr
 Strengthens: Steel cost is recovered. Trucks reach EBITDA breakeven in the March 2027 quarter. CG Semi's packaging line starts to bill.
-Breaks: The parent funds electric vehicles beyond the ₹250 cr left of its range. Truck breakeven slips again. CG Power's orders or margin fall. Kavach orders lapse. AA+ rating is cut.
+Breaks: The parent funds electric vehicles beyond the ₹250 cr left of its range. Truck breakeven slips again. CG Power's orders or margin fall. Kavach, approved on 26 Oct 2026, brings no deliveries. AA+ rating is cut.
 Linked entities: Murugappa group (44.10%); CG Power (56.27%); Shanthi Gears (73.16%); TI Clean Mobility; customers Hyundai, Wonder Cement, Power Grid, Renesas; peers APL Apollo, Hitachi Energy, Mahindra.
 Open threads: Feb 2027: Q3 results. May 2027: truck result, supplier finance. Mid-2027: CG Semi line two. Mar 2028: PM E-DRIVE ends.
 
@@ -998,3 +1008,50 @@ Strengthens: FY27 margin of 7.5% or more without duty or derivative gains; posit
 Breaks: gross margin below 14.6% in the December quarter; receivables or late bills rising again; working capital cycle above CARE's 200 days; a derivative loss not shown separately in that quarter's results filing.
 Linked entities: Melorra (August Jewellery), Sennes, Dubai unit; peers Titan, Kalyan, P N Gadgil; ICRA, CARE.
 Open threads: Dec quarter results, Feb 2027 (expected); Melorra completion, Feb 2027; commercial paper due 8 and 30 Mar 2027; source of the ₹103 cr derivative gain; excise case.
+
+## VENUSPIPES | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Growth has come from tonnes, not from profit a kilo, which by management's count was ₹62 in Q2 FY27 against ₹64 a year earlier. From FY22 to FY26 plant took ₹587 cr against ₹182 cr of operating cash. New shares of ₹372 cr are now replacing bank debt.
+KPIs:
+1. Operating profit a kilo, pipes: ₹62 (Q2 FY27; a year earlier ₹64)
+2. Net profit: ₹26.0 cr (Q2 FY27; ₹24 to ₹26 cr for seven quarters)
+3. Bank debt: ₹382 cr (Sep 2026), before ₹344 cr of planned repayments
+4. Supplier finance: ₹180.6 cr (Mar 2026; Mar 2023 ₹22 cr)
+5. Use of welded lines: above 60% (Q2 FY27)
+Strengthens: Spools of ₹70 cr and fittings of ₹40 to ₹50 cr arrive in H2 FY27. Profit a kilo passes ₹65 (FY26). Debt stays down after repayment.
+Breaks: Freight and power costs stay with the company. New pierced seamless capacity cuts prices. Overdue supplier bills (₹187.6 cr, 63% of payables) keep rising. Cash credit is drawn again. Volume growth misses 15%.
+Linked entities: Promoters Kothari, Megharam and Jayantiram Choudhary, Patel (43.71%); BHEL; one unnamed data-centre customer; peers Ratnamani and Scoda Tubes.
+Open threads: Early 2027: Q3 results, second part of spool plant. April 2027: use of issue money. Dec 2027: duty on Chinese seamless pipe ends. No date: pollution consent for 48,000 tonnes.
+
+## GVT&D | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Unfilled orders are flat since March at ₹21,443 cr but the mix has changed. Better-paid exports ran down by about ₹1,005 cr in 18 months while an HVDC job came in that should bring no significant sales in FY27 or FY28. The parent buys 29.5% of sales and borrows spare cash.
+KPIs:
+1. Orders ÷ sales: 0.93× (H1 FY27)
+2. Export orders ÷ export sales: 0.87× (H1 FY27); 0.58× in FY26
+3. EBITDA margin: 27.1% (Q2 FY27); guidance mid-20s
+4. Customer advances: ₹1,270 cr (Mar 2026; ₹305 cr a year before)
+5. Lent to group pool: ₹850 cr (Sep 2026); approved limit ₹5,100 cr
+Strengthens: Barmer (6,000 MW) is booked. US order of up to $151 million signed. Base orders pass ₹7,000 cr in FY27.
+Breaks: Orders stay below sales. Margin falls under the mid-20s. Term loans to the group begin or the parent guarantee lapses. Advances run down with no new large order.
+Linked entities: GE Vernova Inc. (51%); LM Wind; UK Grid Solutions; Grid Solutions SAS; customers Power Grid, Adani group; peers Hitachi Energy, Siemens Energy, CG Power.
+Open threads: 31 Dec 2026: guarantee ends. Jan 2027: Q3 results. Apr 2027: valve line. 15 May 2027: US approval ends. Sep 2027: lending vote.
+
+## CGPOWER | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Power orders and margin run ahead of cash and of the other lines. In FY26 the group earned ₹1,199 cr, took in ₹702 cr from operations and spent ₹778 cr on plants.
+KPIs:
+1. Unfilled orders, own company: ₹21,820 cr, power ₹18,964 cr (Sep 2026)
+2. Power margin: 25.1% (Q2 FY27; FY23 11.1%)
+3. Industrial margin, group: 8.1% (H1 FY27; FY23 16.0%)
+4. Operating cash less plant: −₹290 cr (H1 FY27); cash cycle 49 days (Mar 2026)
+5. Issue money used: ₹660 cr of ₹3,000 cr (Sep 2026)
+Strengthens: Kavach units are delivered and billed. Industrial margin passes 10%. Receivable days fall below 86. CG Semi line two starts customer approval in mid-2027.
+Breaks: The ₹433.34 cr Kavach order, approved for supply on 26 Oct 2026, is cancelled. Power margin falls as rivals add plants. Overdue bills rise above ₹854 cr. A tax tribunal rules against it (₹1,318 cr of demands).
+Linked entities: Tube Investments (56.27%); GG Tronics; Axiro; CG Semi; Renesas; customers Power Grid, Tallgrass, Indian Railways; peers Hitachi Energy, Siemens Energy, GE Vernova, ABB India.
+Open threads: 8 Jan 2027: ₹1,200 cr deposits mature. Late Jan 2027: Q3 results. About 30 Jan 2027: Kavach year ends if counted from the order. 30 Jun 2027: Waluj consent ends. Mid-2027: line two.
+
+## CUMMINSIND | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Sales still grow but less of each rupee stays. Q2 FY27 sales +4.1% and operating profit -27.1%. Costlier materials on fixed-price orders are the main cause. Group purchases and the parent's fees are a second layer.
+KPIs: 1) Gross margin 32.1% (Sep 2026 quarter; 36.5% a year ago). 2) Other expenses ₹319 cr, 9.7% of revenue (Sep 2026 quarter). 3) Group purchases 58.6% of materials cost (H1 FY27; 55.0%). 4) Distribution sales +13.5% (H1 FY27; 20% potential stated). 5) Support fee to Cummins Inc alone ₹213.01 cr (FY26; ₹102.93 cr in FY25; ₹113.80 cr in H1 FY27, derived).
+Strengthens: Gross margin back above 34.9%. No new parent true-up. Distribution nearer 20%. Named data-centre orders.
+Breaks: Gross margin recovers but operating margin does not. Cummins Inc's support fee above ₹213.01 cr in FY27. Large orders lost to Kirloskar or Baudouin sets. March 2026 GST demands of ₹229.74 cr become a cost.
+Linked entities: Cummins Inc (51%), CTIPL, Tata Cummins, Cummins Limited UK, Valvoline Cummins, Powerica, Kirloskar Oil Engines, Sterling Green Power.
+Open threads: Q3 results by mid-Feb 2027. CTIPL plant consent 28 Feb 2027. Royalty agreement ends 31 Mar 2027. Kothrud consent 30 Apr 2027. Size of the Q2 true-up.
