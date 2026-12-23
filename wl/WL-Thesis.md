@@ -1266,3 +1266,24 @@ Strengthens: retention back at 93% to 94%; group premium at or above market; FY2
 Breaks: FY27 group fee rate below 2.72%; share loss in a second quarter; largest customer (37.20% of FY26 revenue) cuts fee or volume; state insurers move work to HITPA; adverse order in the Ranchi or GST search.
 Linked entities: Medimatter (promoter), Medi Assist Insurance TPA, Paramount TPA, Mayfair, Star Health, SBI General, MIT, HITPA, Vidal, FHPL, MDIndia.
 Open threads: expense-limit panel report 31 Dec 2026; Paramount legal merger (IRDAI clarifications answered, no approval reported); Q3 results Feb 2027; April renewals; tax credit leaves twelve-month profit after Mar 2027; ₹46.5 cr tax case at Supreme Court.
+
+## PTCIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Profit has moved to the titanium arm Aerolloy (67% of FY26 profit) faster than cash or outside customers have. FY22 to FY26 profit was ₹243 cr while operations used ₹80 cr.
+KPIs: 1. Cash from operations: −₹8.54 cr in H1 FY27. 2. Aerolloy sales to its own parent: 56% in FY26. 3. Group operating margin: 25.1% in Q2 FY27. 4. Unfinished plant: ₹460 cr, Sep 2026. 5. Trac profit: ₹0.03 cr in H1 FY27.
+Strengthens: Airbus, Safran or HAL qualification turning into production orders; a year of positive operating cash; scrap furnace and rolling mill producing.
+Breaks: March 2027 quarter profit well below ₹59.91 cr; 400-tonne contract late past Nov 2027; court ruling for Raheja Leasing (64,800 shares or ₹94.73 cr); more loans to Trac (₹53.45 cr, Sep 2026); bills over a year late above ₹24.66 cr.
+Linked entities: Aerolloy, Trac Precision, Safran, Airbus, BrahMos, HAL, BAE Systems, Blue Origin, Honeywell; peers MIDHANI, Azad Engineering, Howmet.
+Open threads: use of the ₹1,800 cr issue, where ₹621.25 cr is for acquisitions with no target (CRISIL report, Feb 2027); Dec 2026 results; products behind the ₹38.40 cr development asset; new independent director by about 12 Feb 2027; rolling mill, still being installed in Oct 2026.
+
+## NEPHROPLUS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: India's largest dialysis chain by the study it paid for, with most profit now earned abroad. FY26 margin before group fees: India 6.9%, overseas 44.7%; after fees: parent 14.0%, overseas 33.2% (the file's calculation).
+KPIs:
+1. India margin before group fees: 5.9% (H1 FY27); 13.0% (FY25).
+2. Overseas margin before group fees: 41.9% (H1 FY27); 46.9% (H1 FY26).
+3. Other expenses: 20.4% of revenue (Sep 2026 quarter).
+4. Bad-debt charge: 2.5% of revenue (H1 FY27).
+5. Offer money used on Indian clinics: ₹18.74 cr of ₹129.11 cr (Sep 2026).
+Strengthens: India profit before fees above ₹66.8 cr a year; bad-debt charge below 2%; Saudi tender won.
+Breaks: PhilHealth cuts the 6,350 peso rate; Uzbek zero tax ends; Andhra phases lost; Saudi losses grow without a tender win.
+Linked entities: PhilHealth, Uzbek health ministry, Quadria (Edoras), Investcorp, Bessemer, Polar Capital, Tibbiyah, DCDC, Diaverum.
+Open threads: Andhra phases ended Oct 2026, outcome not disclosed; Saudi bids and West Bengal contract Feb 2027; new India chief by 28 Feb 2027; Bihar contract Jun 2027; lock-in ends mid-June 2027; Uzbek tax decision ₹1.46 cr.
