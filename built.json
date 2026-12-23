@@ -706,5 +706,15 @@
 "built": "2026-12-23",
 "checked": "2026-12-23",
 "errors": 8
+},
+"man-industries-india": {
+"built": "2026-12-23",
+"checked": "2026-12-23",
+"errors": 27
+},
+"nsdl": {
+"built": "2026-12-23",
+"checked": "2026-12-23",
+"errors": 7
 }
 }

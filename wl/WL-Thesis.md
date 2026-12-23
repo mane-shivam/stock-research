@@ -1094,3 +1094,29 @@ Strengthens: Research margin returns above 21%. Crisil Ratings keeps growing whe
 Breaks: Research profit falls again without a currency reason. Bills over six months late rise past ₹37.72 cr. Tax appeals are lost. A highly rated name defaults.
 Linked entities: S&P Global (66.64% owner and client); Crisil Ratings, Coalition Greenwich, Integral IQ, PriceMetrix; CARE Ratings (8.7% held); peers ICRA, India Ratings.
 Open threads: Feb 2027: annual results. Apr 2027: annual meeting, new auditor and analyst call. 20 Jul 2027: Singapore closure. 30 Apr 2029: S&P work limit ends. No date: tax appeals, S&P's Capital IQ review.
+
+## MANINDS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Each year's growth had a different one-time source: land in FY25, a Taiwan branch in FY26 (39% of sales), the purchase of NPC in FY27. After plant, interest and leases FY22 to FY26 cash was −₹132 cr against ₹598 cr of profit.
+KPIs:
+1. Undisputed bills over six months: ₹477 cr Mar 2026 (₹98 cr Mar 2025)
+2. FY27 sales: ₹2,263 cr H1 against ₹5,000 cr guided
+3. Operating margin: 15.2% Q2 FY27, 12.3% FY26
+4. Parent sales: ₹721 cr Q2 FY27, down 7.7%
+5. Debt: ₹1,444 cr Sep 2026 (₹500 cr Mar 2026)
+Strengthens: old bills collected; parent sales growing without a new lump; NPC margin at 18% or more with rising sales; Jammu and Dammam start on the dates given.
+Breaks: long-dated bills above ₹234 cr; margin below 10% (Crisil trigger); SEBI appeal lost (FY16 to FY21 accounts held deliberately misstated; bar suspended); freight claims refused; US plant funded mainly by debt.
+Linked entities: NPC, Merino Shelters, Man Stainless; Saudi Aramco; peers Welspun Corp, Jindal SAW, Ratnamani, East Pipes; Crisil.
+Open threads: Dec quarter results; warrants lapse about 2 Feb 2027; US funding Feb 2027; Dammam Mar or Apr 2027; Jammu Apr 2027; ₹541 cr equity rise not explained; SEBI appeal 457 of 2025; Indian Oil case back to a new arbitrator.
+
+## NSDL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: The bank is growing fast on thin profit. It gave 85% of the group's sales rise in H1 FY27. Depository segment profit, before treasury income and tax, rose 0.8% on 12.3% more sales as technology and staff costs climbed.
+KPIs:
+1. Depository segment profit before treasury income and tax: ₹189.93 cr (H1 FY27, +0.8%)
+2. Depository segment margin: 48.3% (Q2 FY27; a year earlier 52.9%)
+3. Share of net new accounts: 17.4% (H1 FY27; Oct 2026 15.2%)
+4. Parent technology expense: ₹60.0 cr (H1 FY27, +53%)
+5. Parent annual fees: ₹202.9 cr (H1 FY27, +21.9%)
+Strengthens: Technology and staff costs level off. Account share holds above 19.6%. SEBI raises the folio or settlement fee.
+Breaks: Segment profit falls on higher sales. Folios stay near 14 crore. The Supreme Court holds NSDL liable to Karvy's lenders. More system failures bring penalties.
+Linked entities: CDSL (rival); NSE (15.00%); IDBI Bank (14.99%); HDFC Bank; NSDL Payments Bank; NDML; Protean; SEBI.
+Open threads: 4 Jan 2027: comments close on dormant accounts. Dec 2026 deadline: insurance repository move. End Jan 2027: Q3 results. FY27 accounts: folio count. FY28: first fee waivers end. No date: Karvy case, new operating chief.
