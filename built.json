@@ -33,9 +33,9 @@
 "checked": ""
 },
 "hindustan-aeronautics": {
-"built": "2026-12-23",
-"checked": "",
-"wip": "2026-12-23T21:15Z"
+"built": "2026-12-24",
+"checked": "2026-12-24",
+"errors": 7
 },
 "data-patterns-india": {
 "built": "2026-12-17",
@@ -445,9 +445,9 @@
 "checked": ""
 },
 "state-bank-of-india": {
-"built": "2026-12-18",
-"checked": "",
-"wip": "2026-12-23T21:15Z"
+"built": "2026-12-24",
+"checked": "2026-12-24",
+"errors": 10
 },
 "kotak-mahindra-bank": {
 "built": "2026-12-23",
@@ -809,6 +809,11 @@
 "errors": 7
 },
 "avalon-technologies": {
+"built": "2026-12-24",
+"checked": "2026-12-24",
+"errors": 4
+},
+"aegis-logistics": {
 "built": "2026-12-24",
 "checked": "2026-12-24",
 "errors": 4

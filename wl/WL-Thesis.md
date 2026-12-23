@@ -47,23 +47,15 @@ Log 21 Dec PM: KPI 2 (T12) - six listed outlets report the IAF cleared Tejas Mk1
 
 Log 22 Dec AM: nothing dated on KPIs 1-5 since the 21 Dec PM run; Tejas Mk1A still rests on media reports (T12), first-five handover by 31 Dec is the test; HTT-40 induction today (KPI 3 context); Sagar Defence raised Rs 1,508 cr from anchors before its Rs 3,409.5 cr IPO (Flows, sector supply). No breaker seen.
 
-From the business file (23 Dec 2026):
-
+From the business file (24 Dec 2026):
 KPIs:
-1. Tejas Mk1A handovers: none reported by 13 Nov 2026; FY27 plan 15 to 20
-2. Inventory: ₹39,504 cr (Sep 2026), from ₹30,851 cr (Mar 2026)
-3. Operating cash: ₹1,573 cr (H1 FY27), from ₹7,377 cr a year earlier
-4. Sales growth: 14.7% (H1 FY27); FY27 guidance 10 to 12% at the least
-5. Operating margin: 22.8% (Q2 FY27), 29.5% (FY26); FY27 guidance 30 to 31%
-
-Breaks:
-- First Tejas Mk1A handover slips past early 2027 or GE engine deliveries stall
-- Inventory keeps growing faster than sales while customer advances (₹73,936 cr, Mar 2026) run down
-- FY27 growth lands under 10% or margin under 30%
-- Unbilled work over two years old rises again from ₹3,964 cr (Mar 2026)
-- Su-30 upgrade approval or the 143 Dhruv order misses Mar 2027
-
-Linked entities: Government of India (owner, 71.64%, Sep 2026); customers Ministry of Defence, Air Force, Army, Navy, Coast Guard, ISRO; suppliers GE Aerospace, Honeywell, Larsen & Toubro, VEM, Alpha Tocol, Tata Advanced Systems; partner Safran; peers Bharat Electronics, Bharat Dynamics, Data Patterns, MTAR Technologies, BEML.
+1. Tejas Mk1A accepted: none reported by 23 Dec 2026; FY27 guide 15-20
+2. GE F404 engines: 10 received by 18 Sep 2026, 16th reported dispatched 8-9 Dec (press); HTT-40 handed over: 3, FY27 guide 20+
+3. Net provisions: Rs 151 cr FY26 v Rs 1,693 cr FY25; margin before them 30.0% v 36.5%
+4. Cash from operations: H1 FY27 Rs 1,573 cr v Rs 7,377 cr; inventory Rs 39,504 cr (Sep 2026)
+5. Sales growth: 14.7% H1 FY27; guide 10-12%
+Breaks: fewer than 15 Mk1A by Mar 2027; engine arrivals stall; inventory up again without sales; government sells shares.
+Linked entities: Ministry of Defence, GE Aerospace, Honeywell, Safran, L&T, Astra Microwave, BEML, DCX Systems, PTC Industries, Bharat Electronics
 
 ## POLICYBZR | H | Draft (17 Dec 2026, awaiting owner) | last checked 2026-12-21 PM
 
@@ -156,6 +148,11 @@ Linked entities: BANKBARODA, MAHABANK (PSB peers); RBI; US rates and FII flows.
 Open threads: T16, T52.
 
 Log 21 Dec PM: T52 rumour that the PSB bill may go to a standing committee (delay) and the caught-up Supreme Court pension ruling (~Rs 3,520 cr/yr industry, T62) both hit the multiple; PSU Bank index -4.3%, SBIN -2.61%.
+
+From the business file (24 Dec 2026):
+KPIs: 1) Parent operating profit without investment gains ₹28,215 cr, up 15.5% (Q2 FY27). 2) Domestic margin 3.11% (Q2 FY27). 3) Domestic loans over deposits 73.02% (Sep 2026); domestic loans grew by as much as domestic deposits in the year. 4) Low-cost deposit share 38.32% (Sep 2026). 5) Gross bad loans 1.39%; new bad loans ₹5,227 cr (Q2 FY27).
+Breaks: domestic margin below 3% for FY27; low-cost share below 38%; loans 31-90 days late rising past ₹4,801 cr; small-firm bad loans rising past ₹18,977 cr.
+Linked entities: Government of India (55.45%), SBI Life, SBI Cards, SBI Funds, SBI General, Yes Bank (10.78%), LIC, EPFO; peers HDFC Bank, ICICI Bank, PNB, BoB, Canara, Union.
 
 ## INDUSINDBK | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
 
@@ -1675,3 +1672,10 @@ Breaks: Delhi date slips again; debt stays above Crisil's 2.8–3.0× marker wit
 Linked entities: K Raheja Corp, Mindspace REIT, Marriott, Accor, IHCL, IHG, Deloitte; peers Lemon Tree, ITC Hotels, EIH, Leela.
 Open threads: Vana closing and funding; airport hotel investor's name and price (30%); 168 flats due from Dec 2026; ₹32 cr monthly rent by Mar 2027; pledge on 31.91% of promoter shares.
 
+## AEGISLOG | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: 67% of 12-month owners' profit came from two LPG scarcity quarters, while FY22-26 cash after capex, interest and leases was −₹334 cr. An $809m Tristar purchase is pending.
+KPIs: 1) Distribution margin ≈₹7,300/t, Q2 FY27 (≈₹17,300 Q1). 2) LPG terminal volume 1.34 mt, Q2. 3) Cash after capex, interest, leases −₹470 cr, H1 FY27. 4) Liquid segment profit ₹120 cr, Q2. 5) Return on capital 12.7%, FY26.
+Strengthens: ₹7,000/t held over ordinary quarters; stock (₹464 cr, Sep) turns to cash; terminal use rises from 26%.
+Breaks: margin slides towards ₹4,000/t; Tristar takes net debt above CARE's 2.0× trigger; JNPA slips again; AVTL leans on group loans (debt cover 0.65×, H1, after ₹400 cr repaid to related parties).
+Linked entities: Aegis Vopak Terminals (44.71%), Royal Vopak, ITOCHU, HPCL, Indian Oil, BPCL, Hindustan Zinc, Tristar, Agility; peers Mundra LPG, Ganesh Benzoplast.
+Open threads: AVTL ballot result by 5 Jan 2027; ₹1,106.44 cr AVTL redemption 6 Jan 2027; JNPA first phase Q3 FY27; Tristar closing by Mar 2027; 1 mt distribution in FY27 (518 kt in H1); AVTL promoters to 75% by about mid-2028.
