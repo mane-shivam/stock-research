@@ -154,6 +154,7 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (ROLEXRINGS): Truck and car output at a few US and European customers sets volume: three customers are 37% of FY26 sales. More orders fill forging lines about 65% used and lift margin; higher US duty or ocean freight cuts it.
 - 2026-12-23 map (PRICOLLTD): Indian two-wheeler output drives sales: such makers are about 70% of revenue. More units and more colour screens per unit lift sales; dearer imported panels and chips, or a weak rupee, cut an 11-12% margin until customers pay.
 - 2026-12-23 map (ATHERENERG): Electric scooter adoption drives volume and plant supply limits it: Q2 FY27 shipments rose 42% with Hosur about 94% full. Dearer metals, chips and cells cut margin (9.4 points in Q2 FY27); price rises and scale offset it.
+- 2026-12-23 map (FORCEMOT): Fleet, school and tourism van demand up = positive (own vehicles 63.64% of FY26 standalone turnover); luxury cars going electric = negative for BMW and Mercedes-Benz engine work (24.82%); costlier materials = negative (72.76% of Sep 2026 quarter sales, up 3.4 points).
 
 ## G8. Pipes, metals and recycling
 - Watch: steel, nickel and lead prices, oil and gas line-pipe tenders, anti-dumping and import duties, battery-waste rules.
@@ -272,6 +273,9 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (IGIL): Lab-grown diamond volume: up is positive because IGI earns a fee per report. Lab-grown is 63.7% of certification sales; 10% fewer reports with a 5% lower fee would cut quarterly sales by about Rs56 cr. GIA's USD 15-a-carat service is the threat.
 - 2026-12-23 map (SKYGOLD): Orders from the big jewellery chains and the gold price. Chain growth is positive; dearer gold lifts sales value but cuts weight and absorbs cash. Materials are 91.5% of sales and the top ten customers were over 62% of FY25 revenue.
 - 2026-12-23 map (SENCO): Gold price up lifts ticket size but cuts grams and ties up stock: in Jul-Sep 2026 gold rose 45% and India tonnes fell 20%; Senco's sales rose 34%, yet EBITDA margin fell to 4.4% from 6.9%. Volume recovery is the positive signal.
+
+## G17. Electronics, durables and engineered components
+- 2026-12-23 map (SYRMA): Component supply: long lead times (36-42 weeks) and a 3-5% raw-material cost push hurt SYRMA by delaying shipments and tying up cash (inventory Rs 1,570 cr, Sep 2026); easing helps turn the Rs 7,420 cr order book into sales.
 
 ## G18. Capital goods and machine tools
 - 2026-12-23 map (INOXINDIA): Global cryogenic project orders (space, LNG, industrial gas) up is good: Rs2,268 cr book, 72% export, about half space. Stainless steel, freight or customer delays up is bad: Q2 FY27 margin fell to 19.5% from 21.8%.
