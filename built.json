@@ -80,8 +80,7 @@
 "happy-forgings": {
 "built": "2026-12-24",
 "checked": "2026-12-24",
-"errors": 3,
-"wip": "2026-12-23T22:14Z"
+"errors": 5
 },
 "td-power-systems": {
 "built": "2026-12-17",
@@ -119,8 +118,7 @@
 "privi-speciality-chemicals": {
 "built": "2026-12-24",
 "checked": "2026-12-24",
-"errors": 9,
-"wip": "2026-12-23T22:14Z"
+"errors": 11
 },
 "swiggy": {
 "built": "2026-12-17",
@@ -185,8 +183,7 @@
 "pb-fintech": {
 "built": "2026-12-24",
 "checked": "2026-12-24",
-"errors": 11,
-"wip": "2026-12-23T22:14Z"
+"errors": 12
 },
 "advent-hotels": {
 "built": "2026-12-24",
@@ -387,8 +384,7 @@
 "endurance-technologies": {
 "built": "2026-12-24",
 "checked": "2026-12-24",
-"errors": 4,
-"wip": "2026-12-23T22:14Z"
+"errors": 6
 },
 "balkrishna-industries": {
 "built": "2026-12-24",
@@ -426,8 +422,7 @@
 "chalet-hotels": {
 "built": "2026-12-24",
 "checked": "2026-12-24",
-"errors": 4,
-"wip": "2026-12-23T22:14Z"
+"errors": 6
 },
 "max-healthcare-institute": {
 "built": "2026-12-18",
@@ -806,8 +801,7 @@
 "sjvn-limited": {
 "built": "2026-12-24",
 "checked": "2026-12-24",
-"errors": 7,
-"wip": "2026-12-23T22:14Z"
+"errors": 10
 },
 "south-indian-bank": {
 "built": "2026-12-24",

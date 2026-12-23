@@ -1498,7 +1498,7 @@ KPIs:
 Strengthens: Buxar profit in FY27; final tariff accepts most of the ₹1,337 cr under scrutiny; dues fall; Khavda's 900 MW starts by March 2027.
 Breaks: Buxar refund order; Himachal takes back projects carried at ₹4,215 cr without full repayment; new write-downs in March 2027; centre's stake below 51%.
 Linked entities: Government of India, Himachal Pradesh, NHPC, NTPC, Uttar Pradesh Power, Bihar utilities, Central Coalfields, REC, Power Finance, IREDA.
-Open threads: chairman's charge ends about 31 Jan 2027; Q3 results by mid-Feb 2027; second Buxar unit's tariff; High Court case; Etalin payment; September 2027 refinancing.
+Open threads: chairman's charge ends about 31 Jan 2027; Q3 results by mid-Feb 2027; second Buxar unit's tariff; High Court case; Etalin payment; Bhuj solar parks (360 MW, suspended over land in March 2026, now dated June 2027); September 2027 refinancing.
 
 ## SOUTHBANK | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 Why on the list: a cleaned-up Kerala bank whose growth now rests on gold and corporate loans (81% of loan growth in the year to Sep 2026). The promised cut in corporate share has not happened.
@@ -1670,7 +1670,7 @@ Linked entities: Tata Sons; Capital Foods (80%), Organic India, Tata Starbucks (
 Open threads: Early 2027: Q3 results, Vietnam start. About Feb 2027: last 20% of Capital Foods. About May 2027: FY27 results. 2027 annual meeting: auditor vote. Mar 2028: Starbucks at 1,000 stores (505 in Sep 2026).
 
 ## CHALET | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
-Why on the list: Hotels plus offices grow about 10% a year while flats and a tax credit swing the headline. A ₹3,400–3,600 cr build, plus the ₹478.5 cr Six Senses Vana deal, costs more than operations bring in.
+Why on the list: Hotels plus offices grew 18.6% in FY26 and 10.3% in H1 FY27, while flats and a tax credit swing the headline. The ₹3,400–3,600 cr build costs more than operations bring in. The ₹478.5 cr Six Senses Vana deal was agreed after that figure was given.
 KPIs:
 1. Hotels plus offices sales: ₹501.5 cr, +10.5% (Q2 FY27)
 2. Rooms filled: 64.2%; Mumbai region 67.3% (Q2 FY27)
@@ -1680,7 +1680,7 @@ KPIs:
 Strengthens: Mumbai occupancy recovers after Powai works; Delhi airport hotel opens Apr–Jun 2027; Powai Tower II let.
 Breaks: Delhi date slips again; debt stays above Crisil's 2.8–3.0× marker without flats; Khandala covenant fails without a waiver in March 2027; The Resort bought from promoters on undisclosed terms.
 Linked entities: K Raheja Corp, Mindspace REIT, Marriott, Accor, IHCL, IHG, Deloitte; peers Lemon Tree, ITC Hotels, EIH, Leela.
-Open threads: Vana closing and funding; airport hotel investor's name and price (30%); 168 flats due from Dec 2026; ₹32 cr monthly rent by Mar 2027; pledge on 31.91% of promoter shares.
+Open threads: Vana closing and funding; role in Vana of director Arthur De Haast, also on IHG's board; airport hotel investor's name and price (30%); 168 flats due from Dec 2026; ₹32 cr monthly rent by Mar 2027; pledge on 31.91% of promoter shares.
 
 ## AEGISLOG | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 Why on the list: 67% of 12-month owners' profit came from two LPG scarcity quarters, while FY22-26 cash after capex, interest and leases was −₹334 cr. An $809m Tristar purchase is pending.
