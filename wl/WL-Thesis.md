@@ -1141,3 +1141,128 @@ Strengthens: Ascent margin in double digits by Mar 2027. Fee steady for two more
 Breaks: Ascent goodwill written down (headroom ₹66.4 crore). A large fund house leaves or reprices sharply. Another SEBI action on share records.
 Linked entities: CAMS, Ascent Fund Services, General Atlantic (14.06%), Kotak Mahindra Bank (7.67%), Compar Estates (10.65%, attached), Nippon Life, UTI, Axis, Mirae fund houses.
 Open threads: SEBI fine due about 9 Jan 2027. Dec quarter results, late Jan to mid Feb 2027. Own share registrar from 4 Mar 2027. FY27 margin against 40%, Apr to May 2027. Private-fund share near 50% by Apr 2027 (37.2%). First 16.33% of Ascent priced after Jul 2028.
+
+## RATEGAIN | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Travel data firm that became an advertising firm by buying Sojern (Nov 2025, ₹2,223 cr). FY26 sales rose 69.4%, or 7.5% without Sojern (8.6% on the company's quarterly figures).
+KPIs:
+1. Combined growth in rupees: 17.5% (Q1 FY27), 14% (Q2), 15.7% (H1).
+2. Filed operating margin: 21.2% (H1 FY27); adjusted 23.7%.
+3. Net debt: ₹494 cr (Sep 2026).
+4. Contract assets: ₹230 cr (Mar 2026).
+5. Corporate advertising: −14% in rupees (H1 FY27).
+Strengthens: FY27 sales near ₹3,100 cr with corporate flat in H2; free cash above 75% of operating profit without one-time collections; retention disclosed for advertising (80% of sales).
+Breaks: combined growth in single digits; write-down of Sojern goodwill (₹1,381 cr, Mar 2026); contract assets or overdue bills rising faster than sales; a large debt-funded purchase before FY28.
+Linked entities: Sojern, Adara, MyHotelShop, IHG, Airbnb, La Quinta, Google, HDFC Bank, J.P. Morgan, SiteMinder, Amadeus.
+Open threads: Q3 results (Feb 2027); loans drawn after the 7 Dec 2026 closure; first Sojern goodwill test (FY27 report); no net debt by Mar 2028; deal pay ends Dec 2028 quarter.
+
+## IKS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Growth comes from purchases and licence fees more than services. Licence fees were 72.7% of FY26 growth. IKS also sold licences to TruBridge before buying it, amount not given. TruBridge was bought almost wholly with debt.
+KPIs:
+1. Service income growth: 5.8% (FY26; licence fees ₹535.9 cr)
+2. Sales outside TruBridge and four small units: ₹739.4 cr, our subtraction (Q2 FY27; group a year earlier ₹781.1 cr)
+3. Net debt: ₹5,281.6 cr, 2.99 times annualised EBITDA (Sep 2026)
+4. EBITDA margin: 27.7% (Q2 FY27; a year earlier 34.8%)
+5. Operating cash: ₹222.5 cr (H1 FY27; H1 FY26 ₹398.5 cr)
+Strengthens: Services grow above 10% in dollars with licences shown apart. Net debt falls below 2 times. TruBridge holds US$75m a quarter.
+Breaks: Licence fees drop. TruBridge loses hospitals. CARE cuts A+. Receivables pass 87 days.
+Linked entities: Jhunjhunwala trusts; TruBridge; AQuity; WWMG; Palomar Health; Advocate Health; Abridge; peers Sagility, Firstsource and Waystar.
+Open threads: Early 2027: Q3 results. March 2027 quarter: CARE debt test. April to June 2027: three TruBridge features. End 2027: loan repayments start. FY30: EBITDA of ₹3,000 cr. No date: size of the TruBridge licence sale; tribunal case.
+
+## BHARTIARTL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Price, not customers, made the money. From December 2023 to September 2026 the mobile bill rose 30% and users 9%. The cash now has dated claims on it.
+KPIs:
+1. Mobile bill: ₹271 a month (Q2 FY27; a year earlier ₹256)
+2. Cash left after investment, interest, leases, land and dividends: ₹2,308 cr (H1 FY27; H1 FY26 ₹18,195 cr), before ₹4,551 cr of perpetual bonds repaid
+3. Net debt before leases: ₹88,277 cr (Sep 2026)
+4. Homes profit before interest and tax: ₹157 cr (Q2 FY27; a year earlier ₹301 cr)
+5. Capital spending: ₹25,853 cr (H1 FY27; H1 FY26 ₹19,669 cr)
+Strengthens: Bill grows near 6% a year with no tariff rise. Homes bill stops falling. Supreme Court upholds the June 2026 spectrum charge ruling.
+Breaks: Churn stays above 2.9%. Dividends exceed cash after the AGR instalment. Bharti Telecom debt rises above ₹47,600 cr. S&P cuts from BBB+.
+Linked entities: Bharti Telecom, Singtel, Airtel Africa, Indus Towers, Nxtra, Bharti Hexacom; peers Jio and Vodafone Idea; partner Google.
+Open threads: 21 Jan 2027 court hearing on the Vizag data-centre site. 29 Jan Airtel Africa results. 3 Feb Q3 results. 31 Mar 2027 AGR instalment of ₹8,612 cr. May 2027 FY27 spending against ₹47,522 cr. No date: Supreme Court on spectrum charge; Singtel sales.
+
+## TATACOMM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: The cable network earns about 45% while digital services lose money. FY23 to FY26 data sales rose ₹7,256 cr and data operating profit ₹101 cr. FY26 operating profit rose ₹253 cr, the size of the swing in the bad-bill allowance after an unusually bad FY25 (South Asian customers). Q2 FY27 was the first clear break.
+KPIs: 1) Digital operating loss ₹107 cr, 3.6% of sales (Q2 FY27). 2) Core margin 44.7% (Q2 FY27, by subtraction). 3) Operating profit growth 14.8% (H1 FY27), aim 10% or more. 4) Net debt 2.17x operating profit (Sep 2026). 5) Data growth at constant currency about 6% (Q2 FY27).
+Strengthens: Digital breaks even; core holds near 45%; net debt under 2x by Mar 2027; order book given in rupees.
+Breaks: Digital loss widens; FY27 operating profit under ₹5,305 cr; adverse licence-fee order (₹11,025 cr claim); net debt above 2.5x, the rating trigger.
+Linked entities: Panatone Finvest, Tata Sons, STT GDC India (26%), Kaleyra, The Campaign Registry, Commotion, Jaguar Land Rover, TCS; rivals Airtel Business, Sify, Lumen, Twilio, Tanla.
+Open threads: Q3 results Jan 2027; long-term plan call Feb 2027; ₹4,350 cr fibre plan FY30 to FY36; Canada final terms; Spain appeal; STT GDC India sale report.
+
+## FORCEMOT | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Leads India's shared-travel vans (Traveller, Urbania) and builds BMW and Mercedes engines. Pre-tax profit before one-offs rose to ₹1,304 cr in FY26 from ₹605 cr in FY24. No debt.
+KPIs:
+1. Materials 72.8% of sales, Q2 FY27 (69.4% a year before)
+2. Operating margin 14.8%, Q2 FY27 (17.4%)
+3. India volume +27.8%, Apr to Nov 2026
+4. Exports 498 vehicles, Apr to Nov 2026 (749)
+5. Engine share of turnover 24.8%, FY26 (32.4%)
+Strengthens: materials back near 70% with volume up; scrappage cost disclosed and small; FY26 state award paid.
+Breaks: margin under 13% for two quarters with volume rising; engine turnover down again; related purchases above 10% of materials; stock building at dealers.
+Linked entities: Jaya Hind Industries (57.38%), Pinnacle Industries, Pinnacle Mobility Solutions (promoter group), Force MTU (51%), BMW India, Mercedes-Benz India, SML Mahindra.
+Open threads: SEBI information requests (Feb, Mar 2026), no finding known; split of the parent; scrappage provision amount; ₹3,000 cr plan split; ₹389 cr incentive due at Mar 2026; "A" share listing.
+
+## SYRMA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Unnamed customers above 10% of sales gave 44% to 56% of FY23 to FY25 growth; margin fell to 6.4% in FY24. In FY26 other sales rose 49% and margin reached 11.3%. Growth now leans on supplier credit.
+KPIs:
+1. Operating margin: 9.9% H1 FY27 (11.3% FY26; FY27 guide 10% to 10.5%)
+2. Largest customer: 12.8% of FY26 sales (25.8% FY25); not stated if the same one
+3. Owed to suppliers: 128 days, Sep 2026 (Kaynes 65, Avalon 60)
+4. Late customer dues: 39.8% of total, Mar 2026 (23.1% Mar 2025)
+5. Order book: ₹7,420 crore, Sep 2026
+Strengthens: H2 FY27 margin above 10.1%; own-design share above 17.1%; board trials by April 2027; late dues falling.
+Breaks: gross margin at or below 21.1% again; supplier days falling with borrowings rising; board volume after September 2027; one customer back above 20%.
+Linked entities: Shinhyup/SH Electronic, Elemaster, Kaga, Elcome, Johari; TVS Motor, Bosch, MSI; peers Kaynes, Avalon, Cyient DLM.
+Open threads: ₹87.1 crore traded goods in Q2; FY25 US sales changed from ₹395.8 to ₹82.9 crore; 22 Dec 2026 sale of ₹711 crore by Gujral, Modern Die Casting and three SGS founders; Hosur plant; listing money ₹44.4 crore due by March 2027; Elcome buyout to 2028.
+
+## CARTRADE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Costs stay still while sales grow. From FY23 to FY26, ₹54 of every extra ₹100 of sales became operating profit. Growth to outsiders is now the test.
+KPIs:
+1. CarWale and OLX sales to outsiders: +9.2% (Q2 FY27; Q1 +17.9%)
+2. Sales between segments: ₹6.9 cr (Q2 FY27; a year earlier ₹1.0 cr)
+3. Operating margin: 35.7% (Q2 FY27; a year earlier 32.9%)
+4. Profit for CarTrade's shareholders, 12 months: ₹231.2 cr (Sep 2026; Jun 2026 ₹231.4 cr)
+5. Vehicle-site visitors: 43 m a month (Q2 FY27; a year earlier 52.4 m)
+Strengthens: Growth to outsiders passes 15%. December quarter operating profit nears ₹91 cr. The parent becomes free to pay a dividend.
+Breaks: OLX growth fades once the used-car transfer is in both years. Vehicle traffic keeps falling in a festive quarter. Money tied up in cars with Landmark grows.
+Linked entities: Shriram Finance (44.57% of Shriram Automall; ₹233 cr of deposits); OLX India B.V. (brand owner); Temasek; Capital Group; Landmark Cars; IDFC FIRST Bank; rivals CarDekho, Cars24 and Spinny.
+Open threads: Late January 2027: Q3 results. March 2027: parent's past losses. May 2027: what CarWale charged OLX. No date: GST notice of ₹14.82 cr, head of Consumer, CarDekho listing.
+
+## BLACKBUCK | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Headline growth runs ahead of what is kept. Freight passed to truckers was 44% of extra sales in Q2 FY27. H1 profit before tax rose 0.3% as depreciation doubled.
+KPIs:
+1. Core net revenue growth: +30.8% (Q2 FY27)
+2. EBITDA less depreciation: ₹53.3 cr H1 FY27, −3.5%
+3. Toll value: ₹7,070 cr, +17% (Q2 FY27)
+4. Cash after equipment: ₹56.9 cr H1 FY27 vs ₹84.0 cr
+5. Lender's loans over 90 days late: 6.7% (Mar 2026) vs 2.3%
+Strengthens: operating profit after depreciation rises with device sales. UPI charge shown to cost little. Vehicle finance breaks even by Mar 2027.
+Breaks: cut in the 1% FASTag programme fee (0.10 point is about ₹20.7 cr a year). Loss of the bank that paid 30% of FY25 revenue. Toll value flat for a fourth quarter. More founder pledges or sales.
+Linked entities: Axis Bank, ICRA, Accel, SBI Mutual Fund, Zast Logisolutions, BlackBuck Finserve, WheelsEye, C.E. Info Systems, Delhivery.
+Open threads: Q3 FY27 results by mid Feb 2027 (UPI charge, tax). Last ₹13.0 cr offer deposit 19 Feb 2027. Tax-loss review 31 Mar 2027. Superloads figures due Jul to Oct 2027. Tribunal step on ₹22.42 cr GST demand.
+
+## KRN | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Sales and profit doubled in H1 FY27 but operations used ₹132.84 cr against ₹69.01 cr of profit. Stock and unpaid bills took the money, most of it at the new subsidiary plant. The parent's own operations used ₹74.93 cr too. New shares of 2024 and 2026 paid for it.
+KPIs:
+1. Cash from operations: −₹132.84 cr (H1 FY27; FY26 −₹113.80 cr)
+2. Stock plus bills less suppliers: ₹478.49 cr, 53% of 12-month sales (Sep 2026)
+3. Operating margin: 15.3% (Q2 FY27; Q1 19.4%)
+4. Exports: ₹125.76 cr, 22.0% of sales (H1 FY27)
+5. Subsidiary coil capacity used: 17.84% (FY26; aim 50% across all lines FY27)
+Strengthens: Stock falls by March 2027 while sales near ₹1,250 cr. Margin back above 18%. Largest customer below 31.0%.
+Breaks: H2 FY27 operating cash negative again. Margin below 15% for a second quarter. New borrowing or shares for working capital. Copper tube shortage after 30 Nov 2026.
+Linked entities: Promoters Santosh Kumar Yadav and Anju Devi (65.69%); KRN HVAC Products; Daikin, Schneider, Vertiv; MetTube; peers Spirotech (LU-VE) and Prijai.
+Open threads: Feb 2027: Q3 results and use of last ₹101 cr of placement money. March 2027: working capital test. No date: company secretary, central incentive, tax appeal.
+
+## MEDIASSIST | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: India's largest health-claims administrator (34.1% of group premium in H1 FY27, by its own figures). Premium grows faster than its fees and fees faster than profit. Growth without purchases is slow.
+KPIs:
+1. Group premium growth against market: about 11.5% v 16% in Q2 FY27 (derived)
+2. Group fee as % of premium: 2.72% FY26, 3.12% FY21
+3. Group retention: 90.5% H1 FY27, 95% FY25
+4. Operating margin: 20.4% Q2 FY27; aim 22%
+5. Receivable days: 137 Sep 2026, 116 Mar 2026
+Strengthens: retention back at 93% to 94%; group premium at or above market; FY27 fee rate at 2.72% or more; four more insurers live on MAtrix.
+Breaks: FY27 group fee rate below 2.72%; share loss in a second quarter; largest customer (37.20% of FY26 revenue) cuts fee or volume; state insurers move work to HITPA; adverse order in the Ranchi or GST search.
+Linked entities: Medimatter (promoter), Medi Assist Insurance TPA, Paramount TPA, Mayfair, Star Health, SBI General, MIT, HITPA, Vidal, FHPL, MDIndia.
+Open threads: expense-limit panel report 31 Dec 2026; Paramount legal merger (IRDAI clarifications answered, no approval reported); Q3 results Feb 2027; April renewals; tax credit leaves twelve-month profit after Mar 2027; ₹46.5 cr tax case at Supreme Court.
