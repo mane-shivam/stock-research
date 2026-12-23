@@ -76,9 +76,9 @@
 "checked": ""
 },
 "happy-forgings": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-23T19:15Z"
+"built": "2026-12-24",
+"checked": "2026-12-24",
+"errors": 3
 },
 "td-power-systems": {
 "built": "2026-12-17",
@@ -113,9 +113,9 @@
 "checked": ""
 },
 "privi-speciality-chemicals": {
-"built": "2026-12-23",
-"checked": "",
-"wip": "2026-12-23T19:15Z"
+"built": "2026-12-24",
+"checked": "2026-12-24",
+"errors": 9
 },
 "swiggy": {
 "built": "2026-12-17",
@@ -379,9 +379,9 @@
 "checked": ""
 },
 "endurance-technologies": {
-"built": "2026-12-18",
-"checked": "",
-"wip": "2026-12-23T19:15Z"
+"built": "2026-12-24",
+"checked": "2026-12-24",
+"errors": 4
 },
 "balkrishna-industries": {
 "built": "2026-12-24",

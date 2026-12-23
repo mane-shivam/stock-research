@@ -546,7 +546,7 @@ Breaks: receivables climb back from ₹22.9 cr; inventory keeps absorbing cash; 
 Linked entities: Mehta family (73.22%); FANUC and Siemens (controls); peers Jyoti CNC Automation, Lokesh Machines, BFW
 Open threads: Chhapra capacity figure due with December quarter results, early 2027; 750 machines due Jan to Mar 2027; FY27 results about May 2027; overdue bills in annual report about Aug 2027; Chhapra start end of Sep 2027
 
-## HAPPYFORGE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+## HAPPYFORGE | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 
 Why on the list: Happy Forgings forges and machines heavy engine and axle parts in Ludhiana and builds capacity well ahead of use. Plant spending from Apr 2021 to Sep 2026 was ₹1,679 cr against ₹1,340 cr of operating cash.
 
@@ -557,10 +557,10 @@ KPIs:
 4. Operating cash: ₹124 cr, first half FY27; ₹217 cr a year earlier
 5. Borrowings: ₹529 cr, Sep 2026; ₹330 cr, Mar 2026
 
-Strengthens: machining use nears 90% by Jan to Mar 2027; about ₹500 cr of heavy-line orders close by Mar 2027; FY27 operating cash recovers against FY26's ₹445 cr
-Breaks: customer bills keep rising from ₹488 cr (Sep 2026); heavy plant dates slip again; forging use stays near 60% as capacity is added; return on capital falls below FY26's 16.8% (17.0% on a second method)
-Linked entities: Garg family (75.00% after Nov 2026 sale); Ashok Leyland, VECV, Dana India, JCB, Mahindra & Mahindra, Bonfiglioli; peers Bharat Forge, Ramkrishna Forgings, M M Forgings
-Open threads: hammer line cold trials Jan to Feb 2027; upsetter line and first solar output Jan to Mar 2027; FY27 results about May 2027; heavy plant revenue Oct 2027 to Mar 2028
+Strengthens: machining use nears 90% by Jan to Mar 2027; about ₹500 cr of heavy-line orders close (by Mar 2027 or early FY28, company gave both); FY27 operating cash nears FY26's ₹445 cr
+Breaks: customer bills keep rising from ₹488 cr (Sep 2026); heavy plant sales slip past Oct 2027; forging use stays near 60%; direct exports stay near 16% of sales; debt rises above 1.0 times operating profit (0.97 in Sep 2026)
+Linked entities: Garg family (75.00%, Nov 2026); Ashok Leyland, VECV, JCB, Mahindra & Mahindra, Bonfiglioli; peers Bharat Forge, Ramkrishna Forgings, M M Forgings
+Open threads: hammer line trials and first solar output Jan to Mar 2027; non-binding ₹120 cr a year mandate (Dec 2026), supply 2028; FY27 results about May 2027
 
 ## TDPOWERSYS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 
@@ -707,18 +707,18 @@ Breaks: second-half cash stays negative; net debt passes the board's limit of 2 
 Linked entities: OrbiMed (promoter, 38.00%); suppliers Roche, Abbott, Servier, Biodis, Wipro GE; GenWorks (planned investment); Anand Chemiceutics (51.51% owned); MedPlus (listed, mainly retail). No large customer named.
 Open threads: Dec quarter results, about Feb 2027; GenWorks ₹20 cr investment closed or lapsed, by 31 Mar 2027; net debt and sums owed on acquisitions, 31 Mar 2027; FY27 results and FY28 guidance, about May 2027; partner buy-outs, during 2027.
 
-## PRIVISCL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+## PRIVISCL | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 Why on the list: Aroma chemical maker whose profit has grown faster than tonnes sold. Its plant is near full, so growth now rests on new capacity.
 KPIs:
 1. Volume growth: 4%, Q2 FY27 (management estimate)
-2. Operating margin before other income: 26.3%, Q2 FY27
+2. Operating margin: 26.3%, Q2 FY27
 3. Sales: ₹1,427 cr, up 15.3%, H1 FY27 (FY27 guidance: at least 20%)
 4. Cash after plant, interest and leases: ₹107 cr, H1 FY27
-5. Unfinished plant: ₹453 cr, Sep 2026
+5. Prigiv's unpaid interest to Givaudan: ₹39.84 cr, Sep 2026 (₹30.45 cr, Mar 2026)
 Strengthens: Phase 1 tonnes sell; named buyers commit to Phase 2; cash stays positive as capex rises.
-Breaks: volume growth stays near 4% with new capacity open; FY27 margin ends below about 25%; Phase 2 slips; capex rises above about ₹1,400 cr; promoters sell more.
-Linked entities: Privi Fine Sciences (promoter-owned, merging); Prigiv (51% owned, Givaudan 49%); customers (per company) Givaudan, Symrise, dsm-firmenich, Procter & Gamble, Reckitt; peers Oriental Aromatics, Camlin Fine Sciences; rival BASF. Suppliers not named.
-Open threads: merger hearing, 14 Jan 2027, completion due before 31 Mar 2027; Dec quarter results, early 2027; new annual contracts, Jan to Mar 2027; FY27 results with tonnes sold, about May 2027; Phase 2 completion, Jun to Sep 2027, sales from Oct 2027.
+Breaks: volume growth stays near 4% with new capacity open; FY27 margin ends below about 25%; Phase 2 slips; capex passes ₹1,400 cr; promoters sell more.
+Linked entities: Privi Fine Sciences (promoter-owned, merging; 39% of public votes cast opposed, nearly all institutions); Prigiv (51% owned; ₹232 cr of loans from Givaudan India and Givaudan Finance SA); Symrise, dsm-firmenich, P&G, Reckitt; peers Oriental Aromatics, Camlin Fine Sciences; rival BASF.
+Open threads: merger hearing, 14 Jan 2027; Dec quarter results, early 2027; Givaudan loan repayments, from Mar 2027; FY27 results with tonnes sold, about May 2027; Phase 2 completion, Jun to Sep 2027.
 
 ## SWIGGY | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 Why on the list: Food delivery earns a segment profit and Instamart quick commerce loses more than that. Share sales have funded the gap.
@@ -1443,3 +1443,16 @@ Strengthens: Profit without fair-value gains rises above the band; fund inflows 
 Breaks: That profit falls below the band; Stage 2 loans rise past ₹172 crore; client assets leave with the wealth heads; a rating cut.
 Linked entities: Motilal Oswal Finvest, Home Finance (96.26%), Asset Management Company; Angel One, Groww, 360 ONE, Anand Rathi Wealth.
 Open threads: Wealth heads exit by 31 Jan 2027; custody start Jan to Mar 2027; private credit fund close; FY27 results about May 2027; Dhanera interest of ₹23.59 crore by Dec 2027.
+
+## ENDURANCE | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Endurance makes suspension, brakes, wheels and castings. Sept 2026 quarter sales rose 33.6% but operating profit 17.2%. Sold bills and supplier credit lifted operating cash.
+KPIs:
+1. Operating margin: 11.7% (Q2 FY27), 13.3% a year earlier
+2. Balance of customer bills sold to banks: ₹423 crore at 31 Mar 2026, ₹136 crore a year earlier
+3. Trade payables: ₹3,079 crore (Sep 2026), ₹2,369 crore (Mar 2026)
+4. Bajaj share of group income: 35% (first half FY27)
+5. Net cash, company's basis: ₹436 crore (Sep 2026), ₹563 crore (Mar 2026)
+Strengthens: Indian parent's margin recovers from 10.5%; operating cash holds without more supplier credit or a higher sold-bill balance; ABS capacity reaches 15.4 lakh by Mar 2027.
+Breaks: margin stays below 11.7%; supplier credit reverses; sold-bill balance rises above ₹423 crore; launches slip again.
+Linked entities: Anurang Jain (managing director), Bajaj Auto, Honda, Royal Enfield, Volkswagen, Mercedes (customers), Stöferle, Fondalpress, Maxwell (subsidiaries), Bosch, Continental (ABS rivals).
+Open threads: finance chief leaves 28 Feb 2027, no successor named; final braking rule (draft date 1 Apr 2028); Chennai brake plant, Apr to Jun 2027; sold-bill balance at Sep 2026 not disclosed.
