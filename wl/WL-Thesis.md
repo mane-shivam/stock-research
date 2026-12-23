@@ -98,6 +98,16 @@ Log 21 Dec PM: nothing on KPIs; +0.61%. Lead not confirmed: Zee (17 Dec) lists P
 
 Log 22 Dec AM: Strengthener check - Kotak Institutional Equities motor-quote study (FE 21 Dec, ET 22 Dec) finds Policybazaar generally cheaper than Bima Sugam, with exceptions (HDFC ERGO cheaper on Bima Vahan); no volume or take-rate data yet (T38). KPI 3 (T06) unchanged; committee report due 31 Dec. No breaker seen.
 
+From the business file (23 Dec 2026):
+KPIs:
+1. Cash from operations: ₹62 cr against profit of ₹355 cr (H1 FY27; FY26 ₹41 cr against ₹670 cr)
+2. Unbilled commission: ₹1,773 cr, 26.1% of revenue (Mar 2026; Mar 2024 ₹498 cr, 14.5%)
+3. Net receivables: ₹2,409 cr (Sep 2026; Mar 2026 ₹1,968 cr)
+4. Insurance segment margin: 12.26%, interest income included (H1 FY27; H1 FY26 12.40%)
+5. Advertising and promotion: 20.3% of revenue (H1 FY27; H1 FY26 18.0%)
+Breaks: Final IRDAI rules keep the draft health commission ceilings of 15% in the first year and 5% on renewal, against the 24% the company cites for new policies. Receivables keep growing faster than sales. The open IRDAI show-cause notice of 13 August 2026 ends in a penalty. Bima Sugam adds renewals, health and term life and draws customers away.
+Linked entities: No promoter; founders Yashish Dahiya and Alok Bansal; Policybazaar, Paisabazaar and PB Partners; associate PB Healthcare (28.46%); holders HDFC Mutual Fund and Info Edge; insurers HDFC Life and ICICI Lombard; suppliers not named; grouped with Medi Assist by industry label only.
+
 ## BSE | 2 | Draft (19 Dec 2026, desk; three or more Thesis/Estimates items this week) | last checked 2026-12-19
 
 Why on the list (desk draft, to correct): India's second exchange, regaining equity-derivatives share through Sensex/Bankex options; earnings are highly geared to options premium turnover and pricing.
@@ -117,6 +127,16 @@ Linked entities: NSE, CDSL, MCX (peers); CME/ICE/Nasdaq (global); SEBI.
 Open threads: T08, T09, T10, T48.
 
 Log 21 Dec PM: PL Capital downgraded to Accumulate (TP 4,850) after a 15% 1-month run - first downgrade logged since the fee revision; Chola buy-on-dips; stock -0.67%.
+
+From the business file (23 Dec 2026):
+KPIs:
+1. Daily option premium: ₹22,531 cr (Q2 FY27; Q1 ₹29,615 cr; October 2026 ₹35,481 cr)
+2. Equity-derivatives revenue, company figure: ₹952 cr (Q2 FY27; Q1 ₹1,155 cr)
+3. Share of index-option premium: 36.0% (October 2026; September 34.3%)
+4. Operating margin, desk measure: 67.9% (Q2 FY27; Q1 66.8%)
+5. Unbilled receivables: ₹506 cr (Mar 2026; a year earlier ₹222 cr)
+Breaks: Daily premium stays near or below the September quarter's level. Premium share falls. New contracts only move volume out of Sensex options. Regulatory and clearing costs keep rising while premium falls. Bank-guarantee rules cut trading firms' activity.
+Linked entities: No promoter; BSE Clearing (100%), BSE Index Services (100%), India International Exchange (65.27%), CDSL (15%), Hindustan Power Exchange (22.62%); MSCI (planned index contract); Deutsche Börse (data arrangement ends 1 January 2027); no paying broker named; peers NSE, MCX and Indian Energy Exchange, of which only NSE competes for the same orders.
 
 ## SBIN | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
 
@@ -780,3 +800,133 @@ Strengthens: FY27 operating cash is zero or better, as guided. ₹2,160 cr of lo
 Breaks: H2 operating cash stays negative. Loan repayment is not confirmed. The civil business needs more provisions. Old unpaid invoices grow.
 Linked entities: Promoters Amrit Acharya and Srinath Ramakkrushnan; customers CG and Hitachi (management), Siemens Gamesa (press); suppliers NALCO, Hindustan Zinc and Tata Steel; alternatives Dixon, Kaynes and Jabil.
 Open threads: 18 Jan 2027: anchor lock-in ends. Early Feb 2027: OGOEnergy closing. Early 2027: Q3 results. 31 Mar 2027: loan repayment. About Apr 2027: Innoven debentures. No date: civil sale and Teesta arbitration (₹88.6 cr owed).
+
+## CDSL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Accounts grow steadily, but income swings with market activity while costs keep rising. From FY22 to FY26 sales rose 2.1 times and operating costs 3.0 times.
+KPIs:
+1. Investor accounts: 19.84 crore (Nov 2026)
+2. New issues and corporate actions income: ₹102 cr (Q2 FY27; Q1 ₹27 cr)
+3. Income without that line: ₹315 cr (Q2 FY27; Q1 ₹314 cr)
+4. Operating margin: 57.9% (Q2 FY27; FY26 51.2%)
+5. Data segment margin: 24.6% (H1 FY27; H1 FY26 33.1%)
+Strengthens: Income without new issues grows. Technology and staff costs grow slower than sales. Identity-record volume offsets the April 2026 price cuts.
+Breaks: New-issue income falls back. Costs outrun sales again. SEBI cuts tariffs. First-half cash reverses as other liabilities (₹304 cr, Sep 2026) unwind.
+Linked entities: Promoter BSE (15.00%); CDSL Ventures (100%), Centrico and Countrywide repositories; participants Zerodha and HDFC Securities (also use NSDL); technology vendors not named; peer NSDL.
+Open threads: Monthly: account count. Early 2027: Q3 results. 31 March 2027: other liabilities and customer bills (₹122 cr, Sep 2026). About May 2027: FY27 cash and dividend. No date: LIC link, GIFT City revenue, two SEBI penalties of ₹1 cr each and the Anugrah challenge.
+
+## MCX | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: One fee line, 90.8% of FY26 revenue, follows price swings in a few commodities. Members' margin money moves operating cash away from profit.
+KPIs:
+1. Daily options premium: ₹10,291 cr (Q2 FY27; Q1 ₹9,086 cr)
+2. Daily futures turnover: ₹62,819 cr (Q2 FY27; Q4 FY26 ₹90,199 cr)
+3. Operating margin: 76.4% (Q2 FY27; Q1 70.4%)
+4. Statutory and regulatory fees: ₹24.84 cr (Q2 FY27; Q1 ₹54.19 cr)
+5. Cash from operations: ₹306 cr against profit of ₹868 cr (H1 FY27)
+Strengthens: Premium holds when volatility falls. Margin holds after guarantee-fund contributions restart. New contracts add turnover.
+Breaks: Volatility drops and revenue falls, as in Q1 FY27 (down 21%). NSE gains share. Margin money keeps flowing out.
+Linked entities: No promoter; Kotak Mahindra Bank (15.00%); MCXCCL (100%); MCX Coal Exchange (100%); suppliers CME (crude price licence) and TCS (platform); members not named; peers NSE, BSE, NCDEX and IEX.
+Open threads: Now: first weeks of Natural Gas Lite. 20 January 2027: deputy technology chief leaves. Early 2027: Q3 results. About May 2027: restricted against free cash. By mid-2027: fund contributions restart. 1 June 2027: wider foreign investor access. No date: coal and mineral exchange first trades, co-location.
+
+## COHANCE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Profit has fallen much faster than sales since the May 2025 merger. Lower receivables, not earnings, held up first-half cash.
+KPIs:
+1. Sales: ₹477 cr (Q2 FY27, down 14.2%; Q1 ₹422 cr)
+2. Operating margin: 7.4% (Q2 FY27; FY26 18.8%)
+3. Pharma CDMO sales, company figure: ₹167.8 cr (Q2 FY27; Q1 ₹124.8 cr)
+4. Cash earned before working capital: ₹39 cr (H1 FY27; H1 FY26 ₹239 cr)
+5. Stock: ₹734 cr (Sep 2026; Mar 2026 ₹562 cr)
+Strengthens: H2 sales pass last year's ₹1,164 cr. Repeat orders and two new projects are billed. Nacharam's warning letter closes.
+Breaks: H2 growth fails to arrive. The US regulator acts further on Jaggaiahpet. Suryapet's permission lapses. Stock is not sold.
+Linked entities: Promoters Berhyanda and Jusmiral (Advent affiliates), most shares encumbered; NJ Bio (67.3%), Sapala (51%), Aaruka (90%); customers and suppliers not named; peers Sai Life, Syngene and Shilpa Medicare.
+Open threads: December 2026: detail on the $1 billion sales aim. About February 2027: Q3 results. About 8 March 2027: Suryapet permission. 31 March 2027: capex of nearly ₹300 cr and Sapala's 21% step. January to June 2027: first revenue from two projects. No date: Nacharam and Jaggaiahpet outcomes.
+
+## PIIND | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Export prices are falling faster than volume, so small sales falls cut profit hard. H1 FY27 sales fell 9.8% and profit 54.7%.
+KPIs:
+1. Gross margin, company figure: 49% (Q2 FY27; a year earlier 57%)
+2. Operating margin: 13.7% (Q2 FY27; Q1 21.6%)
+3. Exports: ₹1,227.7 cr (Q2 FY27, down 16.7%)
+4. Cash after plant, interest and leases: ₹201 cr (H1 FY27; FY26 −₹690 cr)
+5. Pharma segment loss: ₹141.7 cr (H1 FY27; H1 FY26 ₹157.9 cr)
+Strengthens: Gross margin returns towards 50 to 52%. Pioxazon shows paid sales. Pharma losses narrow.
+Breaks: Gross margin falls below the guided 48 to 49%. Operating margin stays below Crisil's 10 to 12% floor. Sales guidance is cut again. Delayed projects (₹315 cr, Mar 2026) slip further.
+Linked entities: Singhal family promoters (46.09%); Kumiai Chemical (pyroxasulfone partner and PI Kumiai venture); Mitsui Chemicals Agro (Solinnos); Jivagro; Plant Health Care; suppliers not named; peers UPL, Sumitomo Chemical India and Bayer CropScience.
+Open threads: Early 2027: Q3 results and Pioxazon's scale. 31 March 2027: FY27 sales against ₹6,714 cr and capex of ₹700–800 cr. About May 2027: old bills and Jambusar lines. During 2027: European Parliament vote on the India trade agreement.
+
+## AARTIIND | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Growth has not become spare cash. From FY22 to FY26 plant took ₹6,326 cr against ₹5,051 cr of operating cash, while borrowings roughly doubled.
+KPIs:
+1. Cash after plant, interest and leases: −₹285 cr (H1 FY27; H1 FY26 −₹155 cr)
+2. Operating margin: 11.2% (Q2 FY27; a year earlier 13.9%)
+3. Borrowings: ₹5,147 cr, of which ₹3,142 cr due within a year (Sep 2026)
+4. Inventory: ₹2,266 cr (Sep 2026; Mar 2026 ₹1,732 cr)
+5. Energy share of sales, company figure: 50% (Q2 FY27; Q1 38%)
+Strengthens: Stock turns into cash. Zone IV's four remaining blocks start by March 2027. Net debt falls below ₹4,300 cr.
+Breaks: Short-term debt is not renewed. The petrol to naphtha price gap narrows and fuel additive sales drop. A rating is cut from AA. Zone IV costs arrive before its earnings.
+Linked entities: Gogri family promoters (41.82%); Augene (venture with UPL); Re Aarti (49%); demerged Aarti Pharmalabs; supplier Deepak Fertilisers; customers not named; peers Aether, Anupam Rasayan and Vinati Organics.
+Open threads: January 2027: promoter holding after reclassification. Early 2027: Q3 results. 31 March 2027: ₹1,800 to ₹1,900 cr of plant put to use. September to October 2027: backward-integration plant. FY28: EBITDA of ₹1,800 to ₹2,200 cr. No date: fund raise of up to ₹1,000 cr.
+
+## INDIGO | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Fares have replaced traffic as the source of growth and fuel took 83% of the Q2 FY27 sales rise. Aircraft, leases and interest now take more than operations bring in.
+KPIs:
+1. Cash after fleet and financing costs: −₹613 cr (H1 FY27; FY26 ₹281 cr)
+2. Result without currency effects, company measure: loss of ₹724 cr (Q2 FY27; Q2 FY26 profit of ₹104 cr)
+3. Leases plus borrowings: ₹87,303 cr on shareholders' funds of ₹4,995 cr (Sep 2026)
+4. Seat-kilometre cost without fuel and currency: ₹3.45 (Q2 FY27; Q2 FY26 ₹3.01)
+5. Debt cover: 1.02 times (FY26; FY25 1.78)
+Strengthens: Q3 passenger revenue per seat-kilometre rises more than the guided 25%. Cash after fleet costs turns positive.
+Breaks: Fuel or the rupee outruns fares. Shareholders' funds fall further. Crisil or ICRA downgrades. The competition inquiry resumes.
+Linked entities: Promoters InterGlobe Enterprises (Rahul Bhatia) and Rakesh Gangwal; suppliers Airbus, CFM and International Aero Engines; no large customer; peers SpiceJet, Air India and Akasa Air.
+Open threads: Early 2027: Q3 results and 14 December outage cost. 31 Mar 2027: FY27 capacity and unit cost guides. About May 2027: FY27 results. 2028: first A350-900. No date: CFM price and ₹50 cr guarantee release.
+
+## RENTOMOJO | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Rental growth is bought in advance. Items, interest and leases took ₹259 cr more than operations brought in over FY23 to FY26.
+KPIs:
+1. Cash after items bought, interest and leases: −₹111 cr (H1 FY27; H1 FY26 −₹21 cr)
+2. Profit before tax and one-offs: ₹45.9 cr (H1 FY27; H1 FY26 ₹28.5 cr)
+3. Occupancy, company figure: 84.8% (H1 FY27; target 83 to 85%)
+4. Borrowings without leases: ₹232.4 cr (Sep 2026; Mar 2026 ₹187.6 cr)
+5. Bills over six months overdue: ₹21.9 cr (Mar 2026; Mar 2025 ₹18.0 cr)
+Strengthens: FY27 profit before tax reaches the guided ₹90 to 95 cr. The cash shortfall narrows. The fire claim is paid.
+Breaks: Fleet buying keeps outrunning operating cash. Occupancy falls below 83%. Old bills grow. The tribunal rules against the promoter.
+Linked entities: Promoter Geetansh Bamania; holders Accel India IV and Edelweiss Discovery Fund; customers are households; suppliers Dixon, Sarjan Watertech and Genpure Zheng Filters; peers Furlenco and Cityfurnish.
+Open threads: Early 2027: Q3 results. About May 2027: FY27 results, new auditor's first report and data law readiness. No date: tribunal order in CP 38/BB/2026, High Court order, Noida claim (₹11.4 cr loss) and Crisil review.
+
+## ADVENTHTL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Two busy hotels earn steady money, but debt, sums owed to Valor and security for other companies' loans sit above them.
+KPIs:
+1. Cash after capex and interest: −₹17.37 cr (H1 FY27; FY26 ₹60.85 cr)
+2. Borrowings: ₹851.75 cr (Sep 2026; Mar 2026 ₹799.02 cr)
+3. Owed to Valor, loan included: ₹2,005.10 cr (Sep 2026)
+4. Sales: ₹74.14 cr (Q2 FY27, down 3.74%)
+5. Occupancy, company figures: Goa 81.1% and Mumbai 91.6% (FY26)
+Strengthens: Lenders consent to the ₹1,655.59 cr Delhi set-off. H2 sales make up the H1 cash gap.
+Breaks: Consent is refused. H2 cash stays negative. Flights moving to Navi Mumbai cut Hilton occupancy. A lender calls on the ₹3,655 cr of security ceilings.
+Linked entities: Goenka family promoters; former parent Valor Estate; lender Authum; operators Hyatt and Hilton; Sahar partner Prestige Estates; customers not named; peers Chalet, SAMHI and Advani Hotels.
+Open threads: January 2027: West Asia flights start moving. Early 2027: Q3 results and ₹195 cr Mumbai debentures. About May 2027: FY27 results and debt terms. By June 2027: ₹40 cr Hilton stake payment. Within 12 months of Sep 2026: Delhi transfer. During 2027: Sahar permits and budget.
+
+## NUVAMA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Interest has overtaken fees as the source of growth. It supplied 94% of the Q2 FY27 revenue rise and needs borrowed money.
+KPIs:
+1. Borrowings to equity: 2.91 times (Sep 2026; Crisil sensitivity 3 times)
+2. Loans: ₹9,596 cr (Sep 2026; Mar 2026 ₹7,677 cr)
+3. Fees and commissions: ₹617 cr (Q2 FY27; Q2 FY26 ₹564 cr)
+4. Asset-services yield, company figure: 2.5% (Q2 FY27; FY27 guide 2.6 to 2.8%)
+5. Asset management loss: ₹41.8 cr (H1 FY27; H1 FY26 ₹3.4 cr)
+Strengthens: Fees grow faster than interest. Gearing falls. The asset-services yield returns to the guide.
+Breaks: Gearing holds above 3 times. Crisil cuts the rating. PAG's lender invokes the pledge. Asset management losses widen.
+Linked entities: Promoter PAG; Nuvama Wealth Finance and Nuvama Clearing; venture partner Cushman & Wakefield; lenders ICICI Bank and Citibank; clients not named as large; peers 360 ONE, Anand Rathi Wealth and Motilal Oswal.
+Open threads: 24 Dec 2026: Numa fund allotment. December 2026: private credit and second property funds. Early 2027: Q3 results. March 2027: full registrar service. April 2027: dividend review. No date: 1 January 2026 show-cause notice, ₹460 cr lien and ₹700 cr for subsidiaries.
+
+## INDGN | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Acquisitions lifted sales 45% from FY25 to the 12 months to September 2026, while profit rose 1%. Cash turned negative in H1 FY27.
+KPIs:
+1. Cash from operations: −₹13.3 cr (H1 FY27; H1 FY26 ₹202.8 cr)
+2. Unbilled work: ₹346.8 cr (Sep 2026; Mar 2026 ₹211.6 cr)
+3. Operating margin: 16.5% (Q2 FY27; Q1 FY26 20.4%)
+4. Commercial segment margin: 16.3% (Q2 FY27; Q2 FY26 17.8%)
+5. Largest customer, unnamed: 7.8% of sales (Q2 FY27, company figure)
+Strengthens: Unbilled work turns into cash in H2. Company-basis margin reaches the guided 19% in Q4 FY27.
+Breaks: Unbilled work keeps rising. The client does not confirm the outcome-based contract. Commercial margin falls again. Goodwill is written down.
+Linked entities: No promoter; largest holder Nadathur Fareast (21.87%); acquired BioPharm, Cake, Warn and Sisua; customers and suppliers not named; reference points IQVIA, Veeva and ICON.
+Open threads: 12 Jan 2027: US lawsuit final hearing. Early 2027: Q3 results and BioPharm earn-out of up to about ₹168 cr. February to March 2027: contract confirmation. About May 2027: FY27 results. During 2027: new company secretary. 1 June 2028: Cake payment.
