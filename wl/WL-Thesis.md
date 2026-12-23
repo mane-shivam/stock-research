@@ -98,15 +98,15 @@ Log 21 Dec PM: nothing on KPIs; +0.61%. Lead not confirmed: Zee (17 Dec) lists P
 
 Log 22 Dec AM: Strengthener check - Kotak Institutional Equities motor-quote study (FE 21 Dec, ET 22 Dec) finds Policybazaar generally cheaper than Bima Sugam, with exceptions (HDFC ERGO cheaper on Bima Vahan); no volume or take-rate data yet (T38). KPI 3 (T06) unchanged; committee report due 31 Dec. No breaker seen.
 
-From the business file (23 Dec 2026):
+From the business file (24 Dec 2026):
 KPIs:
-1. Cash from operations: ₹62 cr against profit of ₹355 cr (H1 FY27; FY26 ₹41 cr against ₹670 cr)
-2. Unbilled commission: ₹1,773 cr, 26.1% of revenue (Mar 2026; Mar 2024 ₹498 cr, 14.5%)
-3. Net receivables: ₹2,409 cr (Sep 2026; Mar 2026 ₹1,968 cr)
-4. Insurance segment margin: 12.26%, interest income included (H1 FY27; H1 FY26 12.40%)
-5. Advertising and promotion: 20.3% of revenue (H1 FY27; H1 FY26 18.0%)
-Breaks: Final IRDAI rules keep the draft health commission ceilings of 15% in the first year and 5% on renewal, against the 24% the company cites for new policies. Receivables keep growing faster than sales. The open IRDAI show-cause notice of 13 August 2026 ends in a penalty. Bima Sugam adds renewals, health and term life and draws customers away.
-Linked entities: No promoter; founders Yashish Dahiya and Alok Bansal; Policybazaar, Paisabazaar and PB Partners; associate PB Healthcare (28.46%); holders HDFC Mutual Fund and Info Edge; insurers HDFC Life and ICICI Lombard; suppliers not named; grouped with Medi Assist by industry label only.
+1. Unbilled commission: ₹1,773 cr, 26.1% of revenue (Mar 2026), from 14.5% two years earlier; net receivables ₹2,409 cr, 111 days (Sep 2026).
+2. Cash from operations: ₹62 cr on ₹355 cr profit (H1 FY27); ₹41 cr on ₹670 cr (FY26).
+3. Core adjusted margin: 21.1% (12 months to Sep 2026); new initiatives lost ₹78 cr in H1 FY27 v ₹57 cr.
+4. Insurance premium: ₹17,757 cr, +39.2% (H1 FY27); target over ₹40,000 cr in FY27.
+5. Advertising: 20.5% of revenue v 17.4% (Q2 FY27).
+Breaks: final IRDAI rules near the draft (15% on new health v the 24% PB cites, 5% on health renewals); PB's own 24 Sep 2026 illustration was a 30% cut in core revenue before volume gains, none of it in FY27; caps reaching policies already sold; receivable days above 111; adverse order on the 13 Aug 2026 show-cause notice; shareholders rejecting the 5% option plan.
+Linked entities: Policybazaar, Paisabazaar, PB Partners, PB Healthcare (28.46%); Info Edge (6.47%), HDFC Mutual Fund (7.03%), Macritchie (4.01%); Hero FinCorp, HDFC Life, ICICI Lombard, Star Health, Care Health; Bima Sugam; Turtlemint.
 
 ## BSE | 2 | Draft (19 Dec 2026, desk; three or more Thesis/Estimates items this week) | last checked 2026-12-19
 
@@ -1287,3 +1287,159 @@ Strengthens: India profit before fees above ₹66.8 cr a year; bad-debt charge b
 Breaks: PhilHealth cuts the 6,350 peso rate; Uzbek zero tax ends; Andhra phases lost; Saudi losses grow without a tender win.
 Linked entities: PhilHealth, Uzbek health ministry, Quadria (Edoras), Investcorp, Bessemer, Polar Capital, Tibbiyah, DCDC, Diaverum.
 Open threads: Andhra phases ended Oct 2026, outcome not disclosed; Saudi bids and West Bengal contract Feb 2027; new India chief by 28 Feb 2027; Bihar contract Jun 2027; lock-in ends mid-June 2027; Uzbek tax decision ₹1.46 cr.
+
+## IGIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: IGI earns a fee for each diamond grading report. Growth is volume, not price: 82% of the rise in certification sales in the September 2026 quarter came from extra reports. Lab-grown stones are 64% of those sales.
+KPIs:
+1. Reports issued: 4.35 million, up 26% (Q2 FY27)
+2. Average fee per report: ₹891, up 4% (Q2 FY27)
+3. Lab-grown share of certification sales: 63.7% against 60.6% (Q2 FY27)
+4. Operating margin: group 61.4%, Indian parent 69.5% (Q2 FY27)
+5. Customer bills outstanding: ₹240 crore (Sep 2026), ₹289 crore (Mar 2026)
+Strengthens: report count above 4.35 million with the fee near ₹900; parent margin settles near 70%; overdue bills collected.
+Breaks: fee or report count falls; a large customer moves to GIA's $15-a-carat service or GCAL; bills over six months overdue rise from ₹16.7 crore (Mar 2026).
+Linked entities: BCP Asia II Topco (promoter, 75%), AGL (subsidiary), GIA, GCAL (rivals), Signet, Blue Nile (downstream, no contract shown). Customers are not named.
+Open threads: December quarter results, early 2027; second-half growth against 27% sales and 34% operating profit, 31 Mar 2027; receivables ageing and AGL conditional payment, about May 2027; US tariff schedule for diamonds, no date.
+
+## AZAD | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Azad machines turbine blades in plants built for single customers. Sales and margins have risen but profit has not become cash: FY22 to FY26 profit was ₹317 crore while operations used ₹62 crore.
+KPIs:
+1. Cash used by operations: ₹44 crore (first half FY27), ₹119 crore (FY26)
+2. Stock plus receivables: ₹831 crore against 12-month sales of ₹684 crore (Sep 2026)
+3. Borrowings: ₹562 crore, ₹275 crore due within a year (Sep 2026)
+4. Sales growth 28.6% (first half FY27); operating margin 37.9% (Q2 FY27)
+5. Return on capital: 10.2% (12 months to Sep 2026)
+Strengthens: operating cash turns positive from January to March 2027; new plants bill at full rate; working capital falls to 160–180 days.
+Breaks: stock and bills keep outgrowing sales; margin below 30% (a CARE rating trigger); invoices over six months overdue rise from ₹28.23 crore (Mar 2026).
+Linked entities: Rakesh Chopdar (founder, 49.46%), GE Vernova, Mitsubishi Heavy Industries, Siemens Energy, Baker Hughes (customers), Rolls-Royce (in qualification), Sunflag, Star Wire (suppliers), MTAR, Aequs (peers).
+Open threads: new managing director, vacant since 3 Dec 2026; ₹75.54 crore of plant money to be spent by 31 Mar 2027; all plants at full rate, July to September 2027; sales rate above ₹1,300 crore, 31 Mar 2028.
+
+## BAJFINANCE | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Bajaj Finance keeps profit rising by growing loans faster than its margin shrinks. From FY23 to FY26 net loans rose 2.06 times and profit 1.68 times, so it needs outside funding to stay open.
+KPIs:
+1. Loans under management: ₹5.85 lakh crore, up 26.5% (Sep 2026)
+2. Loan losses: 1.56% of average loans (Q2 FY27), 1.93% (FY26)
+3. Bad loans: 1.06% gross, 0.42% net (Sep 2026)
+4. Cost of funds: 7.31% (Q2 FY27), 7.54% (FY26)
+5. Profit after tax: ₹6,367 crore, up 28.7% (Q2 FY27)
+Strengthens: profit keeps pace with loans; FY27 loan losses within 145–160 basis points; bad loans hold near 1%.
+Breaks: FY27 lending margin falls more than the 15–20 basis points forecast; loans turning bad exceed FY26's ₹11,567 crore; final RBI rules raise deposit costs or shrink the revolving-loan book.
+Linked entities: Bajaj Finserv (parent, 51.30% in Sep 2026), Bajaj Housing Finance (86.70% owned), Bajaj Life Insurance, Bharti Airtel (partners), Cholamandalam, Shriram Finance (peers).
+Open threads: capital ratios after the ₹11,700 crore share sale, early 2027; FY27 loan growth of 26–28%, 31 Mar 2027; RBI deposit rules, 1 Apr 2027; warrants, about ₹4,350 crore unpaid, during 2027; managing director's role after March 2028.
+
+## ADANIENT | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Adani Enterprises builds new businesses that do not yet pay for their own building. From FY22 to FY26 operating cash covered 33% of capex; lenders and shareholders paid the rest.
+KPIs:
+1. Cash gap after capex, interest and leases: ₹16,432 crore (first half FY27), ₹37,828 crore (FY26)
+2. Borrowings: ₹97,294 crore (Sep 2026)
+3. Interest cover: 1.40 times (first half FY27), 1.30 times (FY26)
+4. Copper smelter use: 64% (Q2 FY27)
+5. Airport segment result: ₹1,029 crore, up 7% (first half FY27)
+Strengthens: operating cash rises without more supplier credit; copper use reaches 80–85%; airport result grows after depreciation.
+Breaks: supplier credit unwinds from ₹11,723 crore (Sep 2026); the AAHL share sale fails to close; net debt passes CARE's 4.75 to 5.00 times boundary (4.25 in Mar 2026).
+Linked entities: S.B. Adani Family Trust (47.43%), Adani Airport Holdings (AAHL), Kutch Copper, AdaniConneX (joint venture), Google, RVUNL (customers), Adani Infra (related party), Hindalco, GMR Airports (peers).
+Open threads: copper use and 6 GW solar cell line, 31 Mar 2027; Mumbai Terminal 1 demolition, April 2027; ₹9,825 crore from AAHL, by July 2027; PVC plant, FY28; audit qualification on Mumbai airport contracts and open US counts, no date.
+
+## ADANIPORTS | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Adani Ports turns profit into cash well, but capex, interest and leases now take nearly all of it. Cash from operations was 159% of profit in FY26 while cash left after spending has shrunk since FY25.
+KPIs:
+1. Cash left after capex, interest and leases: ₹279 crore (first half FY27), ₹1,265 crore (FY26)
+2. Capex: ₹10,521 crore (first half FY27)
+3. Borrowings due within a year: ₹14,250 crore (Sep 2026), ₹4,679 crore (Mar 2026)
+4. Share of Indian port cargo: 27.3% against 28.1% (Q2 FY27)
+5. Domestic port margin: 72.5% against 73.8% (Q2 FY27)
+Strengthens: cash left recovers; domestic share stops falling; Vizhinjam stake sale brings in cash.
+Breaks: FY27 capex above ₹15,000–17,000 crore; net debt sustained above 2.50–2.75 times operating profit (CARE's line); bills over six months overdue rise from ₹1,188 crore (Mar 2026).
+Linked entities: Adani family (promoter, 66.03%), Adani Enterprises, Adani Power (group customers), MSC, CMA CGM (terminal partners), John Keells (Colombo), JSW Infrastructure, Gujarat Pipavav (peers).
+Open threads: Vizhinjam 49% sale, by March 2027; FY27 results, about May 2027; Evos approvals and financing, during 2027; repayments of ₹9,000–10,000 crore, FY28; Mundra concession renewal, before February 2031.
+
+## SYMBIOTEC | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Symbiotec's steroid drug ingredients, 96% of FY26 sales, fund two new businesses in injectables and contract fermentation. From FY24 to FY26 operations made ₹409 crore of cash and asset purchases took ₹744 crore.
+KPIs:
+1. Cash from operations: ₹46 crore against ₹126 crore (first half FY27)
+2. Receivables: ₹268.3 crore (Sep 2026), ₹197.6 crore (Mar 2026)
+3. Ingredient sales growth: 11% (first half FY27), 12.1% (FY26)
+4. Return on capital: 11.6% (FY26), 14.5% (FY24)
+5. Promoter shares pledged: 38.54% (30 Sep 2026)
+Strengthens: the ₹53 crore milestone is confirmed as collected; contract fermentation starts billing; the first US vial product is approved.
+Breaks: receivables and stock keep absorbing cash; new-business dates slip again; capex of ₹200–300 crore a year needs new debt or shares.
+Linked entities: Satwani family (promoters, 33.28%), Knovea, Zenfold (subsidiaries), Rosewood Investments, India Business Excellence Fund III (holders), Concord Biotech (peer). Customers and suppliers are not named.
+Open threads: December quarter results, early 2027; second US filing and insulin unit, January to March 2027; US fermentation batches, April to June 2027; US goal date, July 2027; ₹100 crore claim and Mhow land case, no date.
+
+## NAVINFLUOR | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Fluorine chemicals maker whose plants were paid for before they paid back: ₹1,861 crore of profit over FY22 to FY26 but ₹1,232 crore short after plant, interest and leases. FY26 turned positive; profit by line is not published.
+KPIs:
+1. Operating margin: 34.2% (Q2 FY27); ten-year middle value 24.7%
+2. Cash after plant, interest and leases: ₹284 crore (FY26), ₹74 crore (H1 FY27)
+3. Receivables: ₹889 crore (Sep 2026), ₹752 crore (Mar 2026)
+4. CDMO (contract drug work) sales: ₹419 crore (H1 FY27); FY27 target $100 million
+5. Capex: ₹319 crore (H1 FY27); FY27 plan about ₹700 crore
+Strengthens: Billed sales from the new R32 gas line; signed R32 supply contracts for 35 to 45% of capacity; FY27 cash above FY26.
+Breaks: Margin falls as in FY24 (26.5% to 19.3%); receivables outgrow sales; Chemours unit slips again; R32 export prices weaken.
+Linked entities: Mafatlal Impex (promoter), NFASL (subsidiary), Solstice, Chemours, Fermion, SRF, Gujarat Fluorochemicals.
+Open threads: Chemours unit due by 31 Dec 2026; share split vote and cGMP-4 phase 2 by Mar 2027; FY27 results about May 2027; advanced materials plant Jul to Sep 2027; India's HFC freeze Jan 2028.
+
+## SUDEEPPHRM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Maker of mineral ingredients for drugs and nutrition with margins near 35%, but only 46% of FY23 to FY26 profit arrived as operating cash. The rest sits in stock and unpaid bills while a battery-materials plant is being built.
+KPIs:
+1. Working capital: 214 days (Sep 2026); FY27 target 170 to 180
+2. Bills over six months overdue: ₹50.7 crore (Mar 2026), ₹30.4 crore (Mar 2025)
+3. Specialty sales: ₹54.2 crore (Q2 FY27), down 25%
+4. Pharma, food and nutrition sales: ₹142.5 crore (Q2 FY27), up 57%
+5. Operating cash: ₹43.5 crore (H1 FY27) against ₹77.5 crore of plant spending
+Strengthens: Binding battery supply contracts; sales from the new Nandesari plant; overdue bills collected.
+Breaks: Specialty sales miss ₹73.3 crore in the December quarter; Dahej phase 1 passes about ₹300 crore or April 2027; inventory rises above ₹275 crore.
+Linked entities: Riva Resources (promoter), NSS Ireland (85%), Sudeep Advanced Materials; Pfizer, Danone, IMCD; Innophos, Roquette, Balchem.
+Open threads: Poicha site inspection by about 5 Mar 2027; battery contracts Jan to Mar 2027; Dahej start Apr 2027; FY27 results about May 2027; no restart date for the rice programme.
+
+## SBCL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Metal-joining company moving from strip to finished parts. First-half FY27 profit rose 42.5% but only 18% of it became operating cash because stock rose by half; about 61% of sales growth came from outside the parent, partly on silver prices.
+KPIs:
+1. Inventory: ₹234.56 crore (Sep 2026), ₹153.03 crore (Mar 2026)
+2. Operating cash: ₹11.90 crore on ₹67.87 crore of profit (H1 FY27)
+3. Operating margin: 25.4% (Q2 FY27), 20.4% (FY25)
+4. Shunt weight shipped: down 16.34% with sales up 22.43% (Q2 FY27)
+5. Bank debt: ₹75.66 crore (Sep 2026), ₹59.39 crore (Mar 2026)
+Strengthens: Stock turns into cash; contacts grow with silver taken out; assemblies reach ₹70 to 80 crore in FY27.
+Breaks: Inventory and bank debt rise again; Crisil's margin trigger of 17 to 18% is neared; Pune programmes stay in testing.
+Linked entities: Shivalik Engineered Products (contacts), Innovative Clad Solutions (16.01%); Vishay, FORVIA HELLA, DENSO; Isabellenhütte, Littelfuse.
+Open threads: Bonus record date 24 Dec and allotment 28 Dec 2026; new finance chief by Jan 2027; Crisil review about Mar 2027; first full audit by Walker Chandiok, mid-2027.
+
+## ANANDRATHI | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Wealth manager with little debt whose sales doubled from FY23 to FY26. Over half of sales come from products largely bought from the promoter group, their margin is undisclosed and reported profit now moves apart from management's adjusted figure.
+KPIs:
+1. Client assets: ₹1,08,377 crore (Sep 2026); target ₹1.2 lakh crore by Mar 2027
+2. Net inflows: ₹4,186 crore (Q2 FY27), ₹3,002 crore (Q2 FY26)
+3. Profit after tax: ₹89.3 crore reported, ₹121.9 crore adjusted (Q2 FY27)
+4. Operating margin: 34.0% (Q2 FY27), 46.2% (Q2 FY26)
+5. Own money in group paper: ₹472 crore, 47% of equity (Mar 2026)
+Strengthens: Reported and adjusted profit converge; more third-party issuers; margin on structured products disclosed.
+Breaks: More money placed in group paper; further promoter sales or pledges; inflows below ₹3,000 crore a quarter.
+Linked entities: ARFSL (promoter, 18.17%), ARGFL, Anand Rathi Towers, Aligned Investment; SBI and DSP mutual funds; Nuvama, 360 ONE.
+Open threads: Q3 results and first option vesting Jan 2027; GIFT City lease 4 Mar 2027; Aligned approval ends 31 Mar 2027; FY27 results about Apr 2027; mutual fund licence.
+
+## GROWW | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Trading app moving from order fees to lending. It reported ₹5,367 crore of profit over 30 months to September 2026 while operations used ₹1,810 crore of cash, because the money went into customer loans.
+KPIs:
+1. Loans to customers: ₹6,134 crore (Sep 2026), ₹4,247 crore (Mar 2026)
+2. Cash from operations: minus ₹828 crore (H1 FY27)
+3. Equity derivatives share of income: 44.8% (Q2 FY27), 56.9% (Q2 FY26)
+4. Margin trading (MTF) book: ₹4,351 crore (Sep 2026); share 2.7%
+5. Operating revenue: ₹1,502 crore (Q2 FY27), flat for three quarters
+Strengthens: Derivative income recovers after the 7 Dec 2026 rule change; loan growth without rising write-offs; Fisdom turns profitable.
+Breaks: A disclosed MTF loss; write-offs above FY26's ₹81 crore; derivative income below about ₹690 crore a quarter; borrowings climb from ₹21 crore.
+Linked entities: Groww Invest Tech, Groww Creditserv, Fisdom; State Street; Peak XV, Ribbit Capital, YC Holdings II; Angel One, Zerodha.
+Open threads: Order carry-forward rule 8 Feb 2027; Fisdom restructuring 1 Apr 2027; FY27 results about May 2027; more block sales by early investors; promoter reclassification.
+
+## MOTILALOFS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Broker, fund manager and lender with two profit streams: steady fees and interest beside a volatile own investment book. Loan growth is funded by borrowing, much of it short-term commercial paper.
+KPIs:
+1. Profit before tax less the fair-value line: ₹500 crore (Q2 FY27); eight-quarter band ₹338 to ₹552 crore
+2. Borrowings: ₹26,842 crore, 1.72 times equity (Sep 2026)
+3. Loans: ₹18,900 crore (Sep 2026), ₹13,744 crore (Mar 2026)
+4. Asset and Private Wealth profit before tax: ₹522 crore (Q2 FY27), ₹383 crore (Q2 FY26)
+5. Home Finance bad loans: 1.5% (Sep 2026); target 1.1 to 1.2%
+Strengthens: Profit without fair-value gains rises above the band; fund inflows hold over ₹2,000 crore a month.
+Breaks: That profit falls below the band; Stage 2 loans rise past ₹172 crore; client assets leave with the wealth heads; a rating cut.
+Linked entities: Motilal Oswal Finvest, Home Finance (96.26%), Asset Management Company; Angel One, Groww, 360 ONE, Anand Rathi Wealth.
+Open threads: Wealth heads exit by 31 Jan 2027; custody start Jan to Mar 2027; private credit fund close; FY27 results about May 2027; Dhanera interest of ₹23.59 crore by Dec 2027.
