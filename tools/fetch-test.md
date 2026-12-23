@@ -2,7 +2,7 @@
 
 Run on 23 Dec 2026, 11:39 to 11:41 IST, unattended, in the cloud. No permission request appeared and PROVENANCE_REQUIRED did not occur.
 
-Worked: WebFetch opened all 7 addresses tried (written in the prompt, time-tagged, from a repository file, from a search result), and WebSearch worked. Two untagged addresses came back as old stored copies; the time-tagged one was current.
+Worked: WebFetch opened all 8 addresses tried (written in the prompt, time-tagged, from a repository file, from a search result), and WebSearch worked. Two untagged addresses came back as old stored copies; the time-tagged one was current.
 Did not work: curl from Bash to tapetide.com, nsearchives.nseindia.com and www.sebi.gov.in (blocked by the session's network settings); curl did open the chatgpt.site desk page.
 
 | # | Method | Address | Result | Seconds |
