@@ -691,5 +691,20 @@
 "built": "2026-12-23",
 "checked": "2026-12-23",
 "errors": 10
+},
+"skipper": {
+"built": "2026-12-23",
+"checked": "2026-12-23",
+"errors": 7
+},
+"ptc-india": {
+"built": "2026-12-23",
+"checked": "2026-12-23",
+"errors": 9
+},
+"crisil": {
+"built": "2026-12-23",
+"checked": "2026-12-23",
+"errors": 8
 }
 }

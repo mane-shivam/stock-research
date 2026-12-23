@@ -1055,3 +1055,42 @@ Strengthens: Gross margin back above 34.9%. No new parent true-up. Distribution 
 Breaks: Gross margin recovers but operating margin does not. Cummins Inc's support fee above ₹213.01 cr in FY27. Large orders lost to Kirloskar or Baudouin sets. March 2026 GST demands of ₹229.74 cr become a cost.
 Linked entities: Cummins Inc (51%), CTIPL, Tata Cummins, Cummins Limited UK, Valvoline Cummins, Powerica, Kirloskar Oil Engines, Sterling Green Power.
 Open threads: Q3 results by mid-Feb 2027. CTIPL plant consent 28 Feb 2027. Royalty agreement ends 31 Mar 2027. Kothrud consent 30 Apr 2027. Size of the Q2 true-up.
+
+## SKIPPER | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Tower maker whose profit rose from ₹36 cr in FY23 to ₹213 cr in FY26 while it spent ₹933 cr more than it collected from April 2023 to September 2026. New equity gave ₹624 cr of that.
+KPIs:
+1. Cash after capex, interest and leases: −₹256 cr (H1 FY27).
+2. Deposits with promoter group: ₹268 cr (Sep 2026), described in the accounts as lease security deposits.
+3. Operating margin: 10.5% (Q2 FY27).
+4. Order book: ₹10,066 cr (Sep 2026).
+5. Tower capacity: 375,000 tonnes a year (21 Dec 2026).
+Strengthens: operating cash covers interest, leases and capex in one year; deposits fall; 450,000 tonnes start.
+Breaks: margin below 9%; interest cover below 2 times; deposits rise again; dues over six months rise from ₹154 cr; order to stop a rolling mill.
+Linked entities: Power Grid, BSNL, Transrail, KEC, Bajel Projects, HAD-FAB, Sansha Fastener, Skipper-Metzer India.
+Open threads: 28 Dec 2026 board meeting; Sansha closing by 31 Dec 2026; UK carbon charge from 1 Jan 2027; Q3 results late Jan 2027; 450,000 tonnes by early Q4 FY27; Power Grid receipts at 31 Mar 2027; fresh application for the third rolling mill.
+
+## PTC | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Volume grows and trading income does not. Parent profit turns on late-payment surcharge, interest on cash and overheads. The lender PFS must be read apart.
+KPIs:
+1. Trading margin: 3.09 paise a unit (H1 FY27; H1 FY26 3.54)
+2. Trading income before surcharge: ₹247.0 cr (H1 FY27; H1 FY26 ₹248.1 cr) on volume up 18%
+3. Net surcharge: ₹29 cr (H1 FY27; FY25 ₹268 cr)
+4. Parent cash and bank: ₹2,151 cr (Sep 2026)
+5. PFS loans in default after provisions: ₹105 cr (Sep 2026; Mar ₹47 cr)
+Strengthens: A buyer signs for the 1,200 MW solar power. Long-term volume grows. PFS is sold. Customer dues stay low.
+Breaks: The solar contract starts without a buyer. Margin stays under 3 paise. Matched old bills (₹733 cr over three years) lose their match. PFS needs support from PTC.
+Linked entities: promoters NTPC, NHPC, POWERGRID and PFC (4.05% each); PFS (64.99%); HPX (22.62%); NLC India venture (26%); rivals Powerpulse, NVVN, Tata Power Trading and IEX.
+Open threads: 12 Jan 2027 IL&FS hearing. 14 Jan ballot on POWERGRID nominee. 19 Jan Adhunik hearing. Early 2027: Q3 results, mineral exchange licence. 31 Mar 2027: PFS loans near ₹5,000 cr. No date: PFS sale, coupling rule.
+
+## CRISIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: A small ratings business with a 44% margin in 2025 carries a global research business with 22%. In Jul to Sep 2026 research sales rose 16.5% while its profit fell 8.3%.
+KPIs:
+1. Research margin: 17.2% (Jul to Sep 2026; 21.9% a year earlier)
+2. Ratings margin: 46.6% (Jan to Sep 2026; 45.3% a year earlier)
+3. Sales to S&P companies: ₹265.65 cr (H1 2026; 12.5% of sales)
+4. Unpaid client bills: ₹992 cr (Jun 2026; Dec 2025 ₹687 cr)
+5. Direct tax in dispute: ₹780 cr (Dec 2025)
+Strengthens: Research margin returns above 21%. Crisil Ratings keeps growing when bond issuance falls. PriceMetrix results are disclosed.
+Breaks: Research profit falls again without a currency reason. Bills over six months late rise past ₹37.72 cr. Tax appeals are lost. A highly rated name defaults.
+Linked entities: S&P Global (66.64% owner and client); Crisil Ratings, Coalition Greenwich, Integral IQ, PriceMetrix; CARE Ratings (8.7% held); peers ICRA, India Ratings.
+Open threads: Feb 2027: annual results. Apr 2027: annual meeting, new auditor and analyst call. 20 Jul 2027: Singapore closure. 30 Apr 2029: S&P work limit ends. No date: tax appeals, S&P's Capital IQ review.
