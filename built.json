@@ -397,7 +397,8 @@
 },
 "samvardhana-motherson-international": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-23T20:43Z"
 },
 "glenmark-pharmaceuticals": {
 "built": "2026-12-18",
@@ -417,7 +418,8 @@
 },
 "chalet-hotels": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-23T20:43Z"
 },
 "max-healthcare-institute": {
 "built": "2026-12-18",
@@ -644,7 +646,8 @@
 "railtel-corporation-of-india": {
 "built": "2026-12-23",
 "checked": "2026-12-23",
-"errors": 2
+"errors": 2,
+"wip": "2026-12-23T20:43Z"
 },
 "caplin-point-laboratories": {
 "built": "2026-12-24",
