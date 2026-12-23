@@ -155,6 +155,9 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (PRICOLLTD): Indian two-wheeler output drives sales: such makers are about 70% of revenue. More units and more colour screens per unit lift sales; dearer imported panels and chips, or a weak rupee, cut an 11-12% margin until customers pay.
 - 2026-12-23 map (ATHERENERG): Electric scooter adoption drives volume and plant supply limits it: Q2 FY27 shipments rose 42% with Hosur about 94% full. Dearer metals, chips and cells cut margin (9.4 points in Q2 FY27); price rises and scale offset it.
 - 2026-12-23 map (FORCEMOT): Fleet, school and tourism van demand up = positive (own vehicles 63.64% of FY26 standalone turnover); luxury cars going electric = negative for BMW and Mercedes-Benz engine work (24.82%); costlier materials = negative (72.76% of Sep 2026 quarter sales, up 3.4 points).
+- 2026-12-23 map (BOSCHLTD): Indian vehicle output sets sales: automotive was 88.9% of FY26 sales. Higher output helps. Dearer aluminium and a stronger euro hurt: goods bought from the German parent equal 21.2% of sales, and automotive margin fell to 13.8% from 15.5% in Q2 FY27.
+- 2026-12-23 map (CRAFTSMAN): Aluminium price and car and two-wheeler output: aluminium parts were 61.8% of Q2 FY27 sales. Sharp metal rises hurt until customers pay; one point of that segment's margin is about Rs 18 cr a quarter. Higher output helps. Net debt of Rs 3,397 cr adds risk.
+- 2026-12-23 map (TIINDIA): Steel coil price and vehicle output set the parent: materials are 62.4% of sales, and a 1% cost rise not passed on takes Rs 53 cr, about 5% of parent pre-tax profit. Grid orders at CG Power help; electric-vehicle losses (Rs 146 cr in Q2 FY27) hurt.
 
 ## G8. Pipes, metals and recycling
 - Watch: steel, nickel and lead prices, oil and gas line-pipe tenders, anti-dumping and import duties, battery-waste rules.
@@ -172,6 +175,10 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (WINDLAS): Outsourcing by Indian drug brands drives volume: contract work was 82% of H1 FY27 sales and grew 31%. Stricter plant rules help it. Ingredient prices pass through; new plant and staff option costs cut a pre-tax margin near 9%.
 - 2026-12-23 map (NATCOPHARM): US lenalidomide competition: supply limits ended 31-Jan-26, so shared profit is falling. International income fell Rs472 cr (41%) in Q2 FY27 and profit 61%. Offsets: new launches, India sales and Adcock Ingram (28% of H1 profit).
 - 2026-12-23 map (CAPLIPOINT): Latin American and other emerging-market medicine demand (78.7% of sales) drives profit; slow government payments drain cash. FDA action on Gummidipoondi decides growth in the US (21.3%): clearance frees approvals, escalation threatens launches and supply.
+- 2026-12-23 map (SUNPHARMA): US drug prices and debt cost: the US was 30.3% of FY26 revenue and its dollar sales fell 8.2% in Q2 FY27. The $8.3 billion Organon bridge falls due Oct 2027; each extra point of interest costs $83 million a year. A weaker rupee lifts US sales in rupees.
+- 2026-12-23 map (AKUMS): Indian drug brands' outsourcing volume: up helps. Contract work was 83% of H1 FY27 sales; its 38.6% growth in Q2 FY27 lifted operating margin to 14.5% from 9.3% as fixed costs spread. European supply (over EUR200m) is the second driver, from FY28.
+- 2026-12-23 map (RUBICON): US generic prices and FDA approvals: firm prices and launches help, erosion or plant action hurts. The US was about 99% of sales before Arinna; five buyers were 72% of FY26 revenue and deductions took 53.8% of contract value.
+- 2026-12-23 map (JUBLPHARMA): US FDA status of the Montreal sterile plant: clearance helps, further action hurts. It lost Rs157 cr in H1 FY27, Rs111 cr more than a year earlier, and cut supply of high-margin SPECT kits; group operating margin fell to 10.6% from 16.3%.
 
 ## G10. CDMO, CRDMO and APIs
 - Watch: USFDA inspections and letters by plant, BIOSECURE implementation (OMB list, T54), innovator and biotech funding, China API/KSM prices, GLP-1 supply chains.
@@ -197,6 +204,7 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (SUVEN): Brain-drug trial results: the masupirdine Phase 3 readout due by May 2027 decides whether a licence or new share issues fund research costing about Rs45 cr a month against Rs347 cr of funds (Sep-26).
 - 2026-12-23 map (AARTIPHARM): World caffeine prices set by China and energy-drink demand: xanthines are half of sales, so firm prices lift profit and cheap Chinese supply cuts it. Contract orders fall mostly in the second half.
 - 2026-12-23 map (SUDEEPPHRM): Approvals and orders from global drug and infant-food makers fill mineral plants at about 37% margin; phosphoric acid cost and the paused rice scheme cut the other way, and battery contracts decide the return on Dahej.
+- 2026-12-23 map (COHANCE): Innovator drug makers' reorders: restocking helps, run-downs and generic entry hurt. Pharma contract sales fell 32.7% in H1 FY27, about 69% of the group's Rs206 cr decline; fixed costs took operating margin to 7.4% in Q2 from 21.8%.
 
 ## G11. Specialty chemicals
 - Watch: China prices and dumping, refrigerant-gas quotas and prices, agrochemical inventories, crude-linked feedstock, anti-dumping duties.
