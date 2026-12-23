@@ -4,7 +4,7 @@ This is the live watchlist for the WL Event Brief. To add or drop a stock or cha
 
 Format: NSE symbol | listed entity | tier. Tier H = held, 1 = high priority (per-name sweep every run), 2 = rotation. Names marked (BSE) trade only on BSE and are absent from NSE files.
 
-Rebuilt 17 Dec 2026 from the owner's 154-stock list (34 names dropped, 48 added); UNIMECH added the same evening (155). 20 Dec 2026: nine new Niveshak research-desk names added at the owner's request (POLYMED, VINYAS, SGRL, AARTIDRUGS, DEEPAKNTR, CARBORUNIV, WINDLAS, GLAND, BLUEJET), all tier 2 (164). 22 Dec 2026: 24 more research-desk names added at the owner's request (SSWL, KIRLOSENG, WELCORP, JASH, SPAL, BELRISE, SKYGOLD, AVANTIFEED, KEC, KPIL, ETHOSLTD, KDDL, APEX, ROLEXRINGS, INCRDFIN, FIBE, MEESHO, MONEYVIEW, NORTHARC, NATCOPHARM, BRITANNIA, HINDUNILVR, MARICO, NESTLEIND), all tier 2 (188). 22 Dec 2026: RAILTEL added at the owner's request with the research-desk queue, tier 2 (189). INCRDFIN, FIBE and MONEYVIEW: symbols are from StockScans and the listing status of each needs a dated source. Shrimp exporters (AVANTIFEED, APEX) and watch makers and retailers (ETHOSLTD, KDDL) sit in G15 for now. Tiers: HAL and POLICYBZR kept as H; all others 2. RAYMOND's group is to be confirmed (StockScans files it under realty; its business mix after the demergers needs a dated source). 23 Dec 2026: FORCEMOT, SYRMA added from the research desk's queue, tier 2 (191).
+Rebuilt 17 Dec 2026 from the owner's 154-stock list (34 names dropped, 48 added); UNIMECH added the same evening (155). 20 Dec 2026: nine new Niveshak research-desk names added at the owner's request (POLYMED, VINYAS, SGRL, AARTIDRUGS, DEEPAKNTR, CARBORUNIV, WINDLAS, GLAND, BLUEJET), all tier 2 (164). 22 Dec 2026: 24 more research-desk names added at the owner's request (SSWL, KIRLOSENG, WELCORP, JASH, SPAL, BELRISE, SKYGOLD, AVANTIFEED, KEC, KPIL, ETHOSLTD, KDDL, APEX, ROLEXRINGS, INCRDFIN, FIBE, MEESHO, MONEYVIEW, NORTHARC, NATCOPHARM, BRITANNIA, HINDUNILVR, MARICO, NESTLEIND), all tier 2 (188). 22 Dec 2026: RAILTEL added at the owner's request with the research-desk queue, tier 2 (189). INCRDFIN, FIBE and MONEYVIEW: symbols are from StockScans and the listing status of each needs a dated source. Shrimp exporters (AVANTIFEED, APEX) and watch makers and retailers (ETHOSLTD, KDDL) sit in G15 for now. Tiers: HAL and POLICYBZR kept as H; all others 2. RAYMOND's group is to be confirmed (StockScans files it under realty; its business mix after the demergers needs a dated source). 23 Dec 2026: FORCEMOT, SYRMA added from the research desk's queue, tier 2 (191). 23 Dec 2026: SJVN, SOUTHBANK, AVALON, AEGISLOG, ETERNAL added from the research desk's queue, tier 2 (196).
 
 ### G1. Capital markets, exchanges and wealth
 Watch: SEBI rules on F&O, expiries and broker charges; exchange volumes, options premium and market share; demat additions; AMFI flows; IPO pipeline; global exchange and broker peers.
@@ -39,6 +39,7 @@ Watch: RBI policy, liquidity and risk weights; credit and deposit growth; NIMs a
 - FIBE | Social Worth Technologies Ltd (Fibe; listing status to be confirmed) | 2
 - MONEYVIEW | Moneyview Ltd (listing status to be confirmed) | 2
 - NORTHARC | Northern Arc Capital Ltd | 2
+- SOUTHBANK | The South Indian Bank Ltd | 2
 
 ### G3. Payments, insurance and health-fintech
 Watch: NPCI and UPI rules, RBI payment-aggregator norms, IRDAI commission and distribution rules, Bima Sugam, insurers' premium growth.
@@ -78,6 +79,8 @@ Watch: Transmission and renewable tenders, CERC orders, copper and electrical-st
 - KIRLOSENG | Kirloskar Oil Engines Ltd | 2
 - KEC | KEC International Ltd | 2
 - KPIL | Kalpataru Projects International Ltd | 2
+- SJVN | SJVN Ltd | 2
+- AEGISLOG | Aegis Logistics Ltd | 2
 
 ### G6. Defence, aerospace and shipbuilding
 Watch: Defence Ministry and DAC approvals, contracts signed, export orders, defence budget, aero build rates (Boeing, Airbus, engine makers), engine supply for HAL, shipbuilding orders, European defence spending.
@@ -204,6 +207,7 @@ Watch: Quick-commerce competition, platform-fee and GST rulings, gig-worker rule
 - SAREGAMA | Saregama India Ltd | 2
 - PWL | PhysicsWallah Ltd | 2
 - MEESHO | Meesho Ltd | 2
+- ETERNAL | Eternal Ltd (formerly Zomato) | 2
 
 ### G14. Telecom and digital infrastructure
 Watch: Tariff changes, AGR and spectrum decisions, TRAI orders, subscriber data, enterprise data and cloud demand, large holder stake sales.
@@ -249,6 +253,7 @@ Watch: Smartphone and electronics PLI, component (ECMS) incentives, room-AC seas
 - SHAILY | Shaily Engineering Plastics Ltd | 2
 - AEROFLEX | Aeroflex Industries Ltd | 2
 - SYRMA | Syrma SGS Technology Ltd | 2
+- AVALON | Avalon Technologies Ltd | 2
 
 ### G18. Capital goods and machine tools
 Watch: Domestic capex cycle, machine-tool orders (aero, defence, auto), construction equipment sales, cryogenic and LNG equipment, manufacturing services demand.
