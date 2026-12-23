@@ -216,6 +216,16 @@ Brokers (30 days): CLSA Outperform TP 217 (17 Dec).
 Linked entities: European and US car makers (customers), SONACOMS, UNOMINDA (peers).
 Open threads: T41.
 
+From the business file (24 Dec 2026):
+KPIs:
+1. Return on capital, company basis: 16.1% (FY26; 17.2% FY25)
+2. Emerging businesses' return: 9.5% (FY26; 12.3% FY25)
+3. Cash after capex, interest and leases: −₹2,462 cr (H1 FY27); ₹2,706 cr (FY26)
+4. Operating margin: 8.76% (Q2 FY27; 9.01% a year earlier)
+5. Effective net debt: ₹11,292 cr, 0.8 times (Sep 2026)
+Breaks: Second-half cash stays negative; Crisil's tests are hit (net debt above 1.5 times, margin below 6%); electronics budget rises again from ₹7,500 cr.
+Linked entities: Motherson Sumi Wiring India, Sumitomo Wiring, BIEL Crystal, Yutaka Giken, Autoelectric, IMI, Akebono, Volkswagen group.
+
 ## ACUTAAS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 
 Why on the list: FY24 to FY26 sales rose ₹622 crore and pharma intermediates supplied about 97% of it. Management credits contract manufacturing but has never published that revenue, its customers or its margin.
@@ -941,18 +951,18 @@ Breaks: Unbilled work keeps rising. The client does not confirm the outcome-base
 Linked entities: No promoter; largest holder Nadathur Fareast (21.87%); acquired BioPharm, Cake, Warn and Sisua; customers and suppliers not named; reference points IQVIA, Veeva and ICON.
 Open threads: 12 Jan 2027: US lawsuit final hearing. Early 2027: Q3 results and BioPharm earn-out of up to about ₹168 cr. February to March 2027: contract confirmation. About May 2027: FY27 results. During 2027: new company secretary. 1 June 2028: Cake payment.
 
-## RAILTEL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
-Why on the list: Telecom on its own fibre earns 78% of segment profit (H1 FY27), while government projects bring most of the growth at a 4.0% margin. The question is whether the ₹12,282 cr order book turns into cash.
+## RAILTEL | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Telecom on railway-side fibre earns 78% of segment profit. Government projects at a 4.0% margin bring the growth and slow-paying customers absorb the cash.
 KPIs:
-1. Project margin 4.0%, telecom 24.0% (H1 FY27)
-2. Bills over six months old ₹960 cr, 44% of all bills (Mar 2026)
-3. Cash after equipment and leases −₹263 cr (H1 FY27); FY26 −₹15 cr
-4. Expected credit loss ₹32 cr (Q2 FY27); FY26 ₹24 cr
-5. Sales growth 20.3% (H1 FY27) against 20% (May) and 25% (July) outlooks
-Strengthens: old bills below ₹960 cr and cash after equipment and leases above zero for FY27; project margin above 4%; data-centre sales of ₹300 cr in FY27 (FY26 ₹202 cr).
-Breaks: another quarterly credit loss of ₹32 cr or more; more lost awards (₹884 cr, Oct 2025 to Sep 2026); a rating cut from AA; first bank borrowing to fund bills.
-Linked entities: Ministry of Railways (72.84%), Techno Electric (Noida), Quadrant Future Tek (Kavach), Bihar Education Project Council, 3i Infotech (arbitration), ICRA.
-Open threads: Notes 11 and 54 differ in scope on who owes the bills; share of the Maharashtra award (estimated ₹1,136 cr); five vacant independent seats; finance director's status; Noida by May 2027.
+1. Project margin 4.0% (H1 FY27)
+2. Cash after equipment and leases −₹263 cr (H1 FY27)
+3. Bills over six months old ₹960 cr (Mar 2026)
+4. Credit-loss charge ₹32 cr (Q2 FY27)
+5. Data-centre sales ₹202 cr (FY26); target ₹300 cr for FY27
+Strengthens: Old bills fall below ₹960 cr; full-year cash after equipment and leases turns positive; project margin holds above 4%; first Kavach billing.
+Breaks: Another charge near ₹32 cr; more cancelled awards (₹884 cr in a year to Sep 2026); a first bank loan; ICRA cuts AA; project sales well short of ₹3,500 cr in FY27.
+Linked entities: Ministry of Railways (72.84%), Bihar Education Project Council, Department of Posts, Indian Navy, State Bank of India, Quadrant Future Tek, STL Networks, Techno Electric, Ashoka Buildcon.
+Open threads: Q3 results about early Feb 2027; ICRA review about 17 Feb; first Kavach contract ends 20 Feb 2027; four promises due 31 Mar 2027; Noida 10 MW by May 2027; five independent director posts.
 
 ## CAPLIPOINT | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 Why on the list: Makes, imports and distributes low-cost medicines in Latin America; sterile injections for the US. Operating margin 35.2% in H1 FY27, cash and investments ₹1,542 cr, borrowings ₹0.8 cr.
@@ -1651,4 +1661,17 @@ Strengthens: India branded margin rises toward the 17% goal. FY27 operating cash
 Breaks: FY27 margin gain misses the guided 50 to 70 basis points. India branded margin falls again. Goodwill is written down beyond FY26's ₹16 cr. Vietnam Plant No. 2 slips past early 2027.
 Linked entities: Tata Sons; Capital Foods (80%), Organic India, Tata Starbucks (joint venture); buyer BigBasket; suppliers Amalgamated Plantations and Kanan Devan Hills; peers Hindustan Unilever, Nestlé India, Britannia.
 Open threads: Early 2027: Q3 results, Vietnam start. About Feb 2027: last 20% of Capital Foods. About May 2027: FY27 results. 2027 annual meeting: auditor vote. Mar 2028: Starbucks at 1,000 stores (505 in Sep 2026).
+
+## CHALET | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Hotels plus offices grow about 10% a year while flats and a tax credit swing the headline. A ₹3,400–3,600 cr build, plus the ₹478.5 cr Six Senses Vana deal, costs more than operations bring in.
+KPIs:
+1. Hotels plus offices sales: ₹501.5 cr, +10.5% (Q2 FY27)
+2. Rooms filled: 64.2%; Mumbai region 67.3% (Q2 FY27)
+3. Office rent ₹30 cr a month, 91% committed (Sep 2026)
+4. Cash after property, interest and leases: −₹176.5 cr (H1 FY27)
+5. Borrowings ₹2,743 cr; ₹229.6 cr of ₹525 cr cash free of liens (Sep 2026)
+Strengthens: Mumbai occupancy recovers after Powai works; Delhi airport hotel opens Apr–Jun 2027; Powai Tower II let.
+Breaks: Delhi date slips again; debt stays above Crisil's 2.8–3.0× marker without flats; Khandala covenant fails without a waiver in March 2027; The Resort bought from promoters on undisclosed terms.
+Linked entities: K Raheja Corp, Mindspace REIT, Marriott, Accor, IHCL, IHG, Deloitte; peers Lemon Tree, ITC Hotels, EIH, Leela.
+Open threads: Vana closing and funding; airport hotel investor's name and price (30%); 168 flats due from Dec 2026; ₹32 cr monthly rent by Mar 2027; pledge on 31.91% of promoter shares.
 
