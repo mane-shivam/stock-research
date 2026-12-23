@@ -1120,3 +1120,24 @@ Strengthens: Technology and staff costs level off. Account share holds above 19.
 Breaks: Segment profit falls on higher sales. Folios stay near 14 crore. The Supreme Court holds NSDL liable to Karvy's lenders. More system failures bring penalties.
 Linked entities: CDSL (rival); NSE (15.00%); IDBI Bank (14.99%); HDFC Bank; NSDL Payments Bank; NDML; Protean; SEBI.
 Open threads: 4 Jan 2027: comments close on dormant accounts. Dec 2026 deadline: insurance repository move. End Jan 2027: Q3 results. FY27 accounts: folio count. FY28: first fee waivers end. No date: Karvy case, new operating chief.
+
+## CLEANMAX | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Units sold rose 66% in H1 FY27, but new plants are built on borrowed money. FY22 to FY26 cash after capex, finance cost and leases was −₹11,987 cr.
+KPIs:
+1. Net debt to EBITDA, Sep 2026 closing debt: 6.61x annualised, 8.1x on 12 months (company 4.62x on opening debt)
+2. Operating cash without supplier bills to finance cost paid: 1.12x H1 FY27, 0.91x with other loan costs; 1.02x FY26
+3. Capacity added: 549 MW in H1 FY27 of 1,500 MW planned (solar DC plus wind AC)
+4. Bikaner output lost: 26% Oct 2026 (70% Jun)
+5. EBITDA: ₹1,667 cr, 12 months to Sep 2026 (FY28 aim ₹3,000 cr)
+Strengthens: Koppal power by Jan 2027; Bikaner cuts near zero; closing debt below 5.5x.
+Breaks: Koppal slips past March 2027 or is curtailed; CARE's 5.5x trigger crossed for long; a Karnataka or Gujarat rule cuts the captive saving; new equity before FY29.
+Linked entities: Brookfield (BGTF One), Kempinc, Temasek (Jongsong), Apple, Osaka Gas, Meta, Google, Amazon, Gujarat Alkalies, Saint-Gobain, Borana Weaves, Envision, Emmvee; peers ACME, NTPC Green, Adani Green, ReNew.
+Open threads: Borana plant 31 Dec 2026; solar cell rule 1 Jan 2027; half of promoter lock-in ends Feb 2027; Envision 1,550 MW term sheet; ₹400 cr debentures due 30 Jun 2027.
+
+## KFINTECH | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: A debt-free fund registrar whose fee falls as assets grow is buying overseas growth. Ascent gave 66% of H1 FY27 added sales and cut net profit by ₹8.8 crore.
+KPIs: 1) Fund fee 3.22 bps, Sep 2026 quarter (3.46 a year before). 2) Ascent operating margin 6.7%, H1 FY27. 3) Group operating margin 37.3%, H1 FY27; 42.8% without Ascent. 4) Promise to buy 49% of Ascent ₹619 crore, Mar 2026 (US$92.9 million undiscounted). 5) Top five clients 38.9% of sales, FY26.
+Strengthens: Ascent margin in double digits by Mar 2027. Fee steady for two more quarters. Dividend within cash left over.
+Breaks: Ascent goodwill written down (headroom ₹66.4 crore). A large fund house leaves or reprices sharply. Another SEBI action on share records.
+Linked entities: CAMS, Ascent Fund Services, General Atlantic (14.06%), Kotak Mahindra Bank (7.67%), Compar Estates (10.65%, attached), Nippon Life, UTI, Axis, Mirae fund houses.
+Open threads: SEBI fine due about 9 Jan 2027. Dec quarter results, late Jan to mid Feb 2027. Own share registrar from 4 Mar 2027. FY27 margin against 40%, Apr to May 2027. Private-fund share near 50% by Apr 2027 (37.2%). First 16.33% of Ascent priced after Jul 2028.
