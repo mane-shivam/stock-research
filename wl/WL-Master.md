@@ -4,7 +4,7 @@ This is the live watchlist for the WL Event Brief. To add or drop a stock or cha
 
 Format: NSE symbol | listed entity | tier. Tier H = held, 1 = high priority (per-name sweep every run), 2 = rotation. Names marked (BSE) trade only on BSE and are absent from NSE files.
 
-Rebuilt 17 Dec 2026 from the owner's 154-stock list (34 names dropped, 48 added); UNIMECH added the same evening (155). 20 Dec 2026: nine new Niveshak research-desk names added at the owner's request (POLYMED, VINYAS, SGRL, AARTIDRUGS, DEEPAKNTR, CARBORUNIV, WINDLAS, GLAND, BLUEJET), all tier 2 (164). 22 Dec 2026: 24 more research-desk names added at the owner's request (SSWL, KIRLOSENG, WELCORP, JASH, SPAL, BELRISE, SKYGOLD, AVANTIFEED, KEC, KPIL, ETHOSLTD, KDDL, APEX, ROLEXRINGS, INCRDFIN, FIBE, MEESHO, MONEYVIEW, NORTHARC, NATCOPHARM, BRITANNIA, HINDUNILVR, MARICO, NESTLEIND), all tier 2 (188). 22 Dec 2026: RAILTEL added at the owner's request with the research-desk queue, tier 2 (189). INCRDFIN, FIBE and MONEYVIEW: symbols are from StockScans and the listing status of each needs a dated source. Shrimp exporters (AVANTIFEED, APEX) and watch makers and retailers (ETHOSLTD, KDDL) sit in G15 for now. Tiers: HAL and POLICYBZR kept as H; all others 2. RAYMOND's group is to be confirmed (StockScans files it under realty; its business mix after the demergers needs a dated source).
+Rebuilt 17 Dec 2026 from the owner's 154-stock list (34 names dropped, 48 added); UNIMECH added the same evening (155). 20 Dec 2026: nine new Niveshak research-desk names added at the owner's request (POLYMED, VINYAS, SGRL, AARTIDRUGS, DEEPAKNTR, CARBORUNIV, WINDLAS, GLAND, BLUEJET), all tier 2 (164). 22 Dec 2026: 24 more research-desk names added at the owner's request (SSWL, KIRLOSENG, WELCORP, JASH, SPAL, BELRISE, SKYGOLD, AVANTIFEED, KEC, KPIL, ETHOSLTD, KDDL, APEX, ROLEXRINGS, INCRDFIN, FIBE, MEESHO, MONEYVIEW, NORTHARC, NATCOPHARM, BRITANNIA, HINDUNILVR, MARICO, NESTLEIND), all tier 2 (188). 22 Dec 2026: RAILTEL added at the owner's request with the research-desk queue, tier 2 (189). INCRDFIN, FIBE and MONEYVIEW: symbols are from StockScans and the listing status of each needs a dated source. Shrimp exporters (AVANTIFEED, APEX) and watch makers and retailers (ETHOSLTD, KDDL) sit in G15 for now. Tiers: HAL and POLICYBZR kept as H; all others 2. RAYMOND's group is to be confirmed (StockScans files it under realty; its business mix after the demergers needs a dated source). 23 Dec 2026: FORCEMOT, SYRMA added from the research desk's queue, tier 2 (191).
 
 ### G1. Capital markets, exchanges and wealth
 Watch: SEBI rules on F&O, expiries and broker charges; exchange volumes, options premium and market share; demat additions; AMFI flows; IPO pipeline; global exchange and broker peers.
@@ -123,6 +123,7 @@ Watch: Monthly auto, two-wheeler, tractor and CV sales; EV registrations (Vahan)
 - SSWL | Steel Strips Wheels Ltd | 2
 - BELRISE | Belrise Industries Ltd | 2
 - ROLEXRINGS | Rolex Rings Ltd | 2
+- FORCEMOT | Force Motors Ltd | 2
 
 ### G8. Metals, pipes and precision metal products
 Watch: Steel, stainless steel and nickel prices, line-pipe and oil and gas tenders, anti-dumping and import duties.
@@ -247,6 +248,7 @@ Watch: Smartphone and electronics PLI, component (ECMS) incentives, room-AC seas
 - KRN | KRN Heat Exchanger and Refrigeration Ltd | 2
 - SHAILY | Shaily Engineering Plastics Ltd | 2
 - AEROFLEX | Aeroflex Industries Ltd | 2
+- SYRMA | Syrma SGS Technology Ltd | 2
 
 ### G18. Capital goods and machine tools
 Watch: Domestic capex cycle, machine-tool orders (aero, defence, auto), construction equipment sales, cryogenic and LNG equipment, manufacturing services demand.
