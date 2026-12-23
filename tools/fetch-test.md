@@ -1,6 +1,6 @@
 # Which ways of opening pages work in a scheduled run
 
-Run on 23 Dec 2026, 11:39 to 11:41 IST, unattended, in the cloud. No permission request appeared and PROVENANCE_REQUIRED did not occur.
+Run on 23 Dec 2026, 11:39 to 11:41 IST, unattended, in the cloud. CORRECTION: this run was not unattended. The owner received a permission request and answered "always allow for this site". The run itself did not see it. The first fetches of a site took 19 to 27 seconds, which fits a wait for his answer; addresses that came from a web search opened in 2 to 3 seconds. So it is not shown that addresses from a prompt or a file open without approval.
 
 Worked: WebFetch opened all 8 addresses tried (written in the prompt, time-tagged, from a repository file, from a search result), and WebSearch worked. Two untagged addresses came back as old stored copies; the time-tagged one was current.
 Did not work: curl from Bash to tapetide.com, nsearchives.nseindia.com and www.sebi.gov.in (blocked by the session's network settings); curl did open the chatgpt.site desk page.
