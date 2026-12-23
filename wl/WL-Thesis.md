@@ -197,6 +197,16 @@ Brokers (30 days): Kotak IE downgrade to Reduce, TP 4,600 (16 Dec); Macquarie an
 Linked entities: TVS Holdings (parent), Bajaj Auto, Hero MotoCorp, Ather, Ola (peers).
 Open threads: T46.
 
+From the business file (23 Dec 2026):
+KPIs:
+1. Parent operating margin: 13.0% (Q2 FY27; FY26 12.9%).
+2. Parent cash after plant, interest and leases: ₹1,724 cr (H1 FY27; year earlier ₹1,932 cr).
+3. Parent borrowings: ₹5,463 cr (Sep 2026; March ₹3,134 cr).
+4. Investments in subsidiaries and associates: ₹1,937 cr (H1 FY27).
+5. FADA two-wheeler share: 18.31% (Nov 2026; 17.50% a year earlier).
+Breaks: parent borrowings above ₹5,463 cr; investments above guidance; supplier credit reversing (it gave ₹2,323 cr in H1); wider Norton UK losses (£60.88 million, FY26); losing the ₹152.54 cr customs appeal.
+Linked entities: TVS Holdings (parent, 50.26%); TVS Credit, Norton, Harita ARC; Mottu, BMW Motorrad, Hyundai; Lucas-TVS; peers Bajaj Auto, Hero MotoCorp, Eicher, Honda, Ather. No supplier named.
+
 ## MOTHERSON | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
 
 Why on the list (desk draft, to correct): a global auto-components consolidator; growth comes from acquisitions and content gains, the risk from European volumes and integration.
@@ -1679,3 +1689,146 @@ Strengthens: ₹7,000/t held over ordinary quarters; stock (₹464 cr, Sep) turn
 Breaks: margin slides towards ₹4,000/t; Tristar takes net debt above CARE's 2.0× trigger; JNPA slips again; AVTL leans on group loans (debt cover 0.65×, H1, after ₹400 cr repaid to related parties).
 Linked entities: Aegis Vopak Terminals (44.71%), Royal Vopak, ITOCHU, HPCL, Indian Oil, BPCL, Hindustan Zinc, Tristar, Agility; peers Mundra LPG, Ganesh Benzoplast.
 Open threads: AVTL ballot result by 5 Jan 2027; ₹1,106.44 cr AVTL redemption 6 Jan 2027; JNPA first phase Q3 FY27; Tristar closing by Mar 2027; 1 mt distribution in FY27 (518 kt in H1); AVTL promoters to 75% by about mid-2028.
+
+## AEROFLEX | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Steel-hose exporter whose new data-centre cooling skids reached about a quarter of sales in a year. Sales are booked faster than cash comes in.
+KPIs:
+1. Skid sales: ₹50.0 cr on 1,475 units (Q2 FY27; company figures).
+2. Cash after plant, interest and leases: minus ₹32.4 cr (H1 FY27; year earlier plus ₹5.3 cr).
+3. Unpaid customer bills: ₹204 cr (Sep 2026; March ₹130 cr).
+4. Operating margin: 24.3% (Q2 FY27; FY26 22.6%).
+5. Return on average capital: 19.5% (FY26; FY22 37.7%).
+Strengthens: skid bills collected; a signed skid contract or first order from outside India; FY27 sales of ₹715-725 cr; the new share money received.
+Breaks: bills rising above ₹204 cr without cash; skid use below the 40-50% target; the share issue voted down; loss of the unnamed skid customer; adverse ruling on the ₹41.8 cr income-tax demand.
+Linked entities: Aeroflex Enterprises (parent, 59.84%); Italica Global (related buyer); Hyd-Air (subsidiary); Vertiv (skid design partner, by management); ValueQuest funds; rivals Witzenmann, Hose Master, Penflex, Boyd. Suppliers unnamed.
+Open threads: vote on ₹200.53 cr issue (18 Jan 2027); Q3 results (early 2027); FY27 targets (31 March 2027); audited ageing of bills (about May 2027); ₹261 cr expansion (March 2028).
+
+## INOXINDIA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Maker of cryogenic tanks whose profit has grown each year while less of it arrived as cash: 117% of profit in FY23, 45% in FY26. More revenue is now booked before it is billed.
+KPIs:
+1. Operating cash ₹170 cr on profit of ₹125 cr, first half FY27 (FY26: ₹117 cr on ₹258 cr).
+2. Unbilled work ₹285 cr, Sep 2026 (Mar 2026: ₹386 cr).
+3. Customer bills outstanding ₹349 cr, Sep 2026 (Mar 2026: ₹313 cr).
+4. Operating margin 19.5%, Q2 FY27 (a year earlier: 21.8%).
+5. Order book ₹2,268 cr, Sep 2026 (company figure).
+Strengthens: FY27 cash keeps pace with profit; second-half margin above the first half's 19.9%; space order executed on schedule.
+Breaks: unbilled work and bills climb again; margin falls below 19.5%; delay in the US space order (two or three buyers hold almost half the book); the ₹500 cr proposal brings borrowing or a share issue.
+Linked entities: Jain family (74.73%); INOX Air Products (related customer, 9.5% of FY26 sales); Air Liquide, Linde, Cochin Shipyard (customers); competitors Chart Industries, Cryolor, Taylor-Wharton. Suppliers not named.
+Open threads: chip-plant bids and Andaman LNG tender, due Dec 2026, no outcome found; Q3 results early 2027; new Kandla plant 31 Mar 2027; FY27 accounts about May 2027; US restriction ends 12 Nov 2028.
+
+## MENONBE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Engine-bearing maker whose sales and profit have outrun cash: FY26 profit rose 53% while operating cash fell 14%. The chairman, who held 27.56% and guaranteed several loans, died in November 2026.
+KPIs:
+1. Bills over six months old ₹18.5 cr, Mar 2026 (a year earlier: ₹6.7 cr).
+2. Receivables ₹99.9 cr, Sep 2026 (Mar 2026: ₹90.8 cr).
+3. Operating cash ₹22.2 cr, first half FY27 (a year earlier: ₹13.0 cr).
+4. Operating margin 20.0%, Q2 FY27 (June quarter: 21.9%).
+5. Short-term borrowing ₹32.9 cr, Sep 2026 (Mar 2026: ₹24.6 cr).
+Strengthens: old bills collected; the ₹2.31 cr gap between signed and presented half-year profit explained; chairman named and guarantees settled.
+Breaks: old bills rise or are written off; the profit gap persists at nine months; lenders seek new security; margin falls below 20%.
+Linked entities: Menon United (promoter, 24.30%); Mani Auto Components (promoter-linked buyer); John Deere, Tata Motors, Cummins, Allison (customers); Bajaj Finance, HDFC Bank (lenders); peers MAHLE, Bimetal Bearings, Taiho Kogyo.
+Open threads: 18 Dec 2026 investor meeting, outcome not in file; chairman and 27.56% transfer, any day; Q3 results early 2027; sales of ₹360 cr and Alkop ₹100 cr by 31 Mar 2027; bill ageing in FY27 report, mid-2027.
+
+## MTARTECH | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Precision manufacturer that depends on one buyer for orders and increasingly on advances for cash. Bloom Energy was more than 70% of FY26 sales, by ICRA's account.
+KPIs:
+1. Sales: ₹407 cr (Q2 FY27; year earlier ₹136 cr).
+2. Operating margin: 24.4% (Q2 FY27); sales less materials 46.8% of sales (year earlier 51.2%).
+3. Other liabilities, which held customer advances in March: ₹479 cr (Sep 2026).
+4. Order book: ₹5,976.5 cr (Sep 2026; company count).
+5. Inventory: ₹679 cr (Sep 2026; March ₹501 cr).
+Strengthens: FY27 growth above 80% at a margin above 24%; new plants confirmed running; SLB or nuclear volumes that reduce dependence on Bloom.
+Breaks: Bloom's product sales falling or its inventory rising above $928 million; other liabilities running down without collections; margin on materials below 46.8%; more promoter sales (holding 29.23%); Altronix petition admitted.
+Linked entities: Bloom Energy (main customer); NPCIL, ISRO, DRDO, SLB, Weatherford (customers, by company account); peers Azad Engineering, PTC Industries. Suppliers unnamed.
+Open threads: reply to the exchange query of 14 Dec 2026; Altronix order; plant starts (Dec 2026-Jan 2027); Q3 results (early 2027); capex against ₹400 cr (31 March 2027); Telangana site funding (2027).
+
+## NEULANDLAB | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Drug-ingredient maker whose sales and profit move with shipment dates of a few custom molecules for unnamed buyers. Plant spending is rising.
+KPIs:
+1. Commercial custom sales: ₹214 cr (Q2 FY27; Q1 ₹418 cr; company figure).
+2. Operating margin: 21.7% (Q2 FY27; eight-quarter range 11.8% to 39.6%).
+3. Cash from operations against plant spending: ₹362 cr against ₹261 cr (H1 FY27); ₹347 cr against ₹397 cr (FY26).
+4. Receivables: ₹294 cr (Sep 2026; March ₹541 cr).
+5. Top five customers' share of custom sales: 96% (Sep 2026).
+Strengthens: custom sales recovering; a new commercial molecule in FY27; a commercial peptide contract; plant funded from operations.
+Breaks: another quarter of low shipments; loss of a main molecule or customer; receivables rising again; debt above 1.5 times operating profit (Crisil trigger); a larger promoter pledge (96,000 shares).
+Linked entities: Davuluri Ownership Trust (25.98%); LIR Life Sciences (development customer); Gland Pharma (collaboration); peers Divi's, Sai Life, Laurus, Anthem, Syngene. Commercial customers and suppliers unnamed.
+Open threads: Q3 results (about Feb 2027); second peptide module budget (Feb-May 2027); research centre (early 2027); FY27 growth against 20% (May 2027); first peptide validation revenue (May-Aug 2027).
+
+## OSWALPUMPS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Most sales are solar pumps installed under government schemes, where the bill is paid late. FY22 to FY26 profit was ₹806 cr while operations used ₹96 cr of cash.
+KPIs:
+1. Unpaid customer bills ₹1,319 cr, Sep 2026; ₹364 cr were over six months old, Mar 2026.
+2. Receivable days 229, Sep 2026 (management; its aim is 150 to 160 by Mar 2027).
+3. Operating cash minus ₹275 cr, first half FY27.
+4. Operating margin 11.3%, Q2 FY27 (FY26: 24.9%).
+5. Borrowings ₹536 cr, Sep 2026 (Mar 2026: ₹225 cr).
+Strengthens: old bills settle without new borrowing or write-offs; proof of the ₹208 cr October receipt; PM-KUSUM 2.0 launches; margin rises from 11.3%.
+Breaks: receivables or borrowings rise again in the December quarter; FY27 operating cash is negative; ICRA cuts its A rating (negative outlook) again; PM-KUSUM 2.0 slips again.
+Linked entities: Shorya Trading (promoter, 47.82%); MSEDCL (customer); Walso Solar (51%, supplier); peers Shakti Pumps, GK Energy, KSB India, Roto Pumps. Other suppliers not named.
+Open threads: PM-KUSUM 2.0 by 31 Dec 2026; 5 lakh pump capacity and 1,000 MW module lines, Dec 2026 quarter; results about Feb 2027; notices on 10,000 and 9,900 systems, early 2027; ₹296 cr cell-plant loan, 2027; cell plant Apr 2028.
+
+## RKFORGE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Capital has gone in faster than profit has come out: FY22 to FY26 cash was ₹1,675 cr short after plant, interest and leases. Sales are now recovering, up 54.9% in Q2 FY27.
+KPIs:
+1. Borrowings ₹2,193 cr, Sep 2026 (aim: ₹1,670–1,700 cr by Mar 2027).
+2. Operating margin 18.2%, Q2 FY27 (FY26: 15.2%).
+3. Cash after plant, interest and leases minus ₹48 cr, first half FY27, after a ₹149 cr tax refund.
+4. Bills over six months old ₹212 cr, Mar 2026 (a year earlier: ₹86 cr).
+5. Railway wheels: 300 trial wheels under inspection, Oct 2026; no acceptance found.
+Strengthens: railways accept and pay for wheels; debt aim met with capex within ₹550 cr; cash positive without tax refunds.
+Breaks: margin stays below 16% (Crisil marker); debt stays above 3 times operating profit (India Ratings marker); wheel dates slip again; the ₹604 cr wheel-venture undertaking is called.
+Linked entities: Riddhi Portfolio (promoter, 34.10%); Titagarh Rail Systems (partner); Indian Railways, Volvo, Daimler, Tata Motors (customers); peers Bharat Forge, Sansera, Happy Forgings, CIE Automotive India. Steel mills not named.
+Open threads: first 2,000–3,000 wheels, Dec 2026; Q3 results early 2027; debt and capex aims 31 Mar 2027; FY27 results about May 2027; North American castings Jul to Oct 2027.
+
+## SGFIN | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Lends to dealers of large companies and funds growth with debt. From March to September 2026 loans grew 45% and equity 9%, so room under its loan conditions narrowed.
+KPIs:
+1. Capital ratio 27.01%, Sep 2026 (floor in some facilities: 25%).
+2. Borrowings 2.73 times equity, Sep 2026 (cap in some facilities: 3 times).
+3. Loan book ₹5,694 cr, Sep 2026 (Mar 2026: ₹3,936 cr).
+4. Reported bad loans nil, Sep 2026; early-stress loans 0.10%, Mar 2026.
+5. Profit after tax ₹112.21 cr, first half FY27 (FY27 guidance: about ₹225 cr).
+Strengthens: written lender waivers; rating watches end without a cut; capital ratio holds as the book grows; bad loans stay nil.
+Breaks: capital ratio under 25% or borrowings over 3 times equity; lenders refuse waivers on the guarantor's stake in APL Apollo (below the required 26%); a rating cut; stage 2 loans or write-offs rise.
+Linked entities: S Gupta Holding (promoter, guarantor); APL Apollo (anchor); SG Mart; Tata Motors, VinFast (anchors); BharatPe; HDFC Bank, AU Small Finance Bank, Federal Bank (lenders); peers U GRO, MAS Financial, SBFC.
+Open threads: waivers and Crisil, ICRA watches, any day; APL Apollo tender offer 15 to 29 Jan 2027 (indicative); Q3 results early 2027; guarantor's SEBI appeal 17 Mar 2027; FY27 profit 31 Mar 2027.
+
+## SJS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Decorative parts maker that turns profit into cash: ₹643 cr from operations on ₹498 cr of profit, FY22 to FY26. Growth has slowed with plants almost full, so new capacity has to be filled.
+KPIs:
+1. Sales growth 16.9%, Q2 FY27 (Dec 2025 quarter: 36.4%).
+2. Operating margin 29.5%, Q2 FY27 (FY26: 28.3%).
+3. Cash after plant, interest and leases ₹54.1 cr, first half FY27 (a year earlier: ₹61.5 cr).
+4. Two largest customers 27.0% of sales, FY26.
+5. Exports 10.0% of sales, Q2 FY27 (aim: 14–15% in FY28).
+Strengthens: growth picks up as the new plating plant and Bengaluru extension report sales; a named vehicle maker orders displays.
+Breaks: growth stays below 1.2 times industry; margin falls under the guided 29% (company measure); display or Walter Pack dates slip; the founder sells or pledges more shares.
+Linked entities: K.A. Joseph (promoter, 19.74%); BOE Varitronix (display technology); TVS, Maruti Suzuki, Mahindra, Hero MotoCorp, Bajaj Auto, Whirlpool (customers); related makers Uno Minda, Motherson, Novem. Suppliers not named.
+Open threads: Q3 results late Jan to early Feb 2027; Walter Pack non-compete ends Jan 2027; new marketing chief by Mar 2027; FY27 results about May 2027; Walter Pack move May 2027; display plant Sep 2027.
+
+## SUVEN | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Drug research company with no medicine on sale. Its trials are paid for with new shares, so the case rests on trial results and on cash lasting until them.
+KPIs:
+1. Masupirdine Phase 3: last patient visit announced 22 Dec 2026, 423 patients; no efficacy data yet.
+2. Cash, deposits and fund units: ₹346.8 cr (Sep 2026; March ₹518.1 cr).
+3. Cash used after equipment and leases: ₹270.0 cr (H1 FY27; year earlier ₹105.5 cr).
+4. Unspent 2025 issue money: ₹320.0 cr (Sep 2026).
+5. Loss before tax: ₹106.9 cr (Q2 FY27).
+Strengthens: masupirdine beating placebo on its main goal; a signed licence with money received; samelisant Phase 3 on schedule.
+Breaks: masupirdine missing its main goal (it missed in an earlier Phase 2 for memory loss); database lock after March 2027; a new share issue before a result; a safety concern.
+Linked entities: Jasti family trust (64.93%); Suven Neurosciences (US subsidiary); Suven Pharmaceuticals (former arm); rival drugs Rexulti (Otsuka, Lundbeck), Auvelity (Axsome). Customers and trial vendors unnamed.
+Open threads: deposits maturing (4 Jan and 24 Feb 2027); Q3 results (early 2027); database lock (end of March 2027); first results (May 2027); ropanicant Phase 3 start (April-June 2027); samelisant main completion (Nov 2027).
+
+## WOCKPHARMA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Drug maker back in profit after four years of losses, with new antibiotics reaching the market. Cash still falls short of its spending.
+KPIs:
+1. Cash after plant, development, interest and leases: minus ₹141 cr (H1 FY27); minus ₹240 cr (FY26).
+2. Operating margin: 17.0% (Q2 FY27; year earlier 20.5%).
+3. Related-party loans: ₹748 cr (March 2026), due 20 June 2027 unless renewed.
+4. Cash equivalents and current investments: ₹447 cr (Sep 2026; March ₹629 cr).
+5. Promoter shares pledged: 9.97% of their holding (Sep 2026; March 18.82%).
+Strengthens: paid Zaynich sales in India and the US; FY27 operating cash of ₹400-420 cr (ICRA forecast); loans renewed or repaid.
+Breaks: margin below 17.0% as launch costs rise; no US Zaynich launch by March 2027; the ₹1,055 cr development asset delayed again; pledges rising; a large ransomware cost.
+Linked entities: Khorakiwala family and trusts (49.32%); Wockhardt UK, Pinewood, Wockhardt Bio; NHS, Funed and Biomm (Brazil); Jemincare, Serum Life Sciences UK; lenders Tata Capital, Axis Finance, STCI. Novo Nordisk (insulin).
+Open threads: ransomware follow-up (early 2027); Q3 results (early 2027); US launch (31 March 2027); FY27 results (about May 2027); loan date (20 June 2027); insulin capacity (mid 2027).
