@@ -20,9 +20,9 @@
 "checked": ""
 },
 "gujarat-fluorochemicals": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-23T21:15Z"
+"built": "2026-12-24",
+"checked": "2026-12-24",
+"errors": 7
 },
 "quality-power": {
 "built": "2026-12-23",
@@ -103,9 +103,9 @@
 "checked": ""
 },
 "syngene-international": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-23T21:15Z"
+"built": "2026-12-24",
+"checked": "2026-12-24",
+"errors": 4
 },
 "bajaj-healthcare": {
 "built": "2026-12-24",
@@ -467,8 +467,7 @@
 },
 "ind-swift-laboratories": {
 "built": "2026-12-18",
-"checked": "",
-"wip": "2026-12-23T21:15Z"
+"checked": ""
 },
 "ratnaveer-precision-engineering": {
 "built": "2026-12-23",

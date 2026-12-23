@@ -328,24 +328,24 @@ Linked entities: Kanani family, Cadamba Solutions (promoters); MU Ionic Solution
 
 Open threads: December quarter, early 2027; Dahej pollution relief ends, about 7 Feb 2027; Dahej battery phase 1, 15 Feb 2027; Pakhajan, 31 Mar 2027; FY27 results, about May 2027; US buyers and Morita money, by Jun 2027; battery sales above ₹1,000 crore, FY28.
 
-## FLUOROCHEM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+## FLUOROCHEM | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 
-Why on the list: Capital rose 52% from Mar 2023 to Sep 2026 while profit fell by half. A refrigerant gas, R-32, leads the recovery while most new money goes into battery materials.
+Why on the list: Equity plus borrowings rose 53% from Mar 2023 to Sep 2026 while profit fell by half. R-32, a refrigerant gas, and exports lead the recovery; most new money goes into loss-making battery materials.
 
 KPIs:
-1. Fluorochemical sales: ₹607 crore, Q2 FY27, up 135%
-2. Fluoropolymer sales: ₹931 crore, Q2 FY27, up 22%
-3. Battery sales: ₹37 crore, Q2 FY27 (target above ₹100 crore a quarter by Jan to Mar 2027)
-4. Return on capital: 10.4%, 12 months to Sep 2026 (27.0%, FY23)
+1. Fluorochemical sales: ₹607 cr, Q2 FY27 (₹195 cr, Q3 FY26)
+2. Chemicals operating margin: 29.0%, Q2 FY27 (31.4% a year earlier)
+3. Battery sales: ₹37 cr, Q2 FY27 (target above ₹100 cr by Jan-Mar 2027)
+4. Return on capital: 10.4%, 12 months to Sep 2026 (27.1%, FY23)
 5. Promoter shares pledged: 7.53%, Sep 2026 (0.01%, Dec 2025)
 
-Strengthens: battery sales reach the target; subsidiary raises ₹500 to 700 crore of equity; R-32 fills 20,000 tonnes; R-134a starts on time.
+Strengthens: battery sales reach target; ₹500-700 cr of outside equity comes in; R-32 fills 20,000 tonnes; R-134a starts on time.
 
-Breaks: R-32 prices or margin fall; battery dates slip again; pledge keeps rising; another restatement; Dahej consent not renewed.
+Breaks: chemicals margin falls again; battery dates slip; pledge keeps rising; another restatement; heavy US duty on PFA.
 
-Linked entities: Inox Leasing and Finance (parent); GFCL EV Products (battery subsidiary); IFC (its investor); peers SRF, Navin Fluorine, Chemours, Daikin. Customers not named.
+Linked entities: Inox Leasing and Finance (parent); GFCL EV Products (96.14% held); IFC; Inox Renewable Solutions (guaranteed); SRF, Navin Fluorine, Chemours, Daikin. Customers not named.
 
-Open threads: US ruling on PFA, 4 Jan 2027; December quarter, early 2027; Dahej consent, 15 Feb 2027; equity raise, R-134a and binders, by Mar 2027; FY27 results, about May 2027; battery salt at full use, Apr to Jun 2027; cathode plant, late 2027; Inox Leasing merger, undated.
+Open threads: US PFA ruling, 4 Jan 2027; Q3 results, early 2027; Dahej consent, 15 Feb 2027; equity raise, R-134a, binders, by Mar 2027; EU Parliament vote, Apr-May 2027; salt at full use, Apr-Jun 2027; cathode plant, late 2027.
 
 ## QPOWER | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 
@@ -685,18 +685,18 @@ Breaks: European supply slips past FY28; Zambia dispatch moves again; margin fal
 Linked entities: Pure and Cure Healthcare, Akumentis (subsidiaries); Oriflame (customer); Zambian government (buyer); peers Innova Captab, Windlas Biotech, Granules India. Suppliers not named.
 Open threads: Dec quarter results, early 2027; Zambia dispatch and European approval, Jan to Mar 2027; pledge note in FY27 results, about May 2027; first Zambia sales and Baddi phase 1, Apr to Jun 2027; first European supplies, FY28.
 
-## SYNGENE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
-Why on the list: Contract research and manufacturing firm that built plant ahead of work that then slowed. Supply of one Zoetis drug stopped and the company says discovery clients left.
+## SYNGENE | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Contract drug researcher and maker, 52.32% owned by Biocon. Unfinished plant reached ₹1,141 cr as H1 FY27 sales fell 12.1% and Zoetis supply in FY28 is not expected.
 KPIs:
-1. Sales: ₹832.7 cr, down 8.6%, Q2 FY27
-2. Operating margin: 17.7%, Q2 FY27
-3. Cash from operations: minus ₹143.2 cr, H1 FY27
-4. Unfinished plant: ₹1,141 cr, Sep 2026
-5. Two largest customers: 37.2% of sales, FY26
-Strengthens: Zoetis batches delivered and an FY28 order follows; Bayview manufacturing starts; a new Biocon Park customer; full-year operating cash turns positive.
-Breaks: no Zoetis order for FY28; more discovery clients leave; FY27 sales fall by more than single digits; Bayview approval slips past 2028.
-Linked entities: Biocon (parent, 52.32%); customers Zoetis, Bristol Myers Squibb, Amgen, Baxter; peers Sai Life Sciences, Aragen, Anthem Biosciences, Lonza. Suppliers not named.
-Open threads: Dec quarter results, early 2027; finance chief's exit date and successor, by Mar 2027; Zoetis deliveries, Jan to Mar 2027; FY27 results, about Apr to May 2027; Bayview manufacturing, FY28; Baxter term ends, Mar 2028; first Bayview approval, H2 2028 (management's best case).
+1. Sales ₹832.7 cr, -8.6%, Q2 FY27
+2. Operating margin 17.7%, 25.1% before currency, Q2 FY27
+3. Cash from operations -₹143 cr, H1 FY27
+4. Unfinished plant ₹1,141 cr, Sep 2026
+5. Management's net cash ₹1,392 cr, Sep 2026
+Strengthens: a new customer for Biocon Park; net cash back near ₹1,800 cr by Mar 2027; Bayview manufacturing starts in FY28; research sales stop falling.
+Breaks: more discovery clients leave; FY27 sales fall 10% or more; first Bayview approval slips past 2028; margin stays below 25% and CRISIL cuts the rating.
+Linked entities: Biocon, Bristol Myers Squibb, Zoetis, Baxter, Amgen, Third Arc Bio; peers Sai Life, Aragen, Anthem, Lonza, Samsung Biologics.
+Open threads: Q3 results late Jan 2027; next finance chief; Zoetis batches Jan-Mar 2027; US BIOSECURE list, due 18 Dec 2026, not found; FY27 results late Apr 2027; Baxter renewal Mar 2028; first Bayview approval H2 2028.
 
 ## BAJAJHCARE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 Why on the list: Drug ingredient maker whose growth has been paid for by lenders and new shareholders more than by customers. It is building three plants while sales turn slowly into cash.
