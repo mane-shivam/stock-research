@@ -21,7 +21,8 @@
 },
 "gujarat-fluorochemicals": {
 "built": "2026-12-17",
-"checked": ""
+"checked": "",
+"wip": "2026-12-23T21:15Z"
 },
 "quality-power": {
 "built": "2026-12-23",
@@ -33,7 +34,8 @@
 },
 "hindustan-aeronautics": {
 "built": "2026-12-23",
-"checked": ""
+"checked": "",
+"wip": "2026-12-23T21:15Z"
 },
 "data-patterns-india": {
 "built": "2026-12-17",
@@ -102,7 +104,8 @@
 },
 "syngene-international": {
 "built": "2026-12-17",
-"checked": ""
+"checked": "",
+"wip": "2026-12-23T21:15Z"
 },
 "bajaj-healthcare": {
 "built": "2026-12-24",
@@ -443,7 +446,8 @@
 },
 "state-bank-of-india": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-23T21:15Z"
 },
 "kotak-mahindra-bank": {
 "built": "2026-12-23",
@@ -463,7 +467,8 @@
 },
 "ind-swift-laboratories": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-23T21:15Z"
 },
 "ratnaveer-precision-engineering": {
 "built": "2026-12-23",
