@@ -379,3 +379,27 @@ Strengthens: margin rises within the band; DENSO deals close; cash holds without
 Breaks: margin band lowered again; H2 sales below ₹3,214 cr; payables unwind and cash drops; DENSO closing fails.
 Linked entities: Aureus Investment (promoter, 27.91%); customers Ford, ClearMotion (NIO cars), Mahindra, Dana, Maruti; partner DENSO; units Comstar, Novelic; peers Bharat Forge, Happy Forgings, Dauch, BorgWarner. Suppliers not named.
 Open threads: by Jan 2027 first DENSO closing; Jan to Feb Q3 results; Feb robotics demonstration; by Mar sales-doubling target; May FY27 accounts; H1 2027 second DENSO venture.
+
+## NORTHARC | tier 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: A non-bank lender with ₹19,003 cr AUM. Its bad-loan ratio is low partly because unsecured loans are written off at 90 days; FY26 write-offs less recoveries were ₹374 cr against ₹171 cr.
+KPIs: 1) Net write-offs ₹374 cr, FY26. 2) Stage 3 1.3%, ₹238 cr, Sep 2026. 3) Unsecured share 54%, Mar 2026. 4) Margin 9.3%, borrowing cost 8.55%, Q2 FY27. 5) ROA 2.8%, Q2 FY27.
+Strengthens: recoveries rise above 46 paise per rupee written off; Stage 3 falls without sales of bad loans; ROA reaches about 3% by Mar 2027.
+Breaks: Stage 3 rises again; borrowing cost passes 8.85%; partner cover fails; rural losses rise as CGFMU cover (94% to about 50-55%) thins.
+Linked entities: LeapFrog, Augusta (Affirma), IFC, FMO, SMBC, YES BANK, Pragati Finserv; peers MAS Financial, UGRO Capital.
+Open threads: Q3 results, about end Jan 2027; bonds of ₹225 cr and ₹175 cr due 10 and 27 Mar 2027; chief executive's term ends 31 Mar 2027; funds target above ₹4,000 cr by Mar 2027 (now ₹2,787 cr); CGFMU window for loans from Apr 2026.
+
+## NATCOPHARM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: US lenalidomide income ended in late 2025. Natco is replacing it with Brazil, India and a 49% stake in Adcock Ingram (₹3,139 crore with deal costs).
+KPIs: 1) Largest customer 41% of FY26 sales (61% FY25). 2) Operating margin 26.7%, Q2 FY27. 3) Operating cash ₹165 crore on ₹409 crore profit, H1 FY27. 4) Adcock share ₹29.2 crore, Q2 FY27; normal ₹55-60 crore. 5) Brazil sales ₹299 crore, H1 FY27.
+Strengthens: FY27 profit of ₹775-800 crore with cash to match; Adcock dividends rising from ₹77.9 crore a half; carfilzomib launch; Kothur cleared.
+Breaks: Kothur escalated after seven observations; Indian sales under ₹130 crore a quarter; another half short of cash (H1: -₹171 crore); large debt-funded deal.
+Linked entities: Adcock Ingram, Bidvest, Teva, Eris, Glenmark, Alembic, Viatris, Lupin, Breckenridge, OneSource, eGenesis.
+Open threads: FY27 income guidance cut to ₹3,300-3,400 crore in August; refund liability ₹259.5 or ₹494.5 crore; Q3 results Feb 2027; Kothur class and olaparib trial early 2027; acquisition by Mar 2027; crop demerger mid-2027; 8.5 lakh pledged shares.
+
+## BRITANNIA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: By its CEO's account over 60% of sales are at ₹5 and ₹10, so costs show up as fewer grams. In Q2 FY27 volume rose 13% but operating profit rose only ₹67 cr on ₹757 cr of extra sales.
+KPIs: 1) Volume by weight +13% (Q2 FY27). 2) Gross margin 39.6% vs 41.7% (Q2 FY27). 3) Operating margin 18.3% vs 19.7% (Q2 FY27). 4) Trade discounts plus advertising 8.8% of gross sales (FY26). 5) Operating cash 108% of profit (FY22-26); H1 FY27 71%.
+Strengthens: Volume holds after pack cuts while gross margin recovers; stock and loans unwind by March; cheese venture loss narrows from ₹59.9 cr.
+Breaks: Volume falls as grams are cut; gross margin drops a fourth quarter; a loss in the ₹307 cr of high court tax disputes or the ₹108.5 cr Chennai GST order (plus equal penalty); more senior exits.
+Linked entities: Bombay Burmah, Associated Biscuits International, Bel, Parle, ITC, Mondelez, Reliance Consumer, Mrs Bectors, LIC.
+Open threads: Q3 results Feb 2027; deputy MD ballot result by 1 Jan; Tamil Nadu after Reliance's 2 Nov 2026 launch; marketing and sales heads; ₹200 cr SBI facility Mar 2027; ADT-4 matter; ₹553 cr incentives owed; FY27 results May 2027.
