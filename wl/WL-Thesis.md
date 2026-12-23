@@ -47,6 +47,24 @@ Log 21 Dec PM: KPI 2 (T12) - six listed outlets report the IAF cleared Tejas Mk1
 
 Log 22 Dec AM: nothing dated on KPIs 1-5 since the 21 Dec PM run; Tejas Mk1A still rests on media reports (T12), first-five handover by 31 Dec is the test; HTT-40 induction today (KPI 3 context); Sagar Defence raised Rs 1,508 cr from anchors before its Rs 3,409.5 cr IPO (Flows, sector supply). No breaker seen.
 
+From the business file (23 Dec 2026):
+
+KPIs:
+1. Tejas Mk1A handovers: none reported by 13 Nov 2026; FY27 plan 15 to 20
+2. Inventory: ₹39,504 cr (Sep 2026), from ₹30,851 cr (Mar 2026)
+3. Operating cash: ₹1,573 cr (H1 FY27), from ₹7,377 cr a year earlier
+4. Sales growth: 14.7% (H1 FY27); FY27 guidance 10 to 12% at the least
+5. Operating margin: 22.8% (Q2 FY27), 29.5% (FY26); FY27 guidance 30 to 31%
+
+Breaks:
+- First Tejas Mk1A handover slips past early 2027 or GE engine deliveries stall
+- Inventory keeps growing faster than sales while customer advances (₹73,936 cr, Mar 2026) run down
+- FY27 growth lands under 10% or margin under 30%
+- Unbilled work over two years old rises again from ₹3,964 cr (Mar 2026)
+- Su-30 upgrade approval or the 143 Dhruv order misses Mar 2027
+
+Linked entities: Government of India (owner, 71.64%, Sep 2026); customers Ministry of Defence, Air Force, Army, Navy, Coast Guard, ISRO; suppliers GE Aerospace, Honeywell, Larsen & Toubro, VEM, Alpha Tocol, Tata Advanced Systems; partner Safran; peers Bharat Electronics, Bharat Dynamics, Data Patterns, MTAR Technologies, BEML.
+
 ## POLICYBZR | H | Draft (17 Dec 2026, awaiting owner) | last checked 2026-12-21 PM
 
 Why on the list (desk draft, to correct): India's largest online insurance and credit marketplace (Policybazaar, Paisabazaar); grows with insurance penetration, renewal income and operating leverage.
@@ -167,3 +185,197 @@ Breaks: integration losses, a European downturn, leverage rising.
 Brokers (30 days): CLSA Outperform TP 217 (17 Dec).
 Linked entities: European and US car makers (customers), SONACOMS, UNOMINDA (peers).
 Open threads: T41.
+
+## ACUTAAS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: FY24 to FY26 sales rose ₹622 crore and pharma intermediates supplied about 97% of it. Management credits contract manufacturing but has never published that revenue, its customers or its margin.
+
+KPIs:
+1. Operating margin: 40.3%, Q2 FY27 (FY27 guidance 38 to 40%)
+2. Pharma family sales: ₹402 crore, Q2 FY27, up 53%
+3. Inventory: ₹280 crore, Sep 2026 (₹180 crore, Mar 2025)
+4. Operating cash less capex: +₹92 crore, first half FY27 (minus ₹326 crore, FY22 to FY26)
+5. Ankleshwar utilisation: about 30%, Q2 FY27
+
+Strengthens: contract revenue disclosed near the ₹1,000 crore FY27 target; four new contract products start selling; repeat battery orders; first Korean invoice.
+
+Breaks: materials margin falls back from 62.1%; Nubeqa sales weaken; inventory and working-capital days keep rising; battery or Korea dates slip again.
+
+Linked entities: Fermion and parent Orion (customer); Bayer (sells Nubeqa); subsidiaries Baba Fine Chemicals and Indichem; peers Divi's, Laurus Labs, Neuland. Suppliers not named.
+
+Open threads: December quarter, late Jan 2027; FY27 results against about ₹1,741 crore of sales, about end Apr 2027; annual report with customer concentration and commitment notes, about Aug 2027; Ankleshwar, Korea and battery phase 2, FY28.
+
+## AETHER | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Aether builds plants for long customer contracts and reported profit runs ahead of cash. FY22 to FY26 profit was ₹700 crore, operating cash ₹214 crore and plant spending ₹2,057 crore.
+
+KPIs:
+1. Operating cash: ₹33 crore, first half FY27 (₹125 crore a year earlier)
+2. Inventory: ₹719 crore, Sep 2026 (₹537 crore, Mar 2026)
+3. Borrowings: ₹659 crore, Sep 2026, ₹452 crore due within a year
+4. Operating margin: 31.8%, Q2 FY27
+5. Contract manufacturing share of sales: 54.3%, first half FY27
+
+Strengthens: stock falls each quarter as management said; working capital reaches 160 days; Magnum blocks get signed contracts; BASF venture formed with its capital stated.
+
+Breaks: operating cash stays far below profit; new share issue or large loan to fund capex; Magnum dates slip; margin below Crisil's 25 to 26% trigger.
+
+Linked entities: Desai family (promoters); customers Baker Hughes, Milliken, Saudi Aramco; BASF (proposed venture); peers Navin Fluorine, PI Industries, Anupam Rasayan.
+
+Open threads: December quarter, early 2027; BASF company, two contract announcements, semiconductor block and agrochemical supply, Jan to Mar 2027; year-end targets, 31 Mar 2027; stock normal, about Apr 2027; FY27 results, about May 2027; research centre, Jul to Sep 2027; BASF operations, 2028.
+
+## KPRMILL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: KPR keeps both the spinner's and the garment maker's margin but carries stock for every step. Operating profit after depreciation was ₹1,078 crore in FY22 and ₹1,052 crore in FY26 while shareholders' funds rose 79%.
+
+KPIs:
+1. Operating margin: 25.7%, Q2 FY27 (17.6% to 21.9% in the previous 11 quarters)
+2. Return on capital: 17.9%, FY26 (29.4%, FY22)
+3. Garments sold: 4.08 crore pieces, Q2 FY27, up 4%
+4. Yarn and fabric rate: ₹307 a kilo, Q2 FY27
+5. Sugar segment profit: ₹73 crore, Q2 FY27
+
+Strengthens: margin holds near 25.7% after dearer cane; projects finish on time; Odisha land and buyers confirmed.
+
+Breaks: margin returns to the old range; export rebate or cotton duty exemption lapses; higher US duty; Perundurai processing slips again.
+
+Linked entities: founders Ramasamy, Sigamani, Nataraj; buyers H&M, Primark, Walmart, GAP (last two by management's account); peers Pearl Global, Gokaldas Exports, Vardhman Textiles.
+
+Open threads: rebate, duty exemption and first two projects, 31 Dec 2026; US duty comments and hearing, 5 and 25 Jan 2027; December quarter, early 2027; three projects and chairman's term, by Mar 2027; Odisha, Apr to Jun 2027; Perundurai, Jul to Sep 2027; EU forced-labour ban, 14 Dec 2027.
+
+## PGIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Pearl sews clothes in five countries for overseas brands and profit has grown faster than the cash left over. First-half FY27 profit was ₹225 crore and operating cash ₹4.87 crore.
+
+KPIs:
+1. Receivables: ₹795 crore, Sep 2026 (₹407 crore, Mar 2026)
+2. Net debt with leases: ₹669 crore, Sep 2026 (₹238 crore, Mar 2026)
+3. Operating margin: 10.1%, Q2 FY27
+4. Pieces shipped: 4.36 crore, first half FY27 (3.71 crore a year earlier)
+5. Sales: ₹3,330 crore, first half FY27 (FY27 target above ₹6,000 crore)
+
+Strengthens: receivable days back near 30 by Mar 2027 without more borrowing or factoring; double-digit Indian margin; Guatemala breaks even.
+
+Breaks: receivables stay high or fall only through factoring; Bangladesh stoppage or steep wage rise; higher US duties; more promoter sales.
+
+Linked entities: Seth family (promoters); buyers Gap, Kohl's, PVH, Muji; peers Gokaldas Exports, KPR Mill, Crystal International. Suppliers not named.
+
+Open threads: US duty comments and hearing, 5 and 25 Jan 2027; December quarter, early 2027; ₹225 crore of Bangladesh plant in use and Chengalpattu consent, by 31 Mar 2027; FY27 results, about May 2027; Bangladesh wages and EU-India agreement, through 2027; fabric plant, early 2028.
+
+## NEOGEN | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: A bromine and lithium chemicals maker is building a battery-materials arm whose cost has grown and dates have moved. Capex went from about ₹450 crore to ₹1,795 crore, for a larger plan.
+
+KPIs:
+1. Battery sales: ₹37 crore, Q2 FY27 (FY27 guidance ₹250 to 300 crore; first half ₹56 crore)
+2. Net debt with leases: 7.1 times 12-month operating profit, Sep 2026
+3. Inventory: ₹753 crore, Sep 2026 (₹568 crore, Mar 2026)
+4. Parent operating margin: 18.6%, Q2 FY27 (group 15.3%)
+5. Operating cash: minus ₹127 crore, first half FY27
+
+Strengthens: named battery buyers; plants in commercial production on the revised dates; ₹152 crore insurance money received; stock at 180 days.
+
+Breaks: battery guidance cut again; Dahej or Pakhajan slips; net debt above the ₹1,300 to 1,500 crore FY28 guide; promoter pledge rises.
+
+Linked entities: Kanani family, Cadamba Solutions (promoters); MU Ionic Solutions (licensor); Morita (partner); Ola, Exide (prospects, by management's account); peers Tatva Chintan, Aarti Industries.
+
+Open threads: December quarter, early 2027; Dahej pollution relief ends, about 7 Feb 2027; Dahej battery phase 1, 15 Feb 2027; Pakhajan, 31 Mar 2027; FY27 results, about May 2027; US buyers and Morita money, by Jun 2027; battery sales above ₹1,000 crore, FY28.
+
+## FLUOROCHEM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Capital rose 52% from Mar 2023 to Sep 2026 while profit fell by half. A refrigerant gas, R-32, leads the recovery while most new money goes into battery materials.
+
+KPIs:
+1. Fluorochemical sales: ₹607 crore, Q2 FY27, up 135%
+2. Fluoropolymer sales: ₹931 crore, Q2 FY27, up 22%
+3. Battery sales: ₹37 crore, Q2 FY27 (target above ₹100 crore a quarter by Jan to Mar 2027)
+4. Return on capital: 10.4%, 12 months to Sep 2026 (27.0%, FY23)
+5. Promoter shares pledged: 7.53%, Sep 2026 (0.01%, Dec 2025)
+
+Strengthens: battery sales reach the target; subsidiary raises ₹500 to 700 crore of equity; R-32 fills 20,000 tonnes; R-134a starts on time.
+
+Breaks: R-32 prices or margin fall; battery dates slip again; pledge keeps rising; another restatement; Dahej consent not renewed.
+
+Linked entities: Inox Leasing and Finance (parent); GFCL EV Products (battery subsidiary); IFC (its investor); peers SRF, Navin Fluorine, Chemours, Daikin. Customers not named.
+
+Open threads: US ruling on PFA, 4 Jan 2027; December quarter, early 2027; Dahej consent, 15 Feb 2027; equity raise, R-134a and binders, by Mar 2027; FY27 results, about May 2027; battery salt at full use, Apr to Jun 2027; cathode plant, late 2027; Inox Leasing merger, undated.
+
+## QPOWER | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Grid-coil maker whose sales went from ₹301 cr (FY24) to ₹1,070 cr (12 months to Sep 2026). Reported profit runs well ahead of the cash reaching its shareholders.
+
+KPIs:
+1. Operating cash ÷ group profit: 6%, ₹7 cr of ₹110 cr (H1 FY27)
+2. Shareholders' part of group profit: 71% (H1 FY27)
+3. Operating margin: 23.1% (Q2 FY27)
+4. Bills over six months late: ₹134 cr, 55% (Mar 2026)
+5. Order book, company count: ₹2,010 cr (Sep 2026)
+
+Strengthens: old bills collected; operating cash catches up with profit; customer audits passed at the new Sangli plant.
+Breaks: stock and late bills keep growing; margin falls back towards 10.8% (Q4 FY26); family loan of up to ₹175 cr drawn; Winwin transfer slips again.
+Linked entities: Pandyan family (parent group); units Mehru, Endoks, Sukrut, Winwin; customers Power Grid, Hitachi Energy, Siemens, GE Vernova T&D, ABB, Hyosung; rivals Trench, Shrihans; peer TARIL. Suppliers not named.
+Open threads: Jan 2027 shareholding filing; Jan to Feb Q3 results and growth guidance review; by Mar Winwin transfer and magnet wire plant; by Apr Sangli audits; May FY27 accounts; Dec 2027 ₹152 cr Endoks battery order.
+
+## TARIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Transformer maker whose sales rose from ₹1,295 cr (FY24) to ₹2,509 cr (FY26) on grid demand. Only 19% of FY22 to FY26 profit became operating cash; new shares and debt filled the gap.
+
+KPIs:
+1. Operating cash: +₹48 cr (H1 FY27); −₹105 cr (FY26)
+2. Borrowings: ₹574 cr, ₹438 cr short-term (Sep 2026)
+3. Bills over six months overdue: ₹238 cr (Mar 2026)
+4. Operating margin: 17.4% (Q2 FY27)
+5. Order book, company count: ₹7,237 cr (Sep 2026)
+
+Strengthens: old bills collected without new short-term debt; Changodar billing; Moraiya extension started.
+Breaks: FY27 standalone sales miss ₹3,200 cr; debt keeps rising; new share issue; adverse World Bank decision; another bid rejected on capacity.
+Linked entities: Mamtora family (parent group); customers Power Grid, GETCO, RRVPNL, NPCIL; one unnamed buyer is 35.9% of FY26 sales; licensor Fuji Electric; peers CG Power, Siemens Energy India, Hitachi Energy India, Atlanta, Voltamp.
+Open threads: Jan to Feb 2027 Q3 results; by Mar conductor and bushing plants; Apr to Jun Chiyada and tank plants; May FY27 accounts; mid-2027 US order; by Apr 2028 HVDC and Moraiya.
+
+## DATAPATTNS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Designs its own defence electronics and earned a 40.4% operating margin in FY26. State buyers pay slowly: 18% of FY22 to FY26 profit became operating cash.
+
+KPIs:
+1. Sales: ₹249 cr, down 38.7% (H1 FY27); guidance needs ₹860 to ₹907 cr in H2
+2. Operating margin: 25.2% (H1 FY27); FY27 guidance 35 to 40%
+3. Receivables: ₹500 cr (Sep 2026), from ₹728 cr (Mar 2026)
+4. Operating cash: ₹110 cr (H1 FY27)
+5. Orders in hand, company count: ₹1,742 cr (Nov 2026)
+
+Strengthens: ₹956 cr of negotiated orders signed; cash stays positive as sales recover; BrahMos seeker production order.
+Breaks: December quarter well under ₹300 cr; FY27 growth misses 20 to 25%; receivables climb again; orders slip past Mar 2027.
+Linked entities: Rangarajan promoter group (42.41%); customers Ministry of Defence, DRDO, BEL (also a rival), HAL, BrahMos Aerospace, ECIL; peers Astra Microwave, Centum; unit ST Advanced Composites. Suppliers not named.
+Open threads: by Jan 2027 negotiated orders and Tejas Mk1A contract; Feb Q3 results; by Mar seeker order, jammer pod test and capex budget; May FY27 results; mid-2027 annual report; 2027 Crisil and ICRA reviews.
+
+## SANSERA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Engine-part forger moving into aerospace, defence and chip-equipment (ADS) parts. Plant spending outruns operating cash: ₹708 cr short over FY22 to FY26 after interest and leases.
+
+KPIs:
+1. Cash after plant, interest, leases: −₹169 cr (H1 FY27)
+2. ADS sales, company figure: ₹309.7 cr (H1 FY27)
+3. Operating margin: 19.4% (Q2 FY27)
+4. Return on capital: 12.7% (FY26)
+5. Inventory: ₹897 cr, about 178 days (Sep 2026)
+
+Strengthens: second chip-equipment customer; stock days fall; return on capital rises.
+Breaks: capex passes ₹800 cr in FY27; borrowings rise well above ₹636 cr (Sep 2026); sales miss ₹4,250 cr; more founder selling after 8.3% on 16 Dec 2026.
+Linked entities: founding group (29.04%, Sep 2026); customers Maruti, Bajaj, TVS, Yamaha, Suzuki, Boeing, Airbus, Safran; units Fitwel, Sansera Sweden, Nichidai Sansera, MMRFIC; peers Happy Forgings, Bharat Forge, Craftsman. Suppliers not named.
+Open threads: Jan 2027 shareholding filing; US trade comments 5 Jan, hearing from 25 Jan; Q3 results; by Mar Nichidai production and loan waiver; May FY27 results; end-2027 ADS building.
+
+## SONACOMS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Gear and motor maker whose sales grew 66% from FY24 to the 12 months to Sep 2026, helped by a bought rail business and lower-margin motors. Operating profit grew 36%.
+
+KPIs:
+1. Operating margin: 22.5% (Q2 FY27), 23.0% on the company's basis; guided band 23 to 25%
+2. Return on equity: 10.7% (FY26)
+3. Battery-EV revenue, company figure: ₹606 cr (Q2 FY27)
+4. Operating cash: ₹594 cr, 47% from owing suppliers more (H1 FY27)
+5. Receivables over six months overdue: ₹24.7 cr (Mar 2026)
+
+Strengthens: margin rises within the band; DENSO deals close; cash holds without extra supplier credit.
+Breaks: margin band lowered again; H2 sales below ₹3,214 cr; payables unwind and cash drops; DENSO closing fails.
+Linked entities: Aureus Investment (promoter, 27.91%); customers Ford, ClearMotion (NIO cars), Mahindra, Dana, Maruti; partner DENSO; units Comstar, Novelic; peers Bharat Forge, Happy Forgings, Dauch, BorgWarner. Suppliers not named.
+Open threads: by Jan 2027 first DENSO closing; Jan to Feb Q3 results; Feb robotics demonstration; by Mar sales-doubling target; May FY27 accounts; H1 2027 second DENSO venture.
