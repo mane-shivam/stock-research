@@ -403,3 +403,195 @@ Strengthens: Volume holds after pack cuts while gross margin recovers; stock and
 Breaks: Volume falls as grams are cut; gross margin drops a fourth quarter; a loss in the ₹307 cr of high court tax disputes or the ₹108.5 cr Chennai GST order (plus equal penalty); more senior exits.
 Linked entities: Bombay Burmah, Associated Biscuits International, Bel, Parle, ITC, Mondelez, Reliance Consumer, Mrs Bectors, LIC.
 Open threads: Q3 results Feb 2027; deputy MD ballot result by 1 Jan; Tamil Nadu after Reliance's 2 Nov 2026 launch; marketing and sales heads; ₹200 cr SBI facility Mar 2027; ADT-4 matter; ₹553 cr incentives owed; FY27 results May 2027.
+
+## HDFCBANK | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: The July 2023 merger with HDFC Ltd left loans above deposits. The bank closed the gap mostly with fixed deposits, so funding was repaired while margin and return on equity fell.
+
+KPIs:
+1. Margin on total assets: 3.16%, Sep 2026 quarter (FY26: 3.34%)
+2. Current and savings share of deposits: 31.6%, Sep 2026
+3. Loans ÷ deposits: 94.6%, Mar 2026 (aim: below 90% in FY27)
+4. Return on equity: 14.1%, FY26 (FY23: 17.0%)
+5. Gross bad loans: 1.11%, Sep 2026; farm book 4.50%, FY26
+
+Strengthens: margin rises from the Dec 2026 quarter, as management said; current and savings share climbs; loans ÷ deposits goes below 90%
+Breaks: margin falls below 3.16%; top-20 depositors keep rising (bank alone 4.81% of deposits, FY26; regulated group 5.87%, Sep 2026); farm bad loans rise again; liquidity coverage drops further from 112.82%
+Linked entities: HDB Financial Services, HDFC Life, HDFC AMC, HDFC ERGO, HDFC Securities; peers ICICI Bank, Kotak Mahindra Bank, Axis Bank
+Open threads: new chief executive's strategy (promised for about a month after 17 Oct 2026, no record found); director ballot closes 8 Jan 2027; Dec quarter results, Jan 2027; new loan-loss accounting, 1 Apr 2027; Dubai branch curbs
+
+## ICICIBANK | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: The balance sheet has grown faster than its earning power. From FY24 to FY26 assets rose 27% and shareholders' funds 41%, while profit rose 23%. A one-time dollar deposit scheme then lifted growth in the Sep 2026 quarter.
+
+KPIs:
+1. Net interest margin: 4.18%, Sep 2026 quarter (Jun: 4.36%, or 4.28% without tax-refund interest)
+2. Operating profit before provisions: ₹20,575 cr, Sep 2026 quarter, up ₹189 cr on June; net interest income rose ₹954 cr
+3. Return on shareholders' funds: 16.05%, FY26 (FY24: 18.72%)
+4. Write-offs as a share of bad loans removed: 42.73%, FY26
+5. Core capital (CET1): 16.01%, Sep 2026 (required: 8.20%)
+
+Strengthens: margin recovers from the Mar 2027 quarter; operating profit keeps pace with net interest income
+Breaks: margin keeps falling after the guided Dec quarter dip; cash recoveries fall again; bad loans rise in commercial property
+Linked entities: ICICI Prudential AMC, ICICI Prudential Life, ICICI Lombard, ICICI Securities, ICICI Home Finance; peers HDFC Bank, Kotak Mahindra Bank, Axis Bank
+Open threads: Dec quarter results, Jan 2027; ₹1,283 cr farm-loan provision, Jan to Apr 2027; new loan-loss rules, 1 Apr 2027; SEBI notice, no date
+
+## PARAGMILK | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Profit has recovered since the FY22 loss but cash has not followed. Over FY22 to FY26 the business was ₹646 cr short after capex, interest and leases. New shares and debt filled the gap.
+
+KPIs:
+1. Cash from operations: minus ₹84 cr, Apr to Sep 2026 (year earlier: ₹99 cr)
+2. Borrowings: ₹741 cr, Sep 2026 (Mar: ₹540 cr)
+3. Inventory: ₹891 cr, Sep 2026 (Mar: ₹730 cr)
+4. Operating margin: 7.95%, Sep 2026 quarter (FY26: 6.73%)
+5. Milk price paid: ₹45 a litre, Sep 2026 quarter (year earlier: ₹38)
+
+Strengthens: FY27 operating cash turns positive, as management said; stock and debt fall after the festive season; margin holds as milk gets dearer
+Breaks: net debt stays above 2.5 times operating profit, the rating agency's downgrade line (2.5 times at Sep 2026 on the file's own sums); old receivables are written off, not paid; the ₹205 cr projects need new shares or large loans
+Linked entities: Bhagyalaxmi Dairy Farms, IFC, Sixth Sense; peers Heritage Foods, Dodla Dairy, Hatsun Agro, Milky Mist
+Open threads: use of ₹120.89 cr of Nov 2026 warrant money, Dec quarter results; paneer lines, June 2027; cheese at 120 tonnes a day, Jul to Sep 2027; farm merger approvals, 2027
+
+## ACE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: The crane maker's margin rose from 9.3% in FY22 to 15.4% in FY26 and held when sales fell 1.4%. Growth targets and newer lines have mostly fallen short. Spare cash went into investments.
+
+KPIs:
+1. Operating margin: 15.1%, Sep 2026 quarter
+2. Cash from operations: minus ₹9 cr, Apr to Sep 2026 (FY26: ₹417 cr)
+3. Inventory: ₹832 cr, Sep 2026 (Mar: ₹605 cr)
+4. Sales growth: 19.7%, Apr to Sep 2026 (FY27 guide: 18% to 20%)
+5. Receivables overdue over six months: ₹85 cr before provisions, Mar 2026 (Mar 2025: ₹66 cr)
+
+Strengthens: second-half cash turns strong and the ₹144 cr of borrowing nears zero by March 2027; ACE KATO bills outside customers
+Breaks: stock and debt stay high after March; margin slips when sales weaken; overdue receivables keep rising; FY27 growth misses the guide
+Linked entities: ACE KATO, Kato Works, Reachall India, VMS Equipment, Crane Kraft India, Aggcon (buyer); peers Escorts Kubota, TIL, Ajax Engineering
+Open threads: tower crane plant decision and any China crane duty, by end Dec 2026; January 2027 price rise; defence plant, Jan to Feb 2027; FY27 results, May 2027; ACE KATO revenue of at least ₹150 cr in FY28, by management's figure
+
+## DIVISLAB | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Margin moves with the share of custom work and material costs. It has ranged from 28% to 43% in five years. Profit is now running ahead of cash as stock builds.
+
+KPIs:
+1. Operating margin: 42.6%, Sep 2026 quarter (FY27 guide: 32 to 35%)
+2. Cash from operations: ₹384 cr on profit of ₹2,029 cr, Apr to Sep 2026
+3. Inventory: ₹5,540 cr, Sep 2026 (Mar: ₹3,954 cr)
+4. Custom synthesis share of sales: 62%, Apr to Sep 2026, by management's count (FY26: 55%)
+5. Top five products: 48% of sales, FY26 (FY24: 41%)
+
+Strengthens: stock turns into paid sales; first commercial supply from a dedicated plant; Kakinada wins regulatory qualification
+Breaks: customers or regulators delay the three dedicated plants; cash stays far below profit; any borrowing or dividend cut; bills over six months late rise from ₹110 cr (Mar 2026)
+Linked entities: Divi's Laboratories (USA), Divi's Laboratories Europe; customers unnamed; peers Laurus Labs, Syngene, Sai Life Sciences
+Open threads: US proposal for duties of up to 25% on Indian goods, comments close 5 Jan 2027; Dec quarter results, early 2027; full-year cash and stock, by mid-2027; plant approvals, during 2027
+
+## JYOTICNC | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Sales and margins jumped after a near-collapse, but profit has gone into stock and unpaid or unbilled work. Over FY22 to FY26 profit was ₹761 cr and operating cash minus ₹10 cr.
+
+KPIs:
+1. Cash from operations: ₹112 cr, Apr to Sep 2026 (year earlier: ₹13 cr)
+2. Stock, receivables and unbilled revenue: ₹2,378 cr, Mar 2026, 114% of FY26 sales
+3. Borrowings: ₹943 cr, Sep 2026 (Mar 2024: ₹304 cr)
+4. Operating margin: 21.8%, Sep 2026 quarter (FY25: 27.0%)
+5. Huron result: loss of ₹80.16 cr, FY26
+
+Strengthens: Huron ships the ₹80–100 cr promised for the Dec 2026 quarter; stock falls from ₹1,441 cr; margin reaches 25%
+Breaks: debt rises again; the French investment is written down; unbilled revenue grows past ₹613 cr; promoter pledges increase
+Linked entities: Huron, Jyoti SAS, promoter Anilkumar Virani; suppliers Fanuc, Siemens; company-cited customers HAL, ISRO, Airbus; peers Macpower, Bharat Fritz Werner, Lokesh Machines
+Open threads: new foundry and Huron dispatches, Dec quarter results, early 2027; pledges, Dec 2026 filing; FY27 guide of 25–30% growth; ECMS subsidy and French investigation, through 2027
+
+## MACPOWER | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Macpower makes CNC machines at one plant near Rajkot and grows with almost no debt and no new shares since 2018. Most of its profit has gone into stock: FY22 to FY26 operating cash was ₹36 cr against ₹109 cr of profit.
+
+KPIs:
+1. Sales: ₹402 cr, 12 months to Sep 2026; first half FY27 up 46.9%
+2. Operating margin: 16.6%, Q2 FY27; 16.2%, FY26
+3. Operating cash: ₹29.97 cr, first half FY27; ₹23.38 cr of it from lower receivables
+4. Inventory: ₹170 cr, Sep 2026; ₹146 cr, Mar 2026
+5. Pending orders: ₹476.7 cr, Sep 2026 (management, unaudited)
+
+Strengthens: full-year FY27 operating cash holds up against profit; FY27 sales growth reaches the guided 30% to 35%; Chhapra plant runs by end of Sep 2027 near its ₹50 cr budget
+Breaks: receivables climb back from ₹22.9 cr; inventory keeps absorbing cash; bills over six months overdue rise from ₹11.34 cr (Mar 2026); Chhapra date slips again or needs large borrowing
+Linked entities: Mehta family (73.22%); FANUC and Siemens (controls); peers Jyoti CNC Automation, Lokesh Machines, BFW
+Open threads: Chhapra capacity figure due with December quarter results, early 2027; 750 machines due Jan to Mar 2027; FY27 results about May 2027; overdue bills in annual report about Aug 2027; Chhapra start end of Sep 2027
+
+## HAPPYFORGE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Happy Forgings forges and machines heavy engine and axle parts in Ludhiana and builds capacity well ahead of use. Plant spending from Apr 2021 to Sep 2026 was ₹1,679 cr against ₹1,340 cr of operating cash.
+
+KPIs:
+1. Operating margin: 30.6%, Q2 FY27; 30.4%, FY26
+2. Tonnes shipped: 18,754, Q2 FY27, up 24.8% on the year
+3. Capacity use: forging 60%, machining 77%, first half FY27 (company)
+4. Operating cash: ₹124 cr, first half FY27; ₹217 cr a year earlier
+5. Borrowings: ₹529 cr, Sep 2026; ₹330 cr, Mar 2026
+
+Strengthens: machining use nears 90% by Jan to Mar 2027; about ₹500 cr of heavy-line orders close by Mar 2027; FY27 operating cash recovers against FY26's ₹445 cr
+Breaks: customer bills keep rising from ₹488 cr (Sep 2026); heavy plant dates slip again; forging use stays near 60% as capacity is added; return on capital falls below FY26's 16.8% (17.0% on a second method)
+Linked entities: Garg family (75.00% after Nov 2026 sale); Ashok Leyland, VECV, Dana India, JCB, Mahindra & Mahindra, Bonfiglioli; peers Bharat Forge, Ramkrishna Forgings, M M Forgings
+Open threads: hammer line cold trials Jan to Feb 2027; upsetter line and first solar output Jan to Mar 2027; FY27 results about May 2027; heavy plant revenue Oct 2027 to Mar 2028
+
+## TDPOWERSYS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: TD Power Systems builds custom generators for turbine and engine makers. Direct exports drove FY26 growth, but only half of FY22 to FY26 profit arrived as operating cash (₹352 cr against ₹699 cr).
+
+KPIs:
+1. Sales: ₹841 cr, Q2 FY27, up 86%; FY27 guidance ₹2,900 to 3,000 cr
+2. Operating margin: 20.6%, Q2 FY27; 17.8%, FY26
+3. Order book: ₹2,319 cr, Sep 2026 (company, unaudited)
+4. Operating cash: ₹212 cr, first half FY27, including a ₹298 cr rise in other liabilities
+5. Unpaid customer bills: ₹953 cr, Sep 2026; ₹742 cr, Mar 2026
+
+Strengthens: FY27 operating cash keeps pace with profit; first billing under the Siemens Energy framework; order inflow stays near ₹700 cr a quarter
+Breaks: the liability rise reverses; overdue bills grow from ₹113 cr (under six months, Mar 2026); margin falls below the guided 19 to 20%; largest customer's share rises above 23.17% (FY26)
+Linked entities: Nikhil Kumar and promoter group (27.16%, Sep 2026); Siemens Energy; peers Triveni Turbine, Powerica, CG Power
+Open threads: use of the ₹600 cr October issue; railway line review, Mar 2027; Tumakuru plant budget, 2027; ₹192 cr US order, Aug 2027 to Jan 2028; Tumakuru ready Jan to Jun 2028
+
+## HEGAM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: The former HEG Limited, without its electrode business since 1 Sep 2026. The power segment earns the profit. Battery storage brings most of the sales growth at a loss. Projects of about ₹5,500 cr have no proven sales yet.
+
+KPIs:
+1. Power segment result: ₹306.5 cr, first half FY27; about 40% of Q2 was one-time (management)
+2. Storage: sales ₹326 cr, loss ₹15.2 cr, first half FY27
+3. Dewas anode plant: 61% complete, 5 Nov 2026 (management); budget about ₹2,350 cr
+4. Cash after plant, interest and leases: minus ₹100 cr, first half FY27, electrodes included to 1 Sep
+5. Borrowings: ₹1,131 cr, Sep 2026
+
+Strengthens: storage segment turns a profit; Dewas starts by June 2027 within budget; a binding anode supply contract
+Breaks: Dewas date or budget moves again; power result drops once one-time items end; Replus draws on the ₹190 cr undertaking
+Linked entities: LNJ Bhilwara group; units Replus, TACC, Malana Power, AD Hydro; GUVNL, Indus Towers, EKA Mobility; HEG Limited (electrodes)
+Open threads: postal ballot closes 30 Dec 2026; Gujarat 200 MWh plant due Oct to Dec 2026; AD Hydro loans, early 2027; Replus 5 GWh line, Mar 2027; first full-year accounts, about May 2027; Dewas, June 2027
+
+## POWERINDIA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Hitachi's listed Indian grid-equipment arm has won orders faster than it adds factories or collects cash. In the first half of FY27 sales rose 66% while operating cash fell to ₹91 cr from ₹874 cr.
+
+KPIs:
+1. Order backlog: ₹33,335 cr, Sep 2026
+2. Operating margin: 13.6%, Q2 FY27 (16.5% on the company's adjusted basis); 15.4%, FY26
+3. Operating cash: ₹91 cr, first half FY27, against profit before tax of ₹820 cr
+4. Inventory: ₹2,209 cr, Sep 2026; ₹1,485 cr, Mar 2026
+5. Unspent share-sale money: ₹1,665 cr, Sep 2026
+
+Strengthens: cash recovers as direct-current projects are invoiced; material cost moves back towards 59.8% of sales; new direct-current awards
+Breaks: FY27 operating cash stays far below profit; statutory margin falls further; plant dates slip; group purchases keep outgrowing sales
+Linked entities: Hitachi Energy Ltd (71.31%); Hitachi Energy Sweden; Power Grid, Adani (customers); BHEL (consortium partner); peers GE Vernova T&D India, Siemens Energy India, CG Power
+Open threads: December quarter results, early 2027; direct-current awards by about May 2027; ₹98 cr of delayed plant, Mar 2027; FY27 results, about May 2027; first factory programme, end of 2027; Karjan plant, Dec 2028
+
+## DIACABS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+
+Why on the list: Diamond Power, a cable and conductor maker out of insolvency since 2022, is growing faster than it collects. First half FY27 profit was ₹166 cr while operations used ₹490 cr; a ₹1,614 cr share sale in July 2026 covered the gap.
+
+KPIs:
+1. Sales: ₹1,722 cr, first half FY27; FY27 guidance ₹4,300 to 4,500 cr
+2. Operating margin: 11.2%, Q2 FY27, before other income
+3. Operating cash: minus ₹490 cr, first half FY27; minus ₹80 cr, FY26
+4. Unpaid customer bills: ₹869 cr, Sep 2026; ₹464 cr, Mar 2026
+5. Adani share of order book: 43%, Sep 2026 (management)
+
+Strengthens: receivables fall as September deliveries are collected; purchase orders under the ₹2,314 cr AESL framework; a clean FY27 audit opinion
+Breaks: bills and stock (₹575 cr, Sep 2026) keep outrunning sales; new borrowing or share issue; another audit qualification
+Linked entities: GSEC, Monarch Infraparks, Shah family (74.03%); DICABS Nextgen; Adani Energy Solutions, Larsen & Toubro; peers Apar, KEI, Polycab
+Open threads: ₹215 cr deposit matures 27 Jan 2027; data-centre orders of ₹1,000 cr and export orders of ₹500 cr by 31 Mar 2027; FY27 results, about May 2027; Bhadla to Fatehpur deliveries by 31 Dec 2027
