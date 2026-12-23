@@ -595,3 +595,32 @@ Strengthens: receivables fall as September deliveries are collected; purchase or
 Breaks: bills and stock (₹575 cr, Sep 2026) keep outrunning sales; new borrowing or share issue; another audit qualification
 Linked entities: GSEC, Monarch Infraparks, Shah family (74.03%); DICABS Nextgen; Adani Energy Solutions, Larsen & Toubro; peers Apar, KEI, Polycab
 Open threads: ₹215 cr deposit matures 27 Jan 2027; data-centre orders of ₹1,000 cr and export orders of ₹500 cr by 31 Mar 2027; FY27 results, about May 2027; Bhadla to Fatehpur deliveries by 31 Dec 2027
+
+## HINDUNILVR | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Sales growth has picked up (14.5% in Q2 FY27) but operating profit rose 8.0%, helped by ₹151 cr less advertising. Home Care added ₹1,214 cr of sales and ₹28 cr of profit.
+KPIs: 1) Home Care margin 16.2% (Sep 2026; 19.1% a year before). 2) Gross margin 47.1% of turnover (Sep 2026). 3) Advertising 8.2% of turnover (Sep 2026; 10.4%). 4) Owed to suppliers ₹16,052 cr (Sep 2026; ₹11,315 cr Mar 2025). 5) Volume growth 7% (Sep 2026).
+Strengthens: Home Care margin recovers with advertising restored; volume holds; payables settle without cash falling; Minimalist and OZiva earn a profit.
+Breaks: Foods volume turns negative; trade discounts rise above 15.8% of billed sales; Foods goodwill written down; tax rulings lost; ADT-4 matter proves material.
+Linked entities: Unilever (61.90%), Kwality Wall's (India), Minimalist, OZiva, Jyothy Labs, Colgate-Palmolive (India), Marico, Dabur, Godrej Consumer.
+Open threads: Q3 FY27 results (Jan-Feb 2027); last 9.5% of Minimalist by Apr 2027, carried at ₹618 cr; bank-paid supplier bills in the FY27 accounts; sites for the ₹2,000 cr capex; ₹8,295 cr of disputed tax; McCormick deal closing 2027.
+
+## MARICO | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Coconut-oil cash pays for young brands bought in stages. Stake costs of ₹1,835 cr in FY25-26 went through equity, not profit (₹1,650 cr after stakes bought). Brand stakes bought since April 2026: about ₹1,410 cr.
+KPIs: 1. Cash after plant, interest and leases ₹388 cr (H1 FY27; ₹509 cr a year before). 2. Owed to minority holders ₹2,055 cr (Mar 2026). 3. Operating margin 18.2% (Q2 FY27). 4. India volume +10%, Parachute +13% (Q2 FY27). 5. Bangladesh growth 5% constant currency (Q2 FY27).
+Strengthens: Inventory falls from ₹2,297 cr; digital-first margin in double digits by March 2027; Parachute volume holds once the copra gain is in the base.
+Breaks: Operating margin below 15% (a Crisil trigger); write-down at Plix, True Elements or Vietnam; large debt-funded purchase; Bangladesh stays at 4-5%.
+Linked entities: Plix, Cosmix, 4700BC, True Elements, Skinetiq, Marico Bangladesh; peers Dabur, Emami, Hindustan Unilever, Godrej Consumer, Bajaj Consumer; PVR INOX (seller).
+Open threads: Q3 results about late January 2027; FY27 targets 31 March 2027; bank-paid supplier bills (₹405 cr) in FY27 accounts; Plix 14.09% in July 2027, up to ₹592 cr plus milestones; Saffola Total notice; ₹374 cr GST notice on coconut oil; auditor change 2027.
+
+## NESTLEIND | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: FY26 tonnes rose 10.7% while advertising rose 26.7%. Milk and nutrition, 33.4% of sales, sold 11.2% fewer tonnes than in 2020 and faces open FSSAI cases, which the company disputes.
+KPIs:
+1. Operating margin: 23.8% (Q2 FY27)
+2. Advertising growth against sales: 46% against 20.5% (Q2 FY27)
+3. Milk and nutrition tonnes: 1,22,958 (FY26)
+4. Materials: 43.1% of revenue (Q2 FY27)
+5. Operating cash: ₹2,258 cr against ₹1,968 cr profit (H1 FY27)
+Strengthens: volume growth holds once the GST cut is in the base; milk and nutrition tonnes rise in FY27; Sanand line opens by March 2027.
+Breaks: margin below 22% with advertising still outgrowing sales; an adverse FSSAI order that changes formula sales; the ₹1,336.8 cr income tax claims upheld.
+Linked entities: Nestlé S.A., Maggi Enterprises, Dr. Reddy's (venture, 49%), Apollo Healthco, Mondelez, ITC, Hindustan Unilever, Tata Consumer, Britannia
+Open threads: new nutrition and chocolate heads 1 Jan 2027; Q3 results late Jan 2027; FY27 results Apr 2027; auditor's term ends 2027; Khordha opening date; Nanjangud consents; licence fee vote by Jul 2029

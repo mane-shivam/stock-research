@@ -621,5 +621,20 @@
 "built": "2026-12-23",
 "checked": "2026-12-23",
 "errors": 2
+},
+"hindustan-unilever": {
+"built": "2026-12-23",
+"checked": "2026-12-23",
+"errors": 1
+},
+"marico": {
+"built": "2026-12-23",
+"checked": "2026-12-23",
+"errors": 0
+},
+"nestle-india": {
+"built": "2026-12-23",
+"checked": "2026-12-23",
+"errors": 7
 }
 }
