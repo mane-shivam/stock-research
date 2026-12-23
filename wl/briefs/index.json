@@ -148,5 +148,10 @@
   "file": "briefs/WL-AM-2026-12-23.md",
   "date": "2026-12-23",
   "mode": "AM"
+ },
+ {
+  "file": "briefs/WL-MD-2026-12-23.md",
+  "date": "2026-12-23",
+  "mode": "MD"
  }
 ]
