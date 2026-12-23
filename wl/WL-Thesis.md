@@ -964,3 +964,37 @@ Strengthens: FDA close-out at Montreal; SPECT supply normal by Mar 2027; line 3 
 Breaks: H2 margin near 11%; FDA import refusal; net debt above 4.25x EBITDA at 31 Mar 2027; line 3 date moves again; lowest rating at AA- or below.
 Linked entities: Bhartia family trusts, Lantheus, Curium, SHINE, Novartis, Pierre Fabre, Bracco, Gland Pharma, Syngene, Piramal Pharma, Jubilant Ingrevia, Bajaj Finance.
 Open threads: Q3 results about Feb 2027; MIBG filing and line 4 transfers by Mar 2027; bond test 31 Mar 2027; PET plants from Oct 2027; DEFINITY contract ends 31 Dec 2027.
+
+## TIINDIA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: CG Power's profit is cancelled by electric-vehicle losses. In FY26 they added ₹670 cr and took ₹703 cr from shareholders' profit, leaving ₹637 cr against ₹827 cr at the parent alone.
+KPIs:
+1. Electric-vehicle loss: ₹146 cr on ₹476 cr of sales (Q2 FY27; a year earlier ₹158 cr on ₹177 cr)
+2. Cash at TI Clean Mobility: about ₹350 cr (6 Nov 2026; ₹940 cr in May 2025)
+3. Engineering margin: 9.4% (Q2 FY27; a year earlier 11.9%)
+4. CG Power unfilled orders ₹21,820 cr, power margin 25% (Sep 2026)
+5. Group operating cash less plant: −₹443 cr (H1 FY27); parent +₹321 cr
+Strengthens: Steel cost is recovered. Trucks reach EBITDA breakeven in the March 2027 quarter. CG Semi's packaging line starts to bill.
+Breaks: The parent funds electric vehicles beyond the ₹250 cr left of its range. Truck breakeven slips again. CG Power's orders or margin fall. Kavach orders lapse. AA+ rating is cut.
+Linked entities: Murugappa group (44.10%); CG Power (56.27%); Shanthi Gears (73.16%); TI Clean Mobility; customers Hyundai, Wonder Cement, Power Grid, Renesas; peers APL Apollo, Hitachi Energy, Mahindra.
+Open threads: Feb 2027: Q3 results. May 2027: truck result, supplier finance. Mid-2027: CG Semi line two. Mar 2028: PM E-DRIVE ends.
+
+## SAREGAMA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Songs are paid for now and expensed over ten years, so profit runs ahead of cash. FY22 to FY26 profit was ₹946 cr, operating cash ₹712 cr and ₹69 cr was left after songs and assets.
+KPIs: 1) Operating cash less songs and assets: ₹99 cr H1 FY27 (-₹114 cr FY26). 2) Music segment: revenue +25%, result ₹111 cr in Q2 FY27. 3) Other current liabilities, including customer advances: ₹167 cr Sep 2026. 4) Return on equity: 12.6% FY26 (24.9% FY21). 5) Content spend: ₹235 cr new plus ₹105 cr bought in FY26; ₹300-350 cr planned FY27.
+Strengthens: H2 FY27 cash holds after advances unwind; music growth of 20-23% against the stronger H2 base; Bhansali profit share grows.
+Breaks: advances reverse as in FY26; content spend above ₹350 cr; film receivable of ₹110 cr unpaid; new money into Bhansali; customs demand of ₹93 cr upheld.
+Linked entities: Composure, Digidrive, Bhansali Productions, Pocket Aces, Finnet, YouTube, Spotify, Sun TV, Novex, Tips Music.
+Open threads: Love & War 21 Jan 2027; Q3 results about early Feb 2027; UN40 13-14 Feb 2027; Novex ends 6 Jul 2027; MD term ends 26 Oct 2027; Bhansali conversion 31 Oct 2028.
+
+## SENCO | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+Why on the list: Profit follows the gold price and the hedge book. FY22 to FY26 profit was ₹1,202 cr; operations used ₹1,180 cr.
+KPIs:
+1. Operating margin: 4.4% Q2 FY27, 7.6% H1 (guided 7.5% to 7.8% for FY27)
+2. Gross margin: 12.2% Q2 FY27, 14.6% H1
+3. Operating cash: −₹431 cr H1 FY27; −₹89 cr before gold loan repayments
+4. Gold loans' share of borrowings: 17% Sep 2026 (67% Mar 2025)
+5. Receivables: ₹394 cr Sep 2026 (₹225 cr Mar 2026)
+Strengthens: FY27 margin of 7.5% or more without duty or derivative gains; positive operating cash before gold loan changes; gold loans back above half of borrowings.
+Breaks: gross margin below 14.6% in the December quarter; receivables or late bills rising again; working capital cycle above CARE's 200 days; a derivative loss not shown separately in that quarter's results filing.
+Linked entities: Melorra (August Jewellery), Sennes, Dubai unit; peers Titan, Kalyan, P N Gadgil; ICRA, CARE.
+Open threads: Dec quarter results, Feb 2027 (expected); Melorra completion, Feb 2027; commercial paper due 8 and 30 Mar 2027; source of the ₹103 cr derivative gain; excise case.
