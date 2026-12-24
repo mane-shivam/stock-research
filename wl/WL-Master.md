@@ -4,7 +4,7 @@ This is the live watchlist for the WL Event Brief. To add or drop a stock or cha
 
 Format: NSE symbol | listed entity | tier. Tier H = held, 1 = high priority (per-name sweep every run), 2 = rotation. Names marked (BSE) trade only on BSE and are absent from NSE files.
 
-Rebuilt 17 Dec 2026 from the owner's 154-stock list (34 names dropped, 48 added); UNIMECH added the same evening (155). 20 Dec 2026: nine new Niveshak research-desk names added at the owner's request (POLYMED, VINYAS, SGRL, AARTIDRUGS, DEEPAKNTR, CARBORUNIV, WINDLAS, GLAND, BLUEJET), all tier 2 (164). 22 Dec 2026: 24 more research-desk names added at the owner's request (SSWL, KIRLOSENG, WELCORP, JASH, SPAL, BELRISE, SKYGOLD, AVANTIFEED, KEC, KPIL, ETHOSLTD, KDDL, APEX, ROLEXRINGS, INCRDFIN, FIBE, MEESHO, MONEYVIEW, NORTHARC, NATCOPHARM, BRITANNIA, HINDUNILVR, MARICO, NESTLEIND), all tier 2 (188). 22 Dec 2026: RAILTEL added at the owner's request with the research-desk queue, tier 2 (189). INCRDFIN, FIBE and MONEYVIEW: symbols are from StockScans and the listing status of each needs a dated source. Shrimp exporters (AVANTIFEED, APEX) and watch makers and retailers (ETHOSLTD, KDDL) sit in G15 for now. Tiers: HAL and POLICYBZR kept as H; all others 2. RAYMOND's group is to be confirmed (StockScans files it under realty; its business mix after the demergers needs a dated source). 23 Dec 2026: FORCEMOT, SYRMA added from the research desk's queue, tier 2 (191). 23 Dec 2026: SJVN, SOUTHBANK, AVALON, AEGISLOG, ETERNAL added from the research desk's queue, tier 2 (196).
+Rebuilt 17 Dec 2026 from the owner's 154-stock list (34 names dropped, 48 added); UNIMECH added the same evening (155). 20 Dec 2026: nine new Niveshak research-desk names added at the owner's request (POLYMED, VINYAS, SGRL, AARTIDRUGS, DEEPAKNTR, CARBORUNIV, WINDLAS, GLAND, BLUEJET), all tier 2 (164). 22 Dec 2026: 24 more research-desk names added at the owner's request (SSWL, KIRLOSENG, WELCORP, JASH, SPAL, BELRISE, SKYGOLD, AVANTIFEED, KEC, KPIL, ETHOSLTD, KDDL, APEX, ROLEXRINGS, INCRDFIN, FIBE, MEESHO, MONEYVIEW, NORTHARC, NATCOPHARM, BRITANNIA, HINDUNILVR, MARICO, NESTLEIND), all tier 2 (188). 22 Dec 2026: RAILTEL added at the owner's request with the research-desk queue, tier 2 (189). INCRDFIN, FIBE and MONEYVIEW: symbols are from StockScans and the listing status of each needs a dated source. Shrimp exporters (AVANTIFEED, APEX) and watch makers and retailers (ETHOSLTD, KDDL) sit in G15 for now. Tiers: HAL and POLICYBZR kept as H; all others 2. RAYMOND's group is to be confirmed (StockScans files it under realty; its business mix after the demergers needs a dated source). 23 Dec 2026: FORCEMOT, SYRMA added from the research desk's queue, tier 2 (191). 23 Dec 2026: SJVN, SOUTHBANK, AVALON, AEGISLOG, ETERNAL added from the research desk's queue, tier 2 (196). 24 Dec 2026: JUBLINGREA, MIDHANI, MIDWESTLTD, GMDCLTD, PACEDIGITK, GMMPFAUDLR, SETL, HLEGLAS, VALIANTORG, VINATIORGA, KMEW, LUMAXTECH, KARURVYSYA, EQUITASBNK, GRAVITA, LLOYDSME, SAMBHV, BALAMINES, ALKYLAMINE, BLS, CMPDI, CYIENT, WELSPUNLIV, ACI added from the research desk's queue, tier 2 (220).
 
 ### G1. Capital markets, exchanges and wealth
 Watch: SEBI rules on F&O, expiries and broker charges; exchange volumes, options premium and market share; demat additions; AMFI flows; IPO pipeline; global exchange and broker peers.
@@ -40,6 +40,8 @@ Watch: RBI policy, liquidity and risk weights; credit and deposit growth; NIMs a
 - MONEYVIEW | Moneyview Ltd (listing status to be confirmed) | 2
 - NORTHARC | Northern Arc Capital Ltd | 2
 - SOUTHBANK | The South Indian Bank Ltd | 2
+- KARURVYSYA | Karur Vysya Bank Ltd | 2
+- EQUITASBNK | Equitas Small Finance Bank Ltd | 2
 
 ### G3. Payments, insurance and health-fintech
 Watch: NPCI and UPI rules, RBI payment-aggregator norms, IRDAI commission and distribution rules, Bima Sugam, insurers' premium growth.
@@ -58,6 +60,8 @@ Watch: US and Europe client spending, Accenture and global peers, AI pricing pre
 - IKS | Inventurus Knowledge Solutions Ltd | 2
 - EMUDHRA | eMudhra Ltd | 2
 - IVALUE | iValue Infosolutions Ltd | 2
+- BLS | BLS International Services Ltd | 2
+- CYIENT | Cyient Ltd | 2
 
 ### G5. Power, electrical equipment and energy
 Watch: Transmission and renewable tenders, CERC orders, copper and electrical-steel prices, data-centre and grid capex, global parents and peers (GE Vernova, Hitachi, Siemens Energy, Cummins Inc), battery-storage tenders, power trading and market coupling, pump demand and solar-pump schemes.
@@ -81,6 +85,7 @@ Watch: Transmission and renewable tenders, CERC orders, copper and electrical-st
 - KPIL | Kalpataru Projects International Ltd | 2
 - SJVN | SJVN Ltd | 2
 - AEGISLOG | Aegis Logistics Ltd | 2
+- PACEDIGITK | Pace Digitek Ltd | 2
 
 ### G6. Defence, aerospace and shipbuilding
 Watch: Defence Ministry and DAC approvals, contracts signed, export orders, defence budget, aero build rates (Boeing, Airbus, engine makers), engine supply for HAL, shipbuilding orders, European defence spending.
@@ -99,6 +104,8 @@ Watch: Defence Ministry and DAC approvals, contracts signed, export orders, defe
 - PTCIL | PTC Industries Ltd | 2
 - UNIMECH | Unimech Aerospace and Manufacturing Ltd | 2
 - VINYAS | Vinyas Innovative Technologies Ltd (listed on NSE Emerge, the SME board, in Oct 2023) | 2
+- MIDHANI | Mishra Dhatu Nigam Ltd | 2
+- KMEW | Knowledge Marine & Engineering Works Ltd | 2
 
 ### G7. Autos and auto components
 Watch: Monthly auto, two-wheeler, tractor and CV sales; EV registrations (Vahan); EV policy and subsidies; US Class 8 and European car production; tyre demand and rubber prices; rare-earth supply; steel and aluminium prices; EUR/INR.
@@ -127,6 +134,7 @@ Watch: Monthly auto, two-wheeler, tractor and CV sales; EV registrations (Vahan)
 - BELRISE | Belrise Industries Ltd | 2
 - ROLEXRINGS | Rolex Rings Ltd | 2
 - FORCEMOT | Force Motors Ltd | 2
+- LUMAXTECH | Lumax Auto Technologies Ltd | 2
 
 ### G8. Metals, pipes and precision metal products
 Watch: Steel, stainless steel and nickel prices, line-pipe and oil and gas tenders, anti-dumping and import duties.
@@ -135,6 +143,12 @@ Watch: Steel, stainless steel and nickel prices, line-pipe and oil and gas tende
 - VENUSPIPES | Venus Pipes & Tubes Ltd | 2
 - RATNAVEER | Ratnaveer Precision Engineering Ltd | 2
 - WELCORP | Welspun Corp Ltd | 2
+- MIDWESTLTD | Midwest Ltd | 2
+- GMDCLTD | Gujarat Mineral Development Corporation Ltd | 2
+- GRAVITA | Gravita India Ltd | 2
+- LLOYDSME | Lloyds Metals and Energy Ltd | 2
+- SAMBHV | Sambhv Steel Tubes Ltd | 2
+- CMPDI | Central Mine Planning & Design Institute Ltd | 2
 
 ### G9. Pharma formulations, biologics and distribution
 Watch: USFDA inspections and letters by plant, US generic pricing, India pharma market growth, NPPA and CDSCO orders, biosimilar approvals, US tariff and sourcing rules.
@@ -186,6 +200,12 @@ Watch: China prices and dumping, refrigerant-gas quotas and prices, agrochemical
 - PIIND | PI Industries Ltd | 2
 - AETHER | Aether Industries Ltd | 2
 - DEEPAKNTR | Deepak Nitrite Ltd | 2
+- JUBLINGREA | Jubilant Ingrevia Ltd | 2
+- VALIANTORG | Valiant Organics Ltd | 2
+- VINATIORGA | Vinati Organics Ltd | 2
+- BALAMINES | Balaji Amines Ltd | 2
+- ALKYLAMINE | Alkyl Amines Chemicals Ltd | 2
+- ACI | Archean Chemical Industries Ltd | 2
 
 ### G12. Healthcare services and medtech
 Watch: Hospital occupancy and ARPOB, bed additions, insurance and government scheme rates, dialysis demand, NPPA stent and device price caps, medical-device approvals.
@@ -266,6 +286,9 @@ Watch: Domestic capex cycle, machine-tool orders (aero, defence, auto), construc
 - RAYMOND | Raymond Ltd | 2
 - CARBORUNIV | Carborundum Universal Ltd | 2
 - JASH | Jash Engineering Ltd | 2
+- GMMPFAUDLR | GMM Pfaudler Ltd | 2
+- SETL | Standard Engineering Technology Ltd (formerly Standard Glass Lining Technology) | 2
+- HLEGLAS | HLE Glascoat Ltd | 2
 
 ### G19. Textile exports
 Watch: Cotton and yarn prices, US, EU and UK tariffs and trade deals, US retail demand and inventories, USD/INR.
@@ -274,6 +297,7 @@ Watch: Cotton and yarn prices, US, EU and UK tariffs and trade deals, US retail 
 - KPRMILL | K.P.R. Mill Ltd | 2
 - ICIL | Indo Count Industries Ltd | 2
 - SPAL | S P Apparels Ltd | 2
+- WELSPUNLIV | Welspun Living Ltd | 2
 
 ### G20. Adani group and aviation
 Watch: Crude and jet-fuel prices, DGCA orders, engine groundings, airport and port volumes, group debt, ratings and overseas legal proceedings.
