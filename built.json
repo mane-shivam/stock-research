@@ -18,9 +18,9 @@
 "wip": "2026-12-24T20:15Z"
 },
 "neogen-chemicals": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T19:15Z"
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 5
 },
 "gujarat-fluorochemicals": {
 "built": "2026-12-24",
@@ -204,9 +204,9 @@
 "checked": ""
 },
 "igil": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T19:15Z"
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 7
 },
 "azad": {
 "built": "2026-12-24",
@@ -339,9 +339,9 @@
 "checked": ""
 },
 "mtar-technologies": {
-"built": "2026-12-18",
-"checked": "",
-"wip": "2026-12-24T19:15Z"
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 5
 },
 "suven-life-sciences": {
 "built": "2026-12-18",

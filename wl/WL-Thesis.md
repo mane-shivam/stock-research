@@ -305,24 +305,13 @@ Linked entities: Seth family (promoters); buyers Gap, Kohl's, PVH, Muji; peers G
 
 Open threads: US duty comments and hearing, 5 and 25 Jan 2027; December quarter, early 2027; ₹225 crore of Bangladesh plant in use and Chengalpattu consent, by 31 Mar 2027; FY27 results, about May 2027; Bangladesh wages and EU-India agreement, through 2027; fabric plant, early 2028.
 
-## NEOGEN | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
-
-Why on the list: A bromine and lithium chemicals maker is building a battery-materials arm whose cost has grown and dates have moved. Capex went from about ₹450 crore to ₹1,795 crore, for a larger plan.
-
-KPIs:
-1. Battery sales: ₹37 crore, Q2 FY27 (FY27 guidance ₹250 to 300 crore; first half ₹56 crore)
-2. Net debt with leases: 7.1 times 12-month operating profit, Sep 2026
-3. Inventory: ₹753 crore, Sep 2026 (₹568 crore, Mar 2026)
-4. Parent operating margin: 18.6%, Q2 FY27 (group 15.3%)
-5. Operating cash: minus ₹127 crore, first half FY27
-
-Strengthens: named battery buyers; plants in commercial production on the revised dates; ₹152 crore insurance money received; stock at 180 days.
-
-Breaks: battery guidance cut again; Dahej or Pakhajan slips; net debt above the ₹1,300 to 1,500 crore FY28 guide; promoter pledge rises.
-
-Linked entities: Kanani family, Cadamba Solutions (promoters); MU Ionic Solutions (licensor); Morita (partner); Ola, Exide (prospects, by management's account); peers Tatva Chintan, Aarti Industries.
-
-Open threads: December quarter, early 2027; Dahej pollution relief ends, about 7 Feb 2027; Dahej battery phase 1, 15 Feb 2027; Pakhajan, 31 Mar 2027; FY27 results, about May 2027; US buyers and Morita money, by Jun 2027; battery sales above ₹1,000 crore, FY28.
+## NEOGEN | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: a growing bromine and lithium maker is paying for a ₹1,795 cr battery build with loans and new shares (first budget about ₹450 cr in early 2023, for a smaller plan); five years of profit (₹194 cr) came with −₹94 cr of operating cash.
+KPIs: 1) Battery sales ₹37 cr in Q2 FY27; FY27 guide ₹250–300 cr. 2) Battery arm loss ₹13 cr in Q2. 3) Stock ₹753 cr, Sep 2026; parent's target 180 days by Mar 2027 against 214 in Sep 2026. 4) Net debt with leases ₹1,196 cr, 7.1x operating profit. 5) Operating cash −₹127 cr in H1 FY27.
+Strengthens: second-half battery sales of ₹194 cr or more; Dahej and Pakhajan running by 31 Mar 2027; ₹152 cr insurance cash; positive half-year operating cash.
+Breaks: another date or budget change; US buyers not lifting (no take-or-pay); lower lithium or salt prices; new pledge or rating cut.
+Linked entities: Morita, MU Ionic, Cadamba, Ola, Exide, Divi's, Gujarat Fluorochemicals, Acutaas, Tinci, SBI.
+Open threads: pledge left after 21 Dec release (two records); 7 Feb 2027 pollution-board relief ends; 15 Feb and 31 Mar 2027 plant dates; Morita's second payment; first SBI repayment 30 Jun 2028.
 
 ## FLUOROCHEM | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 
@@ -1301,18 +1290,18 @@ Breaks: PhilHealth cuts the 6,350 peso rate; Uzbek zero tax ends; Andhra phases 
 Linked entities: PhilHealth, Uzbek health ministry, Quadria (Edoras), Investcorp, Bessemer, Polar Capital, Tibbiyah, DCDC, Diaverum.
 Open threads: Andhra phases ended Oct 2026, outcome not disclosed; Saudi bids and West Bengal contract Feb 2027; new India chief by 28 Feb 2027; Bihar contract Jun 2027; lock-in ends mid-June 2027; Uzbek tax decision ₹1.46 cr.
 
-## IGIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
-Why on the list: IGI earns a fee for each diamond grading report. Growth is volume, not price: 82% of the rise in certification sales in the September 2026 quarter came from extra reports. Lab-grown stones are 64% of those sales.
+## IGIL | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: IGI earns a fee per diamond report. Volume drives growth, but eight to ten customers bring close to 40-50% of revenue and rebates rose from 3.2% to 8.6% of contracted price.
 KPIs:
-1. Reports issued: 4.35 million, up 26% (Q2 FY27)
-2. Average fee per report: ₹891, up 4% (Q2 FY27)
-3. Lab-grown share of certification sales: 63.7% against 60.6% (Q2 FY27)
-4. Operating margin: group 61.4%, Indian parent 69.5% (Q2 FY27)
-5. Customer bills outstanding: ₹240 crore (Sep 2026), ₹289 crore (Mar 2026)
-Strengthens: report count above 4.35 million with the fee near ₹900; parent margin settles near 70%; overdue bills collected.
-Breaks: fee or report count falls; a large customer moves to GIA's $15-a-carat service or GCAL; bills over six months overdue rise from ₹16.7 crore (Mar 2026).
-Linked entities: BCP Asia II Topco (promoter, 75%), AGL (subsidiary), GIA, GCAL (rivals), Signet, Blue Nile (downstream, no contract shown). Customers are not named.
-Open threads: December quarter results, early 2027; second-half growth against 27% sales and 34% operating profit, 31 Mar 2027; receivables ageing and AGL conditional payment, about May 2027; US tariff schedule for diamonds, no date.
+1. Reports: 4.35 million, +26% (Q2 FY27)
+2. Average fee: ₹891, +4% (Q2 FY27)
+3. Rebates: 8.6% of contracted price (15 months to Mar 2026)
+4. Operating margin: group 61.4%, Indian company 69.5% (Q2 FY27)
+5. Overseas operating profit, by subtraction: ₹59 crore against ₹3 crore (H1 FY27)
+Strengthens: rebate rate stops rising; US loss shrinks from ₹47.9 crore; loose natural growth above 8%.
+Breaks: a large grower leaves; chains certify in-house as Goldiam says Titan's beYon does; GIA returns to full lab-grown grades; bills over six months late rise above ₹16.7 crore.
+Linked entities: Blackstone (promoter, 75%), AGL, GIA, Sarine/GCAL, Goldiam, Senco, Thangamayil, Titan, Signet.
+Open threads: December quarter, early 2027; FY27 growth against "mid-20s at least", 31 Mar 2027; rebates and top-ten share, annual report mid-2027; Surat laboratory, mid-2027; promoter's $257 million loan, no date.
 
 ## AZAD | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 Why on the list: Azad machines turbine blades in plants built for single customers. Sales and margins have risen but profit has not become cash: FY22 to FY26 profit was ₹317 crore while operations used ₹62 crore.
@@ -1725,18 +1714,18 @@ Breaks: old bills rise or are written off; the profit gap persists at nine month
 Linked entities: Menon United (promoter, 24.30%); Mani Auto Components (promoter-linked buyer); John Deere, Tata Motors, Cummins, Allison (customers); Bajaj Finance, HDFC Bank (lenders); peers MAHLE, Bimetal Bearings, Taiho Kogyo.
 Open threads: 18 Dec 2026 investor meeting, outcome not in file; chairman and 27.56% transfer, any day; Q3 results early 2027; sales of ₹360 cr and Alkop ₹100 cr by 31 Mar 2027; bill ageing in FY27 report, mid-2027.
 
-## MTARTECH | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
-Why on the list: Precision manufacturer that depends on one buyer for orders and increasingly on advances for cash. Bloom Energy was more than 70% of FY26 sales, by ICRA's account.
+## MTARTECH | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Precision manufacturer that depends on one buyer for orders and increasingly on advances for cash. One customer was 73.2% of FY26 contract revenue; ICRA names Bloom Energy as above 70%.
 KPIs:
-1. Sales: ₹407 cr (Q2 FY27; year earlier ₹136 cr).
-2. Operating margin: 24.4% (Q2 FY27); sales less materials 46.8% of sales (year earlier 51.2%).
-3. Other liabilities, which held customer advances in March: ₹479 cr (Sep 2026).
-4. Order book: ₹5,976.5 cr (Sep 2026; company count).
-5. Inventory: ₹679 cr (Sep 2026; March ₹501 cr).
-Strengthens: FY27 growth above 80% at a margin above 24%; new plants confirmed running; SLB or nuclear volumes that reduce dependence on Bloom.
-Breaks: Bloom's product sales falling or its inventory rising above $928 million; other liabilities running down without collections; margin on materials below 46.8%; more promoter sales (holding 29.23%); Altronix petition admitted.
-Linked entities: Bloom Energy (main customer); NPCIL, ISRO, DRDO, SLB, Weatherford (customers, by company account); peers Azad Engineering, PTC Industries. Suppliers unnamed.
-Open threads: reply to the exchange query of 14 Dec 2026; Altronix order; plant starts (Dec 2026-Jan 2027); Q3 results (early 2027); capex against ₹400 cr (31 March 2027); Telangana site funding (2027).
+1. Sales: ₹407 cr (Q2 FY27; guidance needs about ₹405 cr a quarter).
+2. Operating margin 24.4%; after materials 46.8% (Q2 FY27; year earlier 12.5%, 51.2%).
+3. Other liabilities: ₹479 cr (Sep 2026; Mar ₹255 cr, nearly all customer advances).
+4. Order book: ₹5,976.5 cr (Sep 2026), ₹3,100 cr of it one blanket order.
+5. Inventory: ₹679 cr (Sep 2026; Mar ₹501 cr).
+Strengthens: advances earned down with cash above profit; largest customer below 73.2% in FY27; phases 2 and 3 running on time.
+Breaks: Bloom's product sales falling or its stock above $928 million; advances falling without deliveries; margin after materials below 46.8%; further promoter sales (28.94%, our sum); Altronix petition admitted.
+Linked entities: Bloom Energy, NPCIL, ISRO, SLB, Weatherford (customers); Kaori (rival); Azad, PTC, Unimech (peers); Carborundum Universal (also supplies Bloom).
+Open threads: phase 2 (end Dec 2026); data-centre plant (Jan 2027); Q3 results (about end Jan); phase 3 (Mar and Jun 2027); NSE query of 14 Dec; Altronix order; Telangana funding.
 
 ## NEULANDLAB | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
 Why on the list: Drug-ingredient maker whose sales and profit move with shipment dates of a few custom molecules for unnamed buyers. Plant spending is rising.
