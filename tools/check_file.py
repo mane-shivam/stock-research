@@ -30,8 +30,21 @@ class P(HTMLParser):
             if s.h is None: s.h=s.c
             elif s.c!=s.h: s.err.append(f'{L}: row has {s.c} cells, header {s.h}')
     def handle_data(s,d): s.text.append(d)
+# the connections standard: tools/CONNECTIONS.md
+BLOCKS=[('story','What, why and how'),('products','What one unit earns'),('numbers','Seven checks on the filings'),('chain','Where it sits in the chain'),('chain','What goes in and who supplies it'),('chain','Who buys and why they stay'),('chain','If one link moves'),('chain','Companies it is tied to'),('industry','Peers in India'),('industry','Peers abroad'),('watch','What is still not public')]
+def lacking(t):
+    out=[]
+    for s,h in BLOCKS:
+        m=re.search(r'<section id="%s">(.*?)</section>'%s,t,re.S)
+        if not m or not re.search(r'<h3>\s*%s\s*</h3>'%re.escape(h),m.group(1)): out.append(s+': '+h)
+    return out
+def filedate(t):
+    import datetime
+    m=re.search(r'Business file · (\d{1,2} \w{3})\w* (\d{4})',t)
+    try: return str(datetime.datetime.strptime(m.group(1)+' '+m.group(2),'%d %b %Y').date())
+    except Exception: return ''
 bad=0
-for f in sys.argv[1:]:
+for f in (sys.argv[1:] if __name__=='__main__' else []):
     t=open(f,encoding='utf-8').read(); p=P(); p.feed(t); p.close(); x=re.sub(r'\s+',' ',''.join(p.text)); e=p.err
     if p.st: e.append(f'unclosed {p.st}')
     if not t.startswith('<!DOCTYPE html>'): e.append('no doctype')
@@ -43,5 +56,7 @@ for f in sys.argv[1:]:
     if re.search(r'stock\s*scans|the\s*wrap\b',t,re.I): e.append('vendor name')
     for q in ['These are measurements. Niveshak takes no view on the price.','What supports the business','What argues against','Limits','Said and done']:
         if q.lower() not in x.lower(): e.append('missing text: '+q)
+    miss=lacking(t)
+    if miss and filedate(t)>='2026-12-25': e+=['tools/CONNECTIONS.md block missing, '+m for m in miss]
     print(f,len(t),'tables',t.count('<table'),'OK' if not e else 'FAIL'); [print('  ',i) for i in e]; bad|=bool(e)
-sys.exit(bad)
+if __name__=='__main__': sys.exit(bad)

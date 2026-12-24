@@ -1,8 +1,8 @@
 """Nightly deepening of finished business files. Run from anywhere; the clone is this file's parent folder.
-  deepen.py next N WORK          pick N files, copy them to WORK/base and WORK/f, print "SYMBOL slug" lines
+  deepen.py next N WORK          pick N files, copy them to WORK/base and WORK/f, save the desk report's text in WORK/desk, print "SYMBOL slug" lines
   deepen.py added WORK SLUG...   write WORK/added.txt: every passage added or changed in those files
   deepen.py publish WORK SLUG... check, apply map links, mark as deepened, commit, push main and gh-pages
-Order: files never deepened (names held first, then library order), then files last deepened 90 or more days ago."""
+Order: files that lack a block of tools/CONNECTIONS.md (names held first), then files last deepened 90 or more days ago."""
 import datetime, difflib, glob, html, json, os, re, shutil, subprocess as sp, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = R + "/tools/deepened.json"
@@ -14,17 +14,29 @@ def g(*a, ok=True):
     if ok and r.returncode: sys.exit("git " + a[0] + ": " + r.stderr)
     return r
 
+def desk(s, w):
+    """exact text of the desk report the file links to, one block a line, in WORK/desk/<slug>.txt"""
+    m = re.search(r'https://niveshak-research-desk[^"#?]+?/studies/[^"/]+/', rd(f"{R}/f/{s}.html"))
+    if not m: return print("# no desk link:", s, file=sys.stderr)
+    r = sp.run(["curl", "-sSfL", "-m", "60", m.group(0) + "final-report.html"], capture_output=True)
+    if r.returncode: return print("# desk report not downloaded:", s, file=sys.stderr)
+    t = re.sub(r"(?is)<(script|style|svg)\b.*?</\1>", " ", r.stdout.decode("utf-8", "replace"))
+    t = re.sub(r"(?i)</t[dh]>", " | ", t); t = re.sub(r"(?i)</(p|tr|li|h\d|div|section|table)>|<br[^>]*>", "\n", t)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    open(f"{w}/desk/{s}.txt", "w", encoding="utf-8").write("\n".join(x for x in (re.sub(r"\s+", " ", l).strip() for l in t.split("\n")) if x) + "\n")
+
 def nxt(n, w):
     sym, d, b = (json.loads(rd(x)) for x in (R + "/symbols.json", P, R + "/built.json"))
     held = set(re.findall(r"^[-* ]*([A-Z0-9&]+) \|[^\n|]*\| *H", rd(R + "/wl/WL-Master.md"), re.M))
     ready = [s for s in sym if os.path.exists(f"{R}/f/{s}.html") and not b.get(s, {}).get("wip")]
-    new = sorted((s for s in ready if s not in d), key=lambda s: sym[s] not in held)
-    old = sorted((s for s in ready if s in d and (today - datetime.date.fromisoformat(d[s])).days >= 90), key=lambda s: d[s])
-    for x in ("base", "f", "out"): os.makedirs(f"{w}/{x}", exist_ok=True)
+    sys.path.insert(0, R + "/tools"); from check_file import lacking
+    new = sorted((s for s in ready if lacking(rd(f"{R}/f/{s}.html"))), key=lambda s: (sym[s] not in held, d.get(s, "")))
+    old = sorted((s for s in ready if s in d and s not in new and (today - datetime.date.fromisoformat(d[s])).days >= 90), key=lambda s: d[s])
+    for x in ("base", "f", "out", "desk"): os.makedirs(f"{w}/{x}", exist_ok=True)
     for s in (new + old)[:n]:
         for x in ("base", "f"): shutil.copy(f"{R}/f/{s}.html", f"{w}/{x}/")
-        print(sym[s], s)
-    print(f"# {len(new)} never deepened, {len(old)} due again", file=sys.stderr)
+        desk(s, w); print(sym[s], s)
+    print(f"# {len(new)} lack a block of tools/CONNECTIONS.md, {len(old)} due again", file=sys.stderr)
 
 def lines(p):
     t = re.sub(r"(</(p|tr|li|h\d|div)>)", r"\1\n", rd(p))
