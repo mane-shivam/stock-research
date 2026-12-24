@@ -23,7 +23,7 @@
 "errors": 5
 },
 "gujarat-fluorochemicals": {
-"built": "2026-12-24",
+"built": "2026-12-25",
 "checked": "2026-12-24",
 "errors": 7
 },
@@ -59,7 +59,7 @@
 "checked": ""
 },
 "icici-bank": {
-"built": "2026-12-17",
+"built": "2026-12-25",
 "checked": ""
 },
 "parag-milk-foods": {
@@ -83,7 +83,7 @@
 "checked": ""
 },
 "happy-forgings": {
-"built": "2026-12-24",
+"built": "2026-12-25",
 "checked": "2026-12-24",
 "errors": 5
 },
@@ -92,11 +92,11 @@
 "checked": ""
 },
 "heg-advanced-materials": {
-"built": "2026-12-17",
+"built": "2026-12-25",
 "checked": ""
 },
 "hitachi-energy-india": {
-"built": "2026-12-17",
+"built": "2026-12-25",
 "checked": ""
 },
 "diamond-power-infrastructure": {
@@ -646,7 +646,7 @@
 "errors": 2
 },
 "hindustan-unilever": {
-"built": "2026-12-23",
+"built": "2026-12-25",
 "checked": "2026-12-23",
 "errors": 1
 },
