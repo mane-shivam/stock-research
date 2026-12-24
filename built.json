@@ -257,8 +257,7 @@
 },
 "tata-consumer-products": {
 "built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T21:15Z"
+"checked": ""
 },
 "persistent-systems": {
 "built": "2026-12-17",
@@ -420,8 +419,7 @@
 },
 "mankind-pharma": {
 "built": "2026-12-18",
-"checked": "",
-"wip": "2026-12-24T21:15Z"
+"checked": ""
 },
 "one-97-communications": {
 "built": "2026-12-23",
@@ -855,5 +853,10 @@
 "fibe": {
 "built": "2026-12-25",
 "checked": ""
+},
+"gujarat-mineral-development-corporation": {
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 10
 }
 }

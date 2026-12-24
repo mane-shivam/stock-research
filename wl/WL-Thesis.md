@@ -2822,3 +2822,16 @@ Strengthens: overdue bills collected; export volume up; quartz above 30,000 tonn
 Breaks: another half of negative operating cash; larger write-offs; orders on more mines; second plant later than Q2 FY28; new loans to Midwest Energy.
 Linked entities: Midwest Energy, Andhra Pradesh Mineral Development Corporation, Best Cheer, Triveni, AGI Greenpac, Bharat Petroleum, Nayara Energy, Pokarna, Sibelco, Lundhs.
 Open threads: mine reopening (estimate ran out about 23 Dec 2026); Q3 results by mid-Feb 2027; second plant Jul–Sep 2027; promoters at 75% by Oct 2028; working permit to 3 Apr 2029.
+
+## GMDCLTD | tier 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: A state-owned lignite miner whose two main mines, 74% of FY26 tonnes, are near their end by CARE's dates, while 23% of FY24 to FY26 budgeted capex was spent. The company gives one of them, Bhavnagar, about 15 years.
+KPIs:
+1. Lignite sold: 7.88 Mt FY26; 4.46 Mt H1 FY27; 0.77 Mt Oct 2026; FY27 target 9.7 Mt
+2. Mining result per tonne: ₹948 Q2 FY27; ₹771 FY26
+3. Stripping cost per tonne: ₹2,117 Q2 FY27; ₹1,386 FY26
+4. Capex: ₹296 cr H1 FY27; plan needs about ₹2,190 cr a year
+5. Thermal output: 51.7m units Oct 2026; 102.4m Sep
+Strengthens: first lignite from Lakhpat; Baitarani coal sold by Mar 2027; regulator accepts plant repair cost; Bhavnagar life of 15 years confirmed.
+Breaks: lignite below 7 Mt a year; Mata no Madh ends unreplaced; a call on the ₹1,637 cr coal-block guarantees; result per tonne back under ₹771.
+Linked entities: Government of Gujarat (74%), GUVNL, GSECL, GSFS, GIPCL, JK Cement, Goldcrest, NLC India, Coal India, Bukit Asam.
+Open threads: Q3 results about mid-Feb 2027; Baitarani first coal Jan-Mar 2027; GIPCL contract and Valia fuel price 2027; CARE note Sep 2027.
