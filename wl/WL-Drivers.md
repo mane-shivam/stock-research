@@ -44,6 +44,7 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (POONAWALLA): RBI rate rises: negative, since borrowings of Rs58,865 cr reprice before margins adjust. A 0.50-point rise costs Rs74 cr a year if a quarter reprices and Rs294 cr if all does, against first-half profit of Rs683 cr.
 - 2026-12-23 map (INDUSINDBK): Credit cost and deposit cost (down = good): provisions fell Rs1,409 cr on the year in the Sep 2026 quarter, 63% of the profit swing; margin is 3.23% with CASA at 27.93%. Micro and vehicle arrears and RBI rates decide both.
 - 2026-12-23 map (NORTHARC): RBI repo rate: up is negative. About 63% of Rs14,107 cr debt is not fixed-rate, so each 50 bp adds about Rs44 cr a year to funding cost before loans reprice. Consumer-loan overdue levels are the second driver.
+- 2026-12-24 map (SOUTHBANK): Falling rupee gold hurts (24.3% of loans, about 70% loan-to-value); RBI rate rises help first, as 23% of loans reprice next day, then hurt as Rs1,37,279 cr of deposits reprice (0.25 points is about Rs343 cr a year).
 
 ## G3. Payments, insurance and health-fintech
 - Watch: NPCI and UPI rules, RBI payment-aggregator norms, IRDAI commission and distribution rules.
@@ -104,6 +105,8 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (CUMMINSIND): Data-centre and backup-power demand: up is positive. It is about 12-14% of revenue and leads domestic power generation (Rs4,758 cr in FY26). Input costs are the counterweight: 1 point of gross margin is about Rs33 cr a quarter.
 - 2026-12-23 map (SKIPPER): Power Grid capex: more tower awards lift volumes, at 57-60% of FY26 sales on rating-agency estimates. Against it: steel and zinc rises on the 30-35% of contracts at fixed price, and shipping delays (H1 FY27 exports down 49%).
 - 2026-12-23 map (CLEANMAX): Grid access and interest cost decide how much contracted power turns into cash: units sold rose 66% in H1 FY27, but Bikaner-II was cut back 48% in Q2, and each 1 point on floating debt costs about Rs80 cr a year. Data-centre demand is the upside.
+- 2026-12-24 map (AEGISLOG): LPG supply and import volume: scarcity lifts distribution margin but cuts terminal tonnes. Each Rs 1,000 a tonne on 1 million tonnes a year moves operating profit by Rs 100 cr; a fall from Rs 7,000 to Rs 4,000 would take about 14% off the last 12 months' Rs 2,069 cr.
+- 2026-12-24 map (SJVN): Tariff orders and river flow drive income: two Satluj hydro stations made 72% of FY26 units. A cut in Buxar's final tariff hurts (Rs1,337 cr of cost under review). A half-point rise in interest rates costs about Rs156 cr a year before tax.
 
 ## G6. Defence, aerospace and shipbuilding (older notes here also cover G17 electronics and G18 capital goods)
 - Watch: Defence Ministry and DAC approvals, export orders, aerospace OEM build rates, the domestic capex cycle, raw-material prices.
@@ -241,6 +244,7 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (SAREGAMA): Paid music streaming: more paying users or higher platform rates raise licence fees (61% of FY26 sales) at a 53% music segment margin; higher film-music rights prices cut the other way.
 - 2026-12-23 map (CARTRADE): Carmaker advertising and used-vehicle volumes: up is good. Consumer portals were 39%, auctions 33% and OLX 28% of FY26 revenue. In Q2 FY27 consumer growth slowed to 4% while OLX rose 26%.
 - 2026-12-23 map (BLACKBUCK): Truck activity and the FASTag fee: more toll spend helps, a fee cut hurts. Payments partners paid 42.5% of FY24 revenue, one bank 33.5%; the fee was cut from 1.5% to 1.0% in Apr 2022.
+- 2026-12-24 map (ETERNAL): Quick-commerce demand and rivals' discounting: more orders per store help, price wars hurt. Blinkit is 79% of sales and earned Rs28 contribution an order (Sep 2026 quarter); Rs5 less an order would cut about Rs199 cr a quarter, more than its Rs184 cr adjusted profit.
 
 ## G14. Telecom and digital infrastructure
 - Watch: tariff changes, AGR and spectrum decisions, TRAI orders, subscriber data.
@@ -284,6 +288,7 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 
 ## G17. Electronics, durables and engineered components
 - 2026-12-23 map (SYRMA): Component supply: long lead times (36-42 weeks) and a 3-5% raw-material cost push hurt SYRMA by delaying shipments and tying up cash (inventory Rs 1,570 cr, Sep 2026); easing helps turn the Rs 7,420 cr order book into sales.
+- 2026-12-24 map (AVALON): US customer orders and stocking: US buyers are 61% of FY26 sales. When they cut stock in FY24, sales fell 8.2% and operating profit 44%, because 45-50% of costs below gross margin are nearly fixed. US duty decides whether work sits in India or Atlanta.
 
 ## G18. Capital goods and machine tools
 - 2026-12-23 map (INOXINDIA): Global cryogenic project orders (space, LNG, industrial gas) up is good: Rs2,268 cr book, 72% export, about half space. Stainless steel, freight or customer delays up is bad: Q2 FY27 margin fell to 19.5% from 21.8%.
