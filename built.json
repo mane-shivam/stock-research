@@ -33,7 +33,8 @@
 },
 "transformers-and-rectifiers-india": {
 "built": "2026-12-17",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T23:15Z"
 },
 "hindustan-aeronautics": {
 "built": "2026-12-25",
@@ -52,7 +53,8 @@
 },
 "sona-comstar": {
 "built": "2026-12-17",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T23:15Z"
 },
 "hdfc-bank": {
 "built": "2026-12-25",
@@ -64,7 +66,8 @@
 },
 "parag-milk-foods": {
 "built": "2026-12-17",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T23:15Z"
 },
 "action-construction-equipment": {
 "built": "2026-12-23",
@@ -803,7 +806,8 @@
 "ptc-industries": {
 "built": "2026-12-23",
 "checked": "2026-12-23",
-"errors": 12
+"errors": 12,
+"wip": "2026-12-24T23:15Z"
 },
 "nephrocare-health-services": {
 "built": "2026-12-23",
