@@ -280,24 +280,18 @@ Breaks: yarn falls behind cotton; export rebate or cotton duty waiver lapses; et
 Linked entities: H&M (12.67% of parent sales), Primark, Walmart, GAP, Matalan, IndianOil, BPCL, HPCL; Pearl Global, SP Apparels, Gokaldas, Vardhman; Shenzhou, Crystal, Gildan, Eclat.
 Open threads: 31 Dec 2026 rebate and cotton waiver end; 5 and 25 Jan US duty; 7 Jan ethanol hearing; December quarter results; March 2027 chairman's term ends; Apr–Jun 2027 Odisha; Jul–Sep 2027 Perundurai.
 
-## PGIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
-
-Why on the list: Pearl sews clothes in five countries for overseas brands and profit has grown faster than the cash left over. First-half FY27 profit was ₹225 crore and operating cash ₹4.87 crore.
-
+## PGIL | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Garment maker in five countries whose profit has outrun its cash. H1 FY27 profit was ₹225 cr on ₹4.87 cr of operating cash. Bangladesh, 59% of capacity, then raised its lowest wage 36%.
 KPIs:
-1. Receivables: ₹795 crore, Sep 2026 (₹407 crore, Mar 2026)
-2. Net debt with leases: ₹669 crore, Sep 2026 (₹238 crore, Mar 2026)
-3. Operating margin: 10.1%, Q2 FY27
-4. Pieces shipped: 4.36 crore, first half FY27 (3.71 crore a year earlier)
-5. Sales: ₹3,330 crore, first half FY27 (FY27 target above ₹6,000 crore)
-
-Strengthens: receivable days back near 30 by Mar 2027 without more borrowing or factoring; double-digit Indian margin; Guatemala breaks even.
-
-Breaks: receivables stay high or fall only through factoring; Bangladesh stoppage or steep wage rise; higher US duties; more promoter sales.
-
-Linked entities: Seth family (promoters); buyers Gap, Kohl's, PVH, Muji; peers Gokaldas Exports, KPR Mill, Crystal International. Suppliers not named.
-
-Open threads: US duty comments and hearing, 5 and 25 Jan 2027; December quarter, early 2027; ₹225 crore of Bangladesh plant in use and Chengalpattu consent, by 31 Mar 2027; FY27 results, about May 2027; Bangladesh wages and EU-India agreement, through 2027; fabric plant, early 2028.
+1. Receivable days 50 (company, Sep 2026; 30 in March)
+2. Operating margin 10.1% (Q2 FY27)
+3. Parent margin 3.0% (Q2 FY27)
+4. Net debt with leases ₹669 cr (Sep 2026; ₹238 cr in March)
+5. Pieces shipped 4.36 cr (H1 FY27, +17.5%)
+Strengthens: receivable days below 50 by March 2027 without more bills sold to banks; margin held at 10% under the new wage; Indian margin in double digits.
+Breaks: days stay at 50 or more; margin falls 3 points or more after January 2027; ICRA downgrade (debt with leases 2.1x operating profit, trigger 1.8x sustained); longer stoppage in Bangladesh.
+Linked entities: Gap, Kohl's, Muji, PVH, Primark, STYLEM, KPR Mill, SP Apparels, Gokaldas, Crystal, Youngone.
+Open threads: export tax rebate ends 31 Dec 2026; US duty hearing 25 Jan 2027; December quarter results; ₹225 cr plant in use by 31 Mar 2027; auditor term ends with FY27; fabric plant Dec 2027 to early 2028.
 
 ## NEOGEN | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
 Why on the list: a growing bromine and lithium maker is paying for a ₹1,795 cr battery build with loans and new shares (first budget about ₹450 cr in early 2023, for a smaller plan); five years of profit (₹194 cr) came with −₹94 cr of operating cash.
@@ -358,21 +352,18 @@ Breaks: FY27 standalone sales miss ₹3,200 cr; debt keeps rising; new share iss
 Linked entities: Mamtora family (parent group); customers Power Grid, GETCO, RRVPNL, NPCIL; one unnamed buyer is 35.9% of FY26 sales; licensor Fuji Electric; peers CG Power, Siemens Energy India, Hitachi Energy India, Atlanta, Voltamp.
 Open threads: Jan to Feb 2027 Q3 results; by Mar conductor and bushing plants; Apr to Jun Chiyada and tank plants; May FY27 accounts; mid-2027 US order; by Apr 2028 HVDC and Moraiya.
 
-## DATAPATTNS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
-
-Why on the list: Designs its own defence electronics and earned a 40.4% operating margin in FY26. State buyers pay slowly: 18% of FY22 to FY26 profit became operating cash.
-
+## DATAPATTNS | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Own-design defence electronics at a 40.4% FY26 margin; only 18% of FY22 to FY26 profit became operating cash because bills fall due after acceptance.
 KPIs:
-1. Sales: ₹249 cr, down 38.7% (H1 FY27); guidance needs ₹860 to ₹907 cr in H2
-2. Operating margin: 25.2% (H1 FY27); FY27 guidance 35 to 40%
-3. Receivables: ₹500 cr (Sep 2026), from ₹728 cr (Mar 2026)
-4. Operating cash: ₹110 cr (H1 FY27)
-5. Orders in hand, company count: ₹1,742 cr (Nov 2026)
-
-Strengthens: ₹956 cr of negotiated orders signed; cash stays positive as sales recover; BrahMos seeker production order.
-Breaks: December quarter well under ₹300 cr; FY27 growth misses 20 to 25%; receivables climb again; orders slip past Mar 2027.
-Linked entities: Rangarajan promoter group (42.41%); customers Ministry of Defence, DRDO, BEL (also a rival), HAL, BrahMos Aerospace, ECIL; peers Astra Microwave, Centum; unit ST Advanced Composites. Suppliers not named.
-Open threads: by Jan 2027 negotiated orders and Tejas Mk1A contract; Feb Q3 results; by Mar seeker order, jammer pod test and capex budget; May FY27 results; mid-2027 annual report; 2027 Crisil and ICRA reviews.
+1. H2 FY27 sales: needs ₹860 to 907 cr (H1 ₹249 cr).
+2. Receivables ₹500 cr, Sep 2026 (₹728 cr, Mar).
+3. Company cash cycle 374 days, Sep 2026 (target 320 to 340).
+4. Orders in hand ₹1,742 cr, Nov 2026, plus ₹956 cr negotiated.
+5. Operating margin 25.2% in H1 FY27 (guidance 35 to 40%; Crisil line 30%).
+Strengthens: ₹956 cr signed; seeker production order; Mk1A avionics contract; second half-year of positive cash after capex as sales recover; formal AMCA award.
+Breaks: H2 sales well short of ₹860 cr; cash cycle above 374 days; past-due bills above ₹54 cr; FY27 margin below 30% (Crisil trigger; H1 already below); guarantees (₹678 cr) called.
+Linked entities: customers DRDO, BEL, HAL, BrahMos, ECIL, MoD, IMD; rivals Astra Microwave, BEL, Axiscades (seekers), Zen; AMCA partners Bharat Forge, BEML; board maker Micropack.
+Open threads: order signings and Mk1A by Jan 2027; December quarter Feb 2027; jammer flight, seeker order, capex budget by Mar 2027; FY27 results May 2027; any Micropack purchases in FY27 report.
 
 ## SANSERA | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
 
