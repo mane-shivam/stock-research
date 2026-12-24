@@ -197,15 +197,11 @@ Brokers (30 days): Kotak IE downgrade to Reduce, TP 4,600 (16 Dec); Macquarie an
 Linked entities: TVS Holdings (parent), Bajaj Auto, Hero MotoCorp, Ather, Ola (peers).
 Open threads: T46.
 
-From the business file (23 Dec 2026):
+From the business file (24 Dec 2026):
 KPIs:
-1. Parent operating margin: 13.0% (Q2 FY27; FY26 12.9%).
-2. Parent cash after plant, interest and leases: ₹1,724 cr (H1 FY27; year earlier ₹1,932 cr).
-3. Parent borrowings: ₹5,463 cr (Sep 2026; March ₹3,134 cr).
-4. Investments in subsidiaries and associates: ₹1,937 cr (H1 FY27).
-5. FADA two-wheeler share: 18.31% (Nov 2026; 17.50% a year earlier).
-Breaks: parent borrowings above ₹5,463 cr; investments above guidance; supplier credit reversing (it gave ₹2,323 cr in H1); wider Norton UK losses (£60.88 million, FY26); losing the ₹152.54 cr customs appeal.
-Linked entities: TVS Holdings (parent, 50.26%); TVS Credit, Norton, Harita ARC; Mottu, BMW Motorrad, Hyundai; Lucas-TVS; peers Bajaj Auto, Hero MotoCorp, Eicher, Honda, Ather. No supplier named.
+1) Parent operating margin 13.0% (Q2 FY27); FY26 12.9%, 11.0% without grants. 2) Parent leftover cash Rs 1,724 cr (H1 FY27) v 1,932. 3) Norton and e-bike loss before tax Rs 1,076 cr (FY26) v 791. 4) Parent borrowings Rs 5,463 cr (Sep 2026) v 1,235 in March without preference shares. 5) Domestic two-wheeler dispatches +9.6% (Nov 2026).
+Breaks: margin falls as grants fall; H2 investments again above leftover cash; court restrains family shares; brake rule final without price recovery.
+Linked entities: TVS Holdings, TVS Credit, Norton, Home Credit India, Mottu, SEDEMAC, India Nippon, Fiem, Gabriel; peers Bajaj Auto, Hero, Eicher, Honda, Ather.
 
 ## MOTHERSON | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
 
@@ -1832,3 +1828,24 @@ Strengthens: paid Zaynich sales in India and the US; FY27 operating cash of ₹4
 Breaks: margin below 17.0% as launch costs rise; no US Zaynich launch by March 2027; the ₹1,055 cr development asset delayed again; pledges rising; a large ransomware cost.
 Linked entities: Khorakiwala family and trusts (49.32%); Wockhardt UK, Pinewood, Wockhardt Bio; NHS, Funed and Biomm (Brazil); Jemincare, Serum Life Sciences UK; lenders Tata Capital, Axis Finance, STCI. Novo Nordisk (insulin).
 Open threads: ransomware follow-up (early 2027); Q3 results (early 2027); US launch (31 March 2027); FY27 results (about May 2027); loan date (20 June 2027); insulin capacity (mid 2027).
+
+## ETERNAL | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Blinkit's adjusted loss has turned to a small profit while the whole group's cash after stores, leases and interest has worsened. Stores are to go from 2,751 to about 5,000 by March 2028.
+KPIs: (1) group cash after stores, leases, interest: −₹2,039 cr H1 FY27 (−₹1,096 cr); (2) Blinkit contribution/order ₹28.03, Q2 FY27 (₹24.34; peak ₹30.25 Q3 FY26); (3) Blinkit stores 2,751, NOV/store/day ₹9.02 lakh, Sep 2026; (4) food NOV +21.5% at 5.5% margin, Q2 FY27; (5) stated cash ₹16,475 cr, Sep 2026.
+Strengthens: contribution/order passes its ₹30.25 peak as stores reach 3,500 by 31 Mar 2027; supplier dues (₹5,872 cr) fall without stated cash falling; District breaks even by June 2027.
+Breaks: contribution/order back at ₹24.34; store cost guide raised again from ₹2.5 cr; H2 FY27 cash use above H1's; new Blinkit licence suspensions after 3 Dec 2026.
+Linked entities: Info Edge (12.38%); Blink Commerce, Hyperpure (subsidiaries); Swiggy, Zepto, Flipkart Minutes (rivals); Mygate (stake).
+Open threads: Dec quarter results about late Jan 2027; 5% delivery GST since 1 Nov 2026; Bhiwandi and Pune licences; GST claims ₹553 cr.
+
+## INDSWFTLAB | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: API maker turned finished-dose exporter. Medicines, not deposits, now earn the profit; cash has yet to follow.
+KPIs:
+1. Pre-tax profit without other income: ₹36.4 cr (Q2 FY27)
+2. Operating cash: −₹34.7 cr (H1 FY27)
+3. Customer bills: ₹245.1 cr, 104 days (Sep 2026); aim about 60
+4. Ezetimibe with atorvastatin: about ₹58 cr, 24% of sales (Q2 FY27)
+5. Sales: ₹431.9 cr, +36.3% (H1 FY27); FY27 guide above 50%
+Strengthens: second-half cash inflow; clarithromycin approval; two new contract customers; Synthimed part-sale.
+Breaks: combination drug falls after stocking; parent margin on sales below 16.4%; more investments or related-party advances; Samba slips past early 2028.
+Linked entities: Synthimed, Essix, Viatris, Tiefenbacher, Manx, Arrotex; peers Marksans, Ajanta, Akums.
+Open threads: Q3 results about Jan-Feb 2027; Behra ₹15.54 cr and warehouse by about May 2027; 4.6m warrants (₹67.62 cr) to March 2028; status of ₹62.9 cr society loan; ₹25.4 cr of unnamed related-party advances; section 187 compounding.
