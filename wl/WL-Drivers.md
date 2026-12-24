@@ -135,6 +135,11 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (ZENTEC): Government release of simulator and counter-drone orders: Rs 713-813 cr of sales is needed in H2 FY27 against Rs 487 cr in H1, and three customers were 57% of FY26 sales, so one delayed order moves the year.
 - 2026-12-23 map (UNIMECH): Engine and airframe output drives tooling (67% of H1 FY27 sales), delivered within a quarter, so cuts show fast; 75.6% of FY26 sales were billed in the US and tariffs took about Rs 15 cr off Q4 FY26 sales.
 - 2026-12-24 map (APOLLO): Defence approvals and orders: up is positive. A naval mine order due by March 2027 could lift the Rs1,765 cr book to Rs4,500-5,000 cr. Slow payment is the drag: stock and customer bills were Rs1,549 cr at Sep-26 against Rs1,185 cr of 12-month sales.
+- 2026-12-24 map (ASTRAMICRO): Indian radar orders and HAL's Tejas schedule: on-time acceptance lifts sales. The Rs1,844 cr Uttam order is 47% of the Sep 2026 parent order book. A slip hurts, as stock of Rs807 cr is already built and borrowings are Rs486 cr.
+- 2026-12-24 map (AXISCADES): Akkodis stage-two closing: Rs504 cr after tax due Feb 2027 against Rs624 cr of borrowings, Rs369 cr of them short-term (Sep 2026). On-time cash cuts debt; a slip past 31 Mar 2027 hurts. Indian missile orders drive sales.
+- 2026-12-24 map (AZAD): Global gas and steam turbine orders drive blade demand: energy, oil and gas was 81.1% of H1 FY27 sales and exports 88.0%. Sales follow only once customers approve the new plants' lines.
+- 2026-12-24 map (CENTUM): Indian defence and space orders plus one unnamed chip-equipment customer (over Rs100 cr in FY26) drive sales; scarce parts tie up cash. Order book Rs1,952 cr, inventory Rs538 cr at September 2026.
+- 2026-12-24 map (PTCIL): Aircraft build rates and Indian defence titanium orders fill Aerolloy's new furnaces, the source of 67% of FY26 profit; gains depend on customer qualification and imported titanium sponge.
 
 ## G7. Autos, forgings, bearings and components
 - Watch: monthly auto sales, US Class 8 truck orders, European car production, EV policy and incentives, rare-earth supply, steel and aluminium prices, EUR/INR.
@@ -164,6 +169,9 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (BOSCHLTD): Indian vehicle output sets sales: automotive was 88.9% of FY26 sales. Higher output helps. Dearer aluminium and a stronger euro hurt: goods bought from the German parent equal 21.2% of sales, and automotive margin fell to 13.8% from 15.5% in Q2 FY27.
 - 2026-12-23 map (CRAFTSMAN): Aluminium price and car and two-wheeler output: aluminium parts were 61.8% of Q2 FY27 sales. Sharp metal rises hurt until customers pay; one point of that segment's margin is about Rs 18 cr a quarter. Higher output helps. Net debt of Rs 3,397 cr adds risk.
 - 2026-12-23 map (TIINDIA): Steel coil price and vehicle output set the parent: materials are 62.4% of sales, and a 1% cost rise not passed on takes Rs 53 cr, about 5% of parent pre-tax profit. Grid orders at CG Power help; electric-vehicle losses (Rs 146 cr in Q2 FY27) hurt.
+- 2026-12-24 map (ENDURANCE): Indian two-wheeler output, led by Bajaj Auto (35% of FY26 income): growth lifts sales, a drop hurts. Dearer aluminium, diesel and gas thins the margin, which fell to 11.7% in the Sep 2026 quarter from 13.3%.
+- 2026-12-24 map (MOTHERSON): Global car and truck output: cuts at Volkswagen group (17% of H1 FY27 sales) hurt, while US truck and Indian growth helps wiring. One point of margin on a quarter's sales is about Rs 383 cr of operating profit.
+- 2026-12-24 map (TVSMOTOR): Indian two-wheeler demand and exports (25.8% of H1 FY27 parent sales) drive volume; metal costs, at 73% materials to sales, and Norton losses (Rs723 cr in FY26) hold profit back.
 
 ## G8. Pipes, metals and recycling
 - Watch: steel, nickel and lead prices, oil and gas line-pipe tenders, anti-dumping and import duties, battery-waste rules.
