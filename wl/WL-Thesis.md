@@ -267,24 +267,18 @@ Linked entities: Desai family (promoters); customers Baker Hughes, Milliken, Sau
 
 Open threads: December quarter, early 2027; BASF company, two contract announcements, semiconductor block and agrochemical supply, Jan to Mar 2027; year-end targets, 31 Mar 2027; stock normal, about Apr 2027; FY27 results, about May 2027; research centre, Jul to Sep 2027; BASF operations, 2028.
 
-## KPRMILL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
-
-Why on the list: KPR keeps both the spinner's and the garment maker's margin but carries stock for every step. Operating profit after depreciation was ₹1,078 crore in FY22 and ₹1,052 crore in FY26 while shareholders' funds rose 79%.
-
+## KPRMILL | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: KPR owns every step from yarn to garment, so the cotton cycle shifts profit between them. The September 2026 quarter, best margin of the last twelve, looks like a yarn gain: parent profit after depreciation +₹157 crore, whole textile segment +₹129 crore.
 KPIs:
-1. Operating margin: 25.7%, Q2 FY27 (17.6% to 21.9% in the previous 11 quarters)
+1. Operating margin: 25.7%, Q2 FY27 (17.6% to 21.9% in previous 11 quarters; about 29%, Q2 FY22)
 2. Return on capital: 17.9%, FY26 (29.4%, FY22)
 3. Garments sold: 4.08 crore pieces, Q2 FY27, up 4%
 4. Yarn and fabric rate: ₹307 a kilo, Q2 FY27
 5. Sugar segment profit: ₹73 crore, Q2 FY27
-
-Strengthens: margin holds near 25.7% after dearer cane; projects finish on time; Odisha land and buyers confirmed.
-
-Breaks: margin returns to the old range; export rebate or cotton duty exemption lapses; higher US duty; Perundurai processing slips again.
-
-Linked entities: founders Ramasamy, Sigamani, Nataraj; buyers H&M, Primark, Walmart, GAP (last two by management's account); peers Pearl Global, Gokaldas Exports, Vardhman Textiles.
-
-Open threads: rebate, duty exemption and first two projects, 31 Dec 2026; US duty comments and hearing, 5 and 25 Jan 2027; December quarter, early 2027; three projects and chairman's term, by Mar 2027; Odisha, Apr to Jun 2027; Perundurai, Jul to Sep 2027; EU forced-labour ban, 14 Dec 2027.
+Strengthens: margin holds on dearer cotton; garment pieces grow; projects on time; EU duty goes to zero.
+Breaks: yarn falls behind cotton; export rebate or cotton duty waiver lapses; ethanol loss exceeds sugar gain (grain has 91% of 2026-27 tender); Perundurai slips.
+Linked entities: H&M (12.67% of parent sales), Primark, Walmart, GAP, Matalan, IndianOil, BPCL, HPCL; Pearl Global, SP Apparels, Gokaldas, Vardhman; Shenzhou, Crystal, Gildan, Eclat.
+Open threads: 31 Dec 2026 rebate and cotton waiver end; 5 and 25 Jan US duty; 7 Jan ethanol hearing; December quarter results; March 2027 chairman's term ends; Apr–Jun 2027 Odisha; Jul–Sep 2027 Perundurai.
 
 ## PGIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 
@@ -1602,18 +1596,18 @@ Breaks: The new Andhra plant misses December 2027. Aerospace growth falls below 
 Linked entities: Promoter J K Investors; subsidiaries JK Maini Precision and JK Maini Global Aerospace; venture Raymond UCO Denim; customers Safran and Pratt & Whitney; suppliers not named; peer Sundram Fasteners.
 Open threads: Early 2027: Q3 aerospace and aftermarket sales. Jan to Mar 2027: guide vane sales. By July 2027: ₹80 cr warrant deposit matures. Jan 2028 and May 2028: warrant windows end.
 
-## SHAILY | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
-Why on the list: Pen injectors have overtaken home-furnishing parts, so growth is large but narrow. One unnamed customer was 45.66% of FY26 sales. Two audited reports give different FY25 figures for the largest customer.
+## SHAILY | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Sales outside the largest customer rose from ₹158 cr (FY23) to ₹538 cr (FY26), mostly pens; that customer, at ₹452 cr, is back near its FY23 level. Little cash is left after building plants.
 KPIs:
-1. Healthcare sales: ₹317.5 cr (H1 FY27; H1 FY26 ₹175.7 cr)
-2. Devices delivered: 1.94 crore (H1 FY27; FY27 target above 3.6 crore)
-3. Largest customer: 45.66% of sales (FY26)
+1. Healthcare sales: ₹175 cr (Q2 FY27; ₹99 cr a year earlier)
+2. Devices: 1.04 crore (Q2 FY27); FY27 aim above 3.6 crore, H1 1.94 crore
+3. Operating margin: 30.4% (Q2 FY27)
 4. Cash after plant, interest and leases: ₹13.88 cr (H1 FY27; FY26 ₹23.52 cr)
-5. Net receivables: ₹273.91 cr (Sep 2026; Mar 2026 ₹214.81 cr)
-Strengthens: The FY25 customer figure is reconciled. The second new pen line passes qualification. Receivables are collected.
-Breaks: FY27 deliveries miss 3.6 crore. Healthcare sales fall below ₹175 cr a quarter. Pen prices fall more than the 15% management plans for. Promoters sell more shares.
-Linked entities: Promoters the Sanghvi family; subsidiaries in the UK, Dubai and Abu Dhabi; names listed by the company: IKEA, Dr Reddy's and Sanofi; suppliers not named; peer Ypsomed.
-Open threads: Early 2027: Q3 devices against 1.04 crore. Jan to Mar 2027: first chip-tray shipments. During 2027: Abu Dhabi funding and any use of the ₹500 cr share authority. By March 2028: Abu Dhabi plant selling.
+5. Net customer bills: ₹273.91 cr (Sep 2026; Mar 2026 ₹214.81 cr)
+Strengthens: second pen line sells at speed; an owner of new drugs signs; bills are collected.
+Breaks: devices stay near 1 crore a quarter; margin falls as pen prices drop; Abu Dhabi phase 1 costs more than ₹350 cr; promoters sell again.
+Linked entities: Sanghvi family; IKEA, Dr Reddy's, Orbicular, Hindustan Unilever; Abu Dhabi Investment Office; HDFC Bank, SBI; Ypsomed, SHL, Stevanato, All Time Plastics, Poly Medicure.
+Open threads: second line start; Q3 results Feb 2027; chip trays Jan–Mar 2027; use of the AED 1 crore parent loan (24 Dec 2026) and later-phase cost; corrected FY25 customer figure Sep 2027; Abu Dhabi supply Apr–Jun 2028.
 
 ## SHILPAMED | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
 Why on the list: Profit has recovered but capital is still waiting for a return. Unfinished plant and development assets were ₹1,051 cr in Sep 2026, 38% of shareholders' funds. Most launches that would use them are dated FY28 or later.
@@ -2824,3 +2818,16 @@ Strengthens: loss cost stays within 5% as own loans grow; borrowing cost falls b
 Breaks: loss cost passes 5%; guarantee charge climbs well above ₹102 cr a quarter; lender's capital ratio falls below 21.7% despite ₹250 cr of new equity; FY27 profit misses ₹800 cr.
 Linked entities: promoters (19.31%); Accel, Tiger Global, Ribbit; lender Whizdm Finance; Jify; partners South Indian Bank, Aditya Birla Capital, SMFG India Credit; peers KreditBee, Fibe, Kissht, Navi.
 Open threads: 27 Dec 2026 4.82 cr shares free to trade; Q3 results; by 31 Mar 2027 ₹125 cr for guarantees; May FY27 results; annual report audit-trail remark; undated: SEBI bond settlement, Capwise complaint.
+
+## MIDWESTLTD | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Black Galaxy granite quarrier (20% of the stone's output) whose buyers moved from export to India; sales grow, cash comes later, quartz runs late.
+KPIs:
+1. Operating cash: −₹7 cr H1 FY27 (FY26 +₹175 cr).
+2. Overdue bills: ₹89.8 cr, Mar 2026 (₹31.8 cr Mar 2025).
+3. Black Galaxy exports: 25,820 cubic metres FY26 (44,992 FY25).
+4. Quartz: ₹13.5 cr, about 16,000 tonnes, Q2 FY27; aim 25,000–30,000 in Q3.
+5. Second quartz plant: ₹3.5 cr of ₹130.3 cr spent, Sep 2026.
+Strengthens: overdue bills collected; export volume up; quartz above 30,000 tonnes a quarter without scrap gains; mine order lifted.
+Breaks: another half of negative operating cash; larger write-offs; orders on more mines; second plant later than Q2 FY28; new loans to Midwest Energy.
+Linked entities: Midwest Energy, Andhra Pradesh Mineral Development Corporation, Best Cheer, Triveni, AGI Greenpac, Bharat Petroleum, Nayara Energy, Pokarna, Sibelco, Lundhs.
+Open threads: mine reopening (estimate ran out about 23 Dec 2026); Q3 results by mid-Feb 2027; second plant Jul–Sep 2027; promoters at 75% by Oct 2028; working permit to 3 Apr 2029.

@@ -8,9 +8,9 @@
 "checked": ""
 },
 "kpr-mill": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T20:15Z"
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 9
 },
 "pearl-global-industries": {
 "built": "2026-12-17",
@@ -297,9 +297,9 @@
 "checked": ""
 },
 "shaily-engineering-plastics": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T20:15Z"
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 8
 },
 "oswal-pumps": {
 "built": "2026-12-17",
@@ -845,5 +845,10 @@
 "built": "2026-12-25",
 "checked": "2026-12-25",
 "errors": 10
+},
+"midwest": {
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 8
 }
 }
