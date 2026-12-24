@@ -43,9 +43,9 @@
 "checked": ""
 },
 "sansera-engineering": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T19:15Z"
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 7
 },
 "sona-comstar": {
 "built": "2026-12-17",
@@ -830,5 +830,15 @@
 "built": "2026-12-24",
 "checked": "2026-12-24",
 "errors": 6
+},
+"jubilant-ingrevia": {
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 5
+},
+"mishra-dhatu-nigam": {
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 10
 }
 }

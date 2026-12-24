@@ -391,21 +391,21 @@ Breaks: December quarter well under ₹300 cr; FY27 growth misses 20 to 25%; rec
 Linked entities: Rangarajan promoter group (42.41%); customers Ministry of Defence, DRDO, BEL (also a rival), HAL, BrahMos Aerospace, ECIL; peers Astra Microwave, Centum; unit ST Advanced Composites. Suppliers not named.
 Open threads: by Jan 2027 negotiated orders and Tejas Mk1A contract; Feb Q3 results; by Mar seeker order, jammer pod test and capex budget; May FY27 results; mid-2027 annual report; 2027 Crisil and ICRA reviews.
 
-## SANSERA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+## SANSERA | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
 
 Why on the list: Engine-part forger moving into aerospace, defence and chip-equipment (ADS) parts. Plant spending outruns operating cash: ₹708 cr short over FY22 to FY26 after interest and leases.
 
 KPIs:
 1. Cash after plant, interest, leases: −₹169 cr (H1 FY27)
-2. ADS sales, company figure: ₹309.7 cr (H1 FY27)
+2. ADS sales, company figure: ₹309.7 cr (H1 FY27); FY27 guidance ₹550 to ₹600 cr
 3. Operating margin: 19.4% (Q2 FY27)
-4. Return on capital: 12.7% (FY26)
+4. Return on capital: 12.7% (FY26); 16.0% in FY24
 5. Inventory: ₹897 cr, about 178 days (Sep 2026)
 
-Strengthens: second chip-equipment customer; stock days fall; return on capital rises.
-Breaks: capex passes ₹800 cr in FY27; borrowings rise well above ₹636 cr (Sep 2026); sales miss ₹4,250 cr; more founder selling after 8.3% on 16 Dec 2026.
-Linked entities: founding group (29.04%, Sep 2026); customers Maruti, Bajaj, TVS, Yamaha, Suzuki, Boeing, Airbus, Safran; units Fitwel, Sansera Sweden, Nichidai Sansera, MMRFIC; peers Happy Forgings, Bharat Forge, Craftsman. Suppliers not named.
-Open threads: Jan 2027 shareholding filing; US trade comments 5 Jan, hearing from 25 Jan; Q3 results; by Mar Nichidai production and loan waiver; May FY27 results; end-2027 ADS building.
+Strengthens: second chip-equipment customer; stock days fall; return on capital passes 16.0%.
+Breaks: capex passes ₹800 cr in FY27; borrowings rise well above ₹636 cr (Sep 2026); sales miss ₹4,250 cr; more founder selling after 4.92% on 16 Dec 2026.
+Linked entities: founding group (24.10% after the sale); customers Bajaj, Maruti, TVS, Yamaha, Suzuki, Cummins, Boeing, Airbus, Safran; units Fitwel, Sansera Sweden, Nichidai Sansera, MMRFIC; peers Happy Forgings, Bharat Forge, Craftsman, Ramkrishna. Suppliers not named.
+Open threads: Jan 2027 shareholding filing; US trade hearing 25 Jan and parts quota; Q3 results; by Mar Nichidai production and loan waiver; May FY27 results; end-2027 ADS building.
 
 ## SONACOMS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 
@@ -2771,3 +2771,19 @@ Strengthens: return on equity holding 14.16%; return on managed assets steadily 
 Breaks: return on managed assets staying below 2.5%, Crisil's downgrade test; borrowing cost above 9.41%; bad personal loans above ₹228 cr.
 Linked entities: Bhupinder Singh group (19.38%); KKR (6.51%); InCred Wealth, InCred Techinvest (founder's firms, borrowers); Bajaj Finance, Poonawalla, SBFC (peers).
 Open threads: 6 Jan 2027 Avantha claim hearing; 12 Jan and 13 Mar 2027 anchor shares free to trade; by about 30 Jan 2027 board-rights vote; by 31 Mar 2027 ₹706.7 cr into the lender; May 2027 ₹400 cr bonds due; June 2027 UK student rule.
+
+## JUBLINGREA | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Capital goes into speciality chemicals (81% of FY26 segment profit), but ₹85 cr of the ₹131 cr rise in H1 FY27 EBITDA came from bulk acetyls. Two contracts moved in Dec 2026.
+KPIs: 1) Speciality EBIT ₹110 cr, Sep 2026 qtr (₹109-113 cr for three quarters). 2) Intermediates EBITDA margin 11.4%, Q2 FY27 (4.4% FY26). 3) Return on capital 10.3%, FY26 (aim 17-20%). 4) Half-year cash after plant, interest, leases -₹27 cr, Sep 2026. 5) Promoter pledge 9.30%, Sep 2026: 35 lakh shares for Jubilant MotorWorks, 32 lakh for Jubilant Enpro.
+Strengthens: speciality EBIT clearly above ₹113 cr with acetyls lower; first crop-contract payment received; B3 plant at 70%; cost and start date for the personal-care plant.
+Breaks: speciality margin after head-office cost under 23% (about 25%, May 2026); intermediates margin near 4%; net debt/EBITDA above 1.75; crop payments not received; more pledges.
+Linked entities: Jubilant Pharmova, Jubilant Enpro, Jubilant MotorWorks, Bajaj Finance, Laxmi Organic, GNFC, Celanese, INEOS, PI, Aarti, Aether.
+Open threads: Gajraula plant (due end 2026); CP due 29 Dec, 22 Jan, 4 Mar; Q3 results (late Jan-early Feb 2027); new CFO; FY27 EBITDA ₹750-800 cr; Zettaone payment Sep 2027; crop payments to 30 May 2030.
+
+## MIDHANI | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Space fell from 40.2% of sales (FY23) to 8.8% (FY26) and tendered defence work replaced it. Sales rose 38.6% but operating margin went from 29.5% to 19.7%. Space orders have returned.
+KPIs: 1) Operating margin 19.7% FY26, 16.1% H1 FY27. 2) Space 22% of order book, 1 Oct 2026. 3) Order book ₹2,164 cr, 1 Oct 2026; H1 intake about ₹409 cr against a ₹1,500 cr FY27 aim. 4) Value added ₹688 cr FY26 against ₹709 cr FY23. 5) Bills 167 days of sales, Mar 2026; private dues ₹78 cr against ₹16 cr a year earlier.
+Strengthens: margin rises as space passes 15% of sales; value added above ₹709 cr; a long contract with a foreign engine maker.
+Breaks: margin stays near 20% with more space work; book keeps falling; ₹1,000 cr plan funded mostly by loans; PTC wins volume at HAL or ISRO.
+Linked entities: Government of India (74.00%), HAL, ISRO, PTC Industries, NALCO, Azad Engineering, MTAR, Garden Reach.
+Open threads: PSLV return Jan 2027 (press); Q3 orders of ₹450 to 500 cr; Q3 results by 14 Feb 2027; metal bank by Mar 2027; capex sanction; FY27 results by 30 May 2027; two vacant board seats.
