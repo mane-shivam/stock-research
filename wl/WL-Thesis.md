@@ -2615,3 +2615,159 @@ Strengthens: tonnes above 197 thousand; FY27 revenue of ₹20,000 cr and EBITDA 
 Breaks: a large US order cancelled or delayed; liabilities falling without matching sales; gross debt staying above 1.5 times EBITDA, Crisil's review trigger.
 Linked entities: Goenka family (47.46%); EPIC (22% Saudi associate, sells to Aramco); Perma-Pipe (partner); Jindal Saw, Ratnamani (peers). US buyers are not named.
 Open threads: 31 Dec 2026 Saudi plants; early 2027 Dec quarter tonnes; 31 Mar 2027 new US LSAW (welded pipe) plant; end-2027 Aqaba plant; FY28 first US$1.8 bn order deliveries; Mar 2028 US spiral expansion.
+
+## JASH | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Jash makes gates and screens that control water. January to March gave 75% of FY26 profit and customers pay slowly. FY26 sales stood still at ₹736 cr while old unpaid bills rose 2.4 times.
+KPIs (consolidated):
+1. Sales: ₹342.4 cr, half to Sep 2026 (company target ₹875 cr for FY27)
+2. Order book: ₹1,030 cr, 1 Dec 2026 (company figure)
+3. Bills over six months overdue: ₹88.0 cr, Mar 2026
+4. Operating margin before other income: 12.9%, Sep 2026 quarter, helped by a US tariff refund
+5. Cash after plant and interest: ₹32.3 cr, half to Sep 2026
+Strengthens: FY27 sales reaching ₹875 cr; overdue bills below ₹88.0 cr; order book above ₹1,030 cr.
+Breaks: second-half sales short of the ₹532.6 cr needed; overdue bills above ₹88.0 cr; Quest Flow Controls purchase (up to ₹102.56 cr) straining cash of ₹57.0 cr (Sep 2026).
+Linked entities: Patel family (43.24%); Rodney Hunt, Waterfront, Mahr, Jash Process Equipment (units); INVENT, Rehart (partners); AVK/Orbinox (competitor).
+Open threads: Dec 2026 Houston plant award; 1 Jan 2027 Quest holders' vote; 25 Jan to 8 Feb 2027 Quest tender; 31 Mar 2027 sales target; mid-2027 overdue bills; Jan to Mar 2028 Houston start.
+
+## SPAL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: S.P. Apparels makes baby and children's clothes for overseas retailers. From FY24 to FY26 sales rose 45.2% but profit only 12.6%. Garment margin targets were met; most dated targets for newer ventures slipped.
+KPIs (consolidated):
+1. Garment operating margin, adjusted: 16.8%, half to Sep 2026 (management)
+2. Sales: ₹853.3 cr, half to Sep 2026
+3. Cash after capex, interest and leases: ₹15.3 cr, half to Sep 2026
+4. Invoices over six months old: ₹51.0 cr, Mar 2026
+5. Owed by Urban Stitch, a 40% associate: ₹71.0 cr, Mar 2026
+Strengthens: machine use in India reaching management's 80-85% (74%, Sep 2026 quarter); old invoices below ₹51.0 cr; UK arm breaking even.
+Breaks: FY27 sales short of about ₹1,900 cr, the reduced guidance; garment margin below the 15% target; Urban Stitch dues above ₹71.0 cr.
+Linked entities: Sundararajan family (59.82%); Primark, Marks & Spencer, Jockey (customers); Young Brand (unit); Gokaldas Exports, Pearl Global (peers).
+Open threads: mid-Jan 2027 Salem at 80 machines; early 2027 UK breakeven; 31 Mar 2027 sales and machine use; Apr 2027 fourth Sri Lanka factory shipping; about May 2027 old invoices and group loans.
+
+## BELRISE | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Belrise makes metal and plastic parts, mostly for two-wheelers. It raised ₹3,850 cr of new shares in 14 months, so shareholders' money grew faster than profit. The unspent part is meant mainly for acquisitions.
+KPIs (consolidated):
+1. Manufacturing operating margin: 13.52%, Sep 2026 quarter (management)
+2. Return on equity: 7.6%, 12 months to Sep 2026
+3. July 2026 share money unspent: ₹1,125 cr, Sep 2026 (monitoring agency)
+4. Cash after assets, interest and leases: minus ₹294 cr, half to Sep 2026
+5. Bills over six months past due: ₹40.9 cr, Mar 2026
+Strengthens: manufacturing margin above 13.52%; debt held below 0.8 times operating profit, Crisil's upgrade marker.
+Breaks: group margin below 10% or debt above 1.8 to 2 times operating profit, Crisil's downgrade markers; old bills above ₹40.9 cr.
+Linked entities: Badve family and group (61.15%); Badve Autocomps, Eximius (promoter firms to merge); Bajaj, Honda, Hero (customers); Endurance, Uno Minda (peers).
+Open threads: early 2027 Audeline (Spain) approvals and funding; Jan to Mar 2027 solar and brake orders start; Jan to Jun 2027 merger ruling; 31 Mar 2027 unspent money; Apr to Jun 2027 Dharwad plant.
+
+## SKYGOLD | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Sky Gold makes jewellery that retail chains sell under their own names. It reported ₹491 cr of profit from FY22 to FY26, yet operations used cash in each of those years. It sold ₹1,701 cr of new shares in Dec 2026 after saying no dilution was planned.
+KPIs (consolidated):
+1. Cash from operations: ₹136.7 cr, half to Sep 2026
+2. Unpaid supplier bills: ₹437 cr, Sep 2026 (₹92 cr, Mar 2026)
+3. Customer bills: ₹855.8 cr, Sep 2026
+4. Operating margin: 7.9%, Sep 2026 quarter
+5. Advance gold (customer supplies the metal): 16% of volume, Sep 2026 quarter (company)
+Strengthens: FY27 operating cash of ₹180 to 225 cr, the earlier guidance, with supplier bills no higher than ₹437 cr.
+Breaks: operating cash turning negative, which management says could happen; customer bills past due above 72.1% (Mar 2026).
+Linked entities: Chauhan brothers' group (45.79%); Malabar, Kalyan, Joyalukkas, Senco (customers); Shringar, RBZ, Utssav (peers).
+Open threads: Jan 2027 land sale; 31 Jan 2027 Dubai arm's new equity; about Feb 2027 use of the ₹1,701 cr and India Ratings review; May 2027 full-year cash; Mar 2028 capacity decision.
+
+## AVANTIFEED | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Avanti earns the gap between its shrimp feed price and the cost of fishmeal, soybean meal and wheat flour. Fishmeal cost about doubled in a year and feed profit per kilo fell. A treasury of about ₹2,540 cr supplies much of current profit.
+KPIs (consolidated):
+1. Feed profit per kilo: ₹2.86, Sep 2026 quarter
+2. Fishmeal used: ₹199 a kilo, Sep 2026 quarter (management)
+3. Other income: 46% of pre-tax profit, half to Sep 2026
+4. Cash after plant, interest and leases: ₹73.1 cr, half to Sep 2026
+5. Supplier bills: ₹522 cr, Sep 2026
+Strengthens: feed profit per kilo rising towards FY26's ₹9.94; fishmeal below ₹199 a kilo.
+Breaks: feed profit below ₹2.86 a kilo; feed sales short of management's 5,80,000 tonnes for FY27; US duty rising from about 21% (company figure).
+Linked entities: Alluri family (43.23%); Thai Union (24.21%, partner); Avanti Frozen Foods (60% unit); Waterbase, Apex, Godrej Agrovet (peers).
+Open threads: about Feb 2027 feed profit; early 2027 Andhra Pradesh feed-price mechanism, India-EU deal and US duty decision; Mar 2027 shrimp stock and supplier bills; during 2027 US duty appeal and refund claim.
+
+## KEC | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: KEC builds power lines and other projects and books sales long before cash arrives. From FY22 to FY26 it turned ₹2,031 cr of profit into ₹646 cr of operating cash. Debt filled much of the gap.
+KPIs (consolidated):
+1. Operating margin: 5.0%, Sep 2026 quarter
+2. Net debt with acceptances (supplier bills paid by banks): ₹7,793 cr, Sep 2026 (company)
+3. Interest: 63% of operating profit, half to Sep 2026
+4. Cash from operations: minus ₹400 cr, half to Sep 2026
+5. Net working capital: 155 days, Sep 2026 (company)
+Strengthens: net debt near ₹6,000 cr and working capital near 125 days by Mar 2027, both company targets; margin back above 7%.
+Breaks: margin staying below 7% (ICRA) or 7.5% (CARE), their downgrade markers; net debt above ₹7,793 cr; bills over six months old above ₹1,227 cr (Mar 2026).
+Linked entities: RPG group (50.10%); Power Grid, Adani, NTPC (customers); SAE Towers, KEC Asian Cables (units); Kalpataru, Transrail, Skipper (peers).
+Open threads: 31 Dec 2026 new cable lines; 31 Mar 2027 debt target and end of MD's term; about May 2027 full-year cash; Jul to Sep 2027 old loss-making jobs closed; FY28 to FY29 cables stake sale or listing.
+
+## KPIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Sales rose from ₹14,777 cr in FY22 to ₹27,143 cr in FY26 but the operating margin stayed at 8.1% to 8.3%. Cash fell ₹833 cr short after equipment, interest and dividends over those years. The 12 months to Sep 2026 were stronger, mostly through receivables (customers' unpaid bills).
+KPIs (consolidated):
+1. Operating margin: 8.2%, 12 months to Sep 2026
+2. Contracting profit before interest and tax: 6.8% of revenue, half to Sep 2026
+3. Cash after equipment, interest and leases: ₹1,672 cr, 12 months to Sep 2026
+4. Undisputed receivables over a year late: ₹1,234 cr, Mar 2026
+5. Water project dues: about ₹1,500 cr, Nov 2026 (management)
+Strengthens: contracting holding 6.8% through the March quarter; operating margin above 8.3%; water dues below ₹1,500 cr.
+Breaks: another half like Apr to Sep 2025, which used ₹1,146 cr; year-old receivables above ₹1,234 cr; promoter pledge above 24.56% of their holding.
+Linked entities: Munot family (promoter group 33.58%); Linjemontage (66.45% owned), Fasttel; Power Grid, Saudi Aramco (customers); KEC, Transrail, Skipper (peers).
+Open threads: 1 Jan 2027 joint MD approval; 19 Jan 2027 Supreme Court road case; early Feb 2027 results; 5 Feb 2027 ₹150 cr debentures due; 31 Mar 2027 orders against ₹35,000 to ₹36,000 cr target.
+
+## ETHOSLTD | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Sales of luxury watches are growing fast but the profit sits on the shelves as stock. From FY22 to FY26 operating cash was ₹115 cr against ₹359 cr of profit. New shares worth ₹960 cr since listing helped fill the gap.
+KPIs (consolidated):
+1. Inventory: ₹822 cr, 30 Sep 2026
+2. Operating cash: minus ₹5.7 cr, half to Sep 2026
+3. Operating margin: 12.1%, Sep 2026 quarter
+4. Same-store sales growth: 15.3%, half to Sep 2026
+5. Operating return on capital, cash excluded: 8.9%, FY26
+Strengthens: operating cash covering shop fit-outs and rent; December quarter margin above 13.1%, the year-ago level; a stay or win in the tax case.
+Breaks: inventory rising past ₹822 cr with cash still negative; margin below 12.1%; having to pay the ₹117.58 cr of disputed tax confirmed in Nov 2026, before interest and penalty.
+Linked entities: KDDL (parent, 43.07% directly); Saboo family; Silvercity (Favre Leuba, 33.88% owned); Omega, Longines, Breitling, Rimowa, Messika (brands); Titan's Helios (rival).
+Open threads: tax appeal, no date; 7 Jan 2027 vote closes on Pranav Saboo's new term; early Feb 2027 results; by 31 Mar 2027 first Hour Studio shop; 6 Oct 2027 ₹200 cr of rights-issue deposits mature.
+
+## KDDL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: The accounts are mostly Ethos, a watch retailer KDDL half owns, but the factories earn about half the segment profit. Outside owners took 34.8% of FY26 group profit. Ethos's stock absorbs most of the group's cash.
+KPIs (consolidated unless marked):
+1. Owners' profit: ₹33.9 cr, Sep 2026 quarter
+2. Factory segment margin: 23.5%, Sep 2026 quarter
+3. Operating cash: ₹13.3 cr, half to Sep 2026
+4. Inventory: ₹940.7 cr, 30 Sep 2026
+5. Three largest customers: 41.65% of parent revenue, FY26 (standalone)
+Strengthens: factory margin holding 23.5%; inventory falling below ₹940.7 cr; Favre-Leuba breaking even in FY27 (management target).
+Breaks: debt staying above 1.5 times operating profit, a stated ICRA downgrade trigger (1.7 times in FY26); Swiss losses above FY26's ₹23.5 cr; loss of a top-three customer.
+Linked entities: Saboo family (48.14%); Ethos (50.12%); Estima, Silvercity (Swiss units); Swatch, Tag Heuer, Gucci, Breitling, Amphenol, TE Connectivity, Molex (customers).
+Open threads: 25 Dec 2026 vote on a director; by Jan 2027 supply from the Eigen (metal parts) plating line; mid-Feb 2027 results; about May 2027 ICRA review and Swiss results; Ethos tax appeal, no date.
+
+## APEX | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: This shrimp exporter's profit follows the gap between export and pond prices, not tonnes sold. Tonnes fell in FY24, FY25 and FY26 while India's exports rose. US duty on past sales is only partly charged.
+KPIs (single company, no subsidiary):
+1. Tonnes sold: 2,973, Sep 2026 quarter
+2. Price less shrimp cost: ₹280 a kilo, Sep 2026 quarter
+3. Operating margin: 4.9%, Sep 2026 quarter
+4. Operating cash: minus ₹12.3 cr, half to Sep 2026
+5. Past US duty charged: ₹10.10 cr of about ₹30 cr (management's total), Sep 2026 quarter
+Strengthens: 11,500 to 12,000 tonnes in FY27 (company target); revenue above ₹1,200 cr at an 8% to 9% margin, Crisil's upgrade test.
+Breaks: December quarter tonnes below 2,754, the year-ago level; more duty charges; interest cover below 3 times, a Crisil downgrade trigger.
+Linked entities: Karuturi family (72.62%); MIT (4.17% holder); four unnamed buyers (46.3% of FY26 revenue); Avanti Feeds, Coastal Corporation, Devi Sea Foods (peers).
+Open threads: around year-end, US duty review on export rebates; 5 Jan 2027 comments close on a US tariff plan; mid-Feb 2027 results; Jan to Mar 2027 first Japan cooked shipment; spring 2027 (estimate) anti-dumping rate; summer 2027 EU trade deal in use.
+
+## ROLEXRINGS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: This maker of forged bearing rings and vehicle parts cleared its debt but missed its sales growth targets from FY23 to FY26. Sales jumped 43% in the Sep 2026 quarter, helped by a ₹18 cr US duty refund. Stock and customer bills took ₹109 cr of cash in that half.
+KPIs (single company, no subsidiary):
+1. Product sales: ₹330 cr, Sep 2026 quarter (management)
+2. Operating margin without the refund: 20.6%, Sep 2026 quarter
+3. Inventory: ₹299.0 cr, 30 Sep 2026
+4. Customer bills: ₹266.8 cr, 30 Sep 2026
+5. Automotive exports: ₹129 cr, Sep 2026 quarter (management)
+Strengthens: FY27 sales growth of 15% to 17% (company target); margin of 21% to 22% without refunds (company target); inventory below ₹299 cr.
+Breaks: product sales short of ₹120 cr a month (company's order guidance); sales below ₹1,000 cr with weaker margins, a CARE downgrade trigger; pledge above 73 lakh shares.
+Linked entities: Madeka family (54.24%); Timken, Allison Transmission, SKF (customers); Happy Forgings, Ramkrishna Forgings, MM Forgings (peers).
+Open threads: Feb 2027 results; early 2027 grid access for the late 9 MW solar plant; 31 Mar 2027 FY27 targets; first half 2027 partnership; Sep 2027 new auditor.
+
+## INCRDFIN | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: This lender's borrowings grew faster than its loans, yet return on equity stayed near 10% from FY24 to FY26. The latest half reached 14.16%. Recoveries on a closed corporate loan book gave 23% of that half's rise in pre-tax profit.
+KPIs (consolidated):
+1. Return on equity: 14.16% yearly rate, half to Sep 2026
+2. Credit losses without closed-book recoveries: ₹190 cr, half to Sep 2026
+3. Borrowing cost: 9.41%, half to Sep 2026
+4. Borrowings to equity: 3.00 times, Sep 2026
+5. Gross bad loans: 1.93%, Sep 2026
+Strengthens: return on equity holding 14.16%; return on managed assets steadily above 3%, Crisil's upgrade test (2.8% in FY26).
+Breaks: return on managed assets staying below 2.5%, Crisil's downgrade test; borrowing cost above 9.41%; bad personal loans above ₹228 cr.
+Linked entities: Bhupinder Singh group (19.38%); KKR (6.51%); InCred Wealth, InCred Techinvest (founder's firms, borrowers); Bajaj Finance, Poonawalla, SBFC (peers).
+Open threads: 6 Jan 2027 Avantha claim hearing; 12 Jan and 13 Mar 2027 anchor shares free to trade; by about 30 Jan 2027 board-rights vote; by 31 Mar 2027 ₹706.7 cr into the lender; May 2027 ₹400 cr bonds due; June 2027 UK student rule.
