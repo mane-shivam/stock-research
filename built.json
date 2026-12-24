@@ -248,7 +248,7 @@
 "checked": ""
 },
 "groww": {
-"built": "2026-12-17",
+"built": "2026-12-25",
 "checked": ""
 },
 "motilal-oswal-financial-services": {
@@ -405,7 +405,7 @@
 "checked": ""
 },
 "garden-reach-shipbuilders": {
-"built": "2026-12-23",
+"built": "2026-12-25",
 "checked": ""
 },
 "zen-technologies": {
@@ -418,7 +418,7 @@
 "errors": 2
 },
 "glenmark-pharmaceuticals": {
-"built": "2026-12-24",
+"built": "2026-12-25",
 "checked": "2026-12-24",
 "errors": 5
 },
@@ -496,7 +496,7 @@
 "checked": ""
 },
 "greaves-cotton": {
-"built": "2026-12-18",
+"built": "2026-12-25",
 "checked": ""
 },
 "nelcast": {
@@ -569,7 +569,7 @@
 "checked": ""
 },
 "gland-pharma": {
-"built": "2026-12-20",
+"built": "2026-12-25",
 "checked": ""
 },
 "blue-jet-healthcare": {
@@ -707,7 +707,7 @@
 "errors": 7
 },
 "ge-vernova-td-india": {
-"built": "2026-12-23",
+"built": "2026-12-25",
 "checked": "2026-12-23",
 "errors": 10
 },
@@ -855,5 +855,9 @@
 "built": "2026-12-25",
 "checked": "2026-12-25",
 "errors": 8
+},
+"fibe": {
+"built": "2026-12-25",
+"checked": ""
 }
 }
