@@ -2823,7 +2823,7 @@ Breaks: another half of negative operating cash; larger write-offs; orders on mo
 Linked entities: Midwest Energy, Andhra Pradesh Mineral Development Corporation, Best Cheer, Triveni, AGI Greenpac, Bharat Petroleum, Nayara Energy, Pokarna, Sibelco, Lundhs.
 Open threads: mine reopening (estimate ran out about 23 Dec 2026); Q3 results by mid-Feb 2027; second plant Jul–Sep 2027; promoters at 75% by Oct 2028; working permit to 3 Apr 2029.
 
-## GMDCLTD | tier 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+## GMDCLTD | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
 Why on the list: A state-owned lignite miner whose two main mines, 74% of FY26 tonnes, are near their end by CARE's dates, while 23% of FY24 to FY26 budgeted capex was spent. The company gives one of them, Bhavnagar, about 15 years.
 KPIs:
 1. Lignite sold: 7.88 Mt FY26; 4.46 Mt H1 FY27; 0.77 Mt Oct 2026; FY27 target 9.7 Mt
