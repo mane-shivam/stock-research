@@ -53,11 +53,13 @@
 },
 "sona-comstar": {
 "built": "2026-12-17",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T21:15Z"
 },
 "hdfc-bank": {
 "built": "2026-12-17",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T21:15Z"
 },
 "icici-bank": {
 "built": "2026-12-17",
@@ -164,7 +166,8 @@
 },
 "mcx": {
 "built": "2026-12-17",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T21:15Z"
 },
 "cohance": {
 "built": "2026-12-24",
@@ -258,7 +261,8 @@
 },
 "tata-consumer-products": {
 "built": "2026-12-17",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T21:15Z"
 },
 "persistent-systems": {
 "built": "2026-12-17",
@@ -420,7 +424,8 @@
 },
 "mankind-pharma": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T21:15Z"
 },
 "one-97-communications": {
 "built": "2026-12-23",
