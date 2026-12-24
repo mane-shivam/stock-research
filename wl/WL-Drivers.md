@@ -107,6 +107,8 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (CLEANMAX): Grid access and interest cost decide how much contracted power turns into cash: units sold rose 66% in H1 FY27, but Bikaner-II was cut back 48% in Q2, and each 1 point on floating debt costs about Rs80 cr a year. Data-centre demand is the upside.
 - 2026-12-24 map (AEGISLOG): LPG supply and import volume: scarcity lifts distribution margin but cuts terminal tonnes. Each Rs 1,000 a tonne on 1 million tonnes a year moves operating profit by Rs 100 cr; a fall from Rs 7,000 to Rs 4,000 would take about 14% off the last 12 months' Rs 2,069 cr.
 - 2026-12-24 map (SJVN): Tariff orders and river flow drive income: two Satluj hydro stations made 72% of FY26 units. A cut in Buxar's final tariff hurts (Rs1,337 cr of cost under review). A half-point rise in interest rates costs about Rs156 cr a year before tax.
+- 2026-12-24 map (GVT&D): Indian grid and HVDC awards: more is positive. Unfilled orders Rs21,443 cr, 3.0 times 12-month sales, but H1 FY27 orders were 0.93 times sales. Export orders from GE Vernova group companies matter as much: they earn 4-6 points more margin and group buyers took 29.5% of sales.
+- 2026-12-24 map (PTC): State utility payment speed and power trading volume: faster payment cuts late-payment income (Rs28.96 cr in H1 FY27 against Rs80.26 cr). H1 volume rose 18.3% but trading income slipped to Rs246.96 cr, since most new units trade on exchanges at under one paise.
 
 ## G6. Defence, aerospace and shipbuilding (older notes here also cover G17 electronics and G18 capital goods)
 - Watch: Defence Ministry and DAC approvals, export orders, aerospace OEM build rates, the domestic capex cycle, raw-material prices.
@@ -132,6 +134,7 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (VINYAS): Defence orders to makers such as HAL feed a Rs 1,430 cr book; chip lead times (18-24 weeks) and late customer bills decide how much becomes sales and cash. Materials are 80% of sales and one margin point is Rs 5.14 cr.
 - 2026-12-23 map (ZENTEC): Government release of simulator and counter-drone orders: Rs 713-813 cr of sales is needed in H2 FY27 against Rs 487 cr in H1, and three customers were 57% of FY26 sales, so one delayed order moves the year.
 - 2026-12-23 map (UNIMECH): Engine and airframe output drives tooling (67% of H1 FY27 sales), delivered within a quarter, so cuts show fast; 75.6% of FY26 sales were billed in the US and tariffs took about Rs 15 cr off Q4 FY26 sales.
+- 2026-12-24 map (APOLLO): Defence approvals and orders: up is positive. A naval mine order due by March 2027 could lift the Rs1,765 cr book to Rs4,500-5,000 cr. Slow payment is the drag: stock and customer bills were Rs1,549 cr at Sep-26 against Rs1,185 cr of 12-month sales.
 
 ## G7. Autos, forgings, bearings and components
 - Watch: monthly auto sales, US Class 8 truck orders, European car production, EV policy and incentives, rare-earth supply, steel and aluminium prices, EUR/INR.
