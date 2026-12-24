@@ -2460,3 +2460,158 @@ Strengthens: Full-year cash turns positive; the next Hydra heart valve launches 
 Breaks: Borrowings rise above ₹301.7 cr with cash still negative; margin falls below 9%, a Crisil downgrade trigger; Hydra misses EU certification by 31 Dec 2027.
 Linked entities: Kotadia family; holders Samara, NHPEA Sparkle, Invesco; distributor Eu Kon; suppliers Cambus, Insight Lifetech; peers Medtronic, Edwards, Boston Scientific, Poly Medicure.
 Open threads: Q3 results, early 2027; first shareholding pattern after listing; FY27 results, about May 2027; first Technology Development Board loan repayment, 15 Jul 2027; GST intelligence summons, 2027.
+
+## ATHERENERG | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Losses have shrunk faster than the need for cash. The Q2 FY27 pre-tax profit of ₹1.26 cr rested on ₹62.71 cr of other income.
+KPIs:
+1. Group operating profit before other income: ₹11.46 cr, Q2 FY27
+2. Group cash after plant, interest and leases: −₹621.61 cr, H1 FY27
+3. Scooter gross margin (management): 24.0%, Q2 FY27
+4. Group borrowings: ₹820.95 cr, Sep 2026
+5. Registrations: 32,818, Nov 2026
+Strengthens: a pre-tax profit without other income (Q2 FY27: about −₹61 cr); operating consent and first output at AURIC, the second factory
+Breaks: gross margin below 24.0%; borrowings above ₹820.95 cr; AURIC start moved past December 2026 after two earlier delays
+Linked entities: Hero MotoCorp (promoter, 32.01%); Hero FinCorp (buyer loans); Popular Vehicles (dealer); Gabriel India, ASK Automotive, Bright Brothers, CMR Green (suppliers); TVS, Bajaj, Ola Electric (peers)
+Open threads: 31 Dec 2026 AURIC start and Hosur's extra 6,000 a month; early 2027 Q3 results; Jan to Mar 2027 Konarc SR1 scooter launch; about May 2027 FY27 cash flow; Jul to Sep 2027 capacity of 11.4 lakh a year; about Feb 2028 ₹750 cr due on warrants (rights to buy shares); 31 Mar 2028 PM E-DRIVE subsidy ends
+
+## SGRL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: The company is building plant ahead of customers whose start dates keep slipping. From FY24 to the 12 months to Sep 2026 sales fell 27% and earnings per share fell 58%.
+KPIs:
+1. Group operating margin: 16.9%, Q2 FY27 (31.7% a year earlier)
+2. Group sales: ₹37.65 cr, H1 FY27, down 31.5%
+3. Group inventory: ₹33.5 cr, Sep 2026
+4. Group return on capital: 9.9%, 12 months to Sep 2026
+5. Group cash after plant and interest: ₹7.34 cr, H1 FY27
+Strengthens: margin back in the 24 to 28% range (management); commercial output from Block 7A at Ankleshwar; first Southeast Asian contract supplies
+Breaks: margin below 16.9%; inventory above ₹33.5 cr; Southeast Asian or European dates slip again; a large loan or share sale for the Dahej site
+Linked entities: Kothia family (promoters, 72.84%); customers and suppliers not named; DBS, Kotak, HDFC Bank (lenders); Aarti Pharmalabs, Neuland, Siegfried (larger contract makers)
+Open threads: about Feb 2027 Q3 results against sales of ₹21.1 cr a year earlier; by 31 Mar 2027 Block 7A output, European agrochemical orders and clarity on Southeast Asian supply; Apr to Jun 2027 first supplies there; mid 2027 annual report on Block 8 use
+
+## AARTIDRUGS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Plant spending of ₹894 cr over FY22 to FY26 came with sales growth of 0.76% a year. Q2 FY27 then set a sales record, mostly on price: up about 17 to 18% against about 5% for volume (management).
+KPIs:
+1. Group operating margin: 16.4%, Q2 FY27
+2. Group cash from operations: ₹65.7 cr, H1 FY27 (₹152.4 cr a year earlier)
+3. Group inventory: ₹603.1 cr, Sep 2026
+4. Group invoices over six months old: ₹128.0 cr, Mar 2026
+5. Debt service cover (earnings against loan dues): 3.72 times, FY26
+Strengthens: margin sustained above 15% (Crisil's positive marker); inventory falling from ₹603.1 cr
+Breaks: margin below 11% (Crisil's negative marker); debt service cover sustained below 2.5 times (ICRA)
+Linked entities: Pinnacle Life Science (subsidiary); Aarti Industries, Aarti Pharmalabs, Valiant Organics (related suppliers); CENABAST (Chile's state drug buyer); IOL Chemicals, Supriya, Granules, Solara (peers)
+Open threads: end 2026 anti-dumping case on Chinese salicylic acid; early 2027 Q3 results; Mar to Apr 2027 new capex plan; about May 2027 FY27 sales against ₹3,000 cr; mid-2027 Baddi tablet expansion and US inspection outcome
+
+## DEEPAKNTR | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Profit follows the phenolics spread, the gap between phenol and acetone prices and input costs. That cyclical profit must help fund ₹8,000 to ₹8,800 cr of spending from Oct 2026 to FY30 (management).
+KPIs:
+1. Phenolics margin before interest and tax: 22.5%, Q2 FY27 (FY26: 12.9%)
+2. Advanced Intermediates margin, same basis: 6.0%, Q2 FY27
+3. Group cash after assets, interest and leases: −₹138.68 cr, H1 FY27
+4. Group borrowings without leases: ₹1,657.06 cr, Sep 2026
+Strengthens: phenolics margin holds near 22.5%; Advanced Intermediates profit reaches about ₹240 cr in FY27 (management target)
+Breaks: phenolics margin back to 12.9%; Advanced Intermediates margin below 6.0%; debt above equity, management's own limit
+Linked entities: Deepak Phenolics, Deepak Chem Tech (subsidiaries); Petronet LNG (propylene); Trinseo (technology); Mahindra, Panasonic, Tata AutoComp (compound approvals, management); HOCL, INEOS, LG Chem (peers)
+Open threads: early 2027 Q3 results; 31 Mar 2027 FY27 capex of ₹1,500–1,600 cr; about May 2027 FY27 cash flow; FY28 Advanced Intermediates profit of ₹400–420 cr; FY29 polycarbonate resin start; FY30 to FY31 full chain; undated phenol and acetone anti-dumping findings
+
+## UNIMECH | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: A pool of investments became a bought business. Hobel Bellows took ₹424.80 cr of cash and gave about 65% of the H1 FY27 sales increase (management estimate).
+KPIs:
+1. Group operating margin: 39.8%, Q2 FY27
+2. Confirmed purchase orders (management): ₹266 cr of a ₹855 cr book, Sep 2026
+3. Group customer bills: ₹122.60 cr, Sep 2026
+4. Group goodwill (price paid above assets bought): ₹321.99 cr, Sep 2026
+5. Group cash after plant, interest and leases: ₹11.98 cr, H1 FY27
+Strengthens: H2 FY27 sales above ₹230.62 cr at a 38 to 40% margin (guidance); confirmed orders above ₹266 cr
+Breaks: a Hobel goodwill write-down; margin below 38%; working capital beyond the guided 150 to 160 days; top customer above 44.50% of sales (FY26)
+Linked entities: Hobel, Innomech (subsidiaries); Dheya (associate); Honeywell, FACC, Nuclear Power Corporation (customers); Kanoo (Saudi partner); suppliers not named
+Open threads: late Dec 2026 Hobel share transfer; early 2027 Q3 results and equity raise of up to ₹750 cr; Feb 2027 Hobel aerospace approval; Mar or Apr 2027 Saudi plant; about May 2027 goodwill test; about June 2027 Aurai deal; during 2027 funding of the ₹320 cr chip-equipment centre
+
+## CARBORUNIV | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Indian ceramics grew while foreign units cut profit. Sales rose 57% from FY22 to FY26 but shareholders' profit fell 42%. Russia, Germany and South Africa cost ₹318.96 cr in charges from FY25 to Sep 2026.
+KPIs:
+1. Ceramics segment margin, group: 23.2%, H1 FY27
+2. Abrasives margin, group, without a property gain: 4.5%, H1 FY27
+3. Group operating cash: ₹26.00 cr, H1 FY27
+4. Group cash outside Russia less borrowings: −₹110.35 cr, Sep 2026
+5. Group operating margin: 11.1%, 12 months to Sep 2026
+Strengthens: FY27 ceramics growth of 25–28% (guidance); operating margin of 16–17% (Crisil's upside trigger)
+Breaks: AWUKO charges above ₹198.82 cr; a new write-down of VAW, carried at ₹1,190.78 cr; debt above 1.2 times net worth (Crisil)
+Linked entities: Ambadi Investments (promoter); VAW (Russia), AWUKO, RHODIUS (Germany), Foskor (South Africa); Bloom Energy (customer); Infineon (partner); Grian Energy (power); Grindwell Norton (peer); Wendt India (associate)
+Open threads: early 2027 Q3 results and Foskor exit; Jan to Mar 2027 AWUKO liquidation; around Mar 2027 Crisil review; 31 Mar 2027 capex against ₹400 cr; Apr to Jun 2027 RHODIUS break-even; mid-2027 VAW value test; FY28 new-line sales
+
+## WINDLAS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Contract drug making is growing fast while the higher-margin (management) trade line shrinks. First-half FY27 sales rose 18.4% but profit before tax fell 1.3%, because the non-cash charge for staff stock options rose from ₹1.9 cr to ₹14.1 cr.
+KPIs (standalone):
+1. Contract sales: ₹215 cr, up 34%, Sep 2026 quarter (management)
+2. Trade generics sales: ₹36 cr, Sep 2026 quarter (management)
+3. Pre-tax margin: 8.8%, Sep 2026 quarter
+4. Stock ₹113.3 cr; supplier bills ₹318.7 cr, 30 Sep 2026
+5. Customer bills over six months overdue: ₹17.4 cr, Mar 2026
+Strengthens: trade sales above ₹36 cr a quarter; first European approval for an injection; overdue bills below ₹17.4 cr.
+Breaks: pre-tax margin below 8.5%, the low of the last 12 quarters; overdue bills above ₹17.4 cr; an adverse final order on the product line suspended in Feb 2026.
+Linked entities: Windlass family (63.31%); Akums Drugs, Innova Captab (peers). Customers and suppliers are not named.
+Open threads: 30 Dec 2026 founder-role vote result; early 2027 first quarter with full Plant 6 costs; about May 2027 FY27 overdue bills and stock; during 2027 cost-saving project dates; FY28 trade growth back to earlier levels (management).
+
+## GLAND | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Sales grew 61% from FY22 to the 12 months to Sep 2026 while profit grew 2%. Cenexi, the European contract maker bought in 2023, added sales and losses. The US gave about 92% of first-half FY27 sales growth.
+KPIs (consolidated):
+1. Operating margin: 26.4%, Sep 2026 quarter
+2. US sales: ₹1,179.5 cr, up 42%, Sep 2026 quarter
+3. Cenexi operating loss: about €6 million, Sep 2026 quarter
+4. Cash after plant, interest and leases: ₹327 cr, half to Sep 2026; dividends ₹330 cr
+5. Largest customer: 13.5% of sales, FY26
+Strengthens: Cenexi back in profit; operating margin reaching 30% (management target).
+Breaks: another Cenexi loss in the Dec 2026 quarter; FY27 constant-currency growth below the 15% guided; claims from the Dec 2026 US recall.
+Linked entities: Shanghai Fosun (parent, 45.75%); Fosun Pharma USA, Glenmark, Dr. Reddy's (customers or partners); Fosun Wanbang, Neuland (suppliers); Hikma, Fresenius, Piramal (peers).
+Open threads: early 2027 recall outcome, Saudi tender, Pashamylaram bag-line inspection; 31 Mar 2027 capex against ₹550 cr; mid-2027 Cenexi goodwill test; FY28 partners' first GLP-1 (diabetes and weight-loss) launches; 2029 first sales from the 55-product contract.
+
+## BLUEJET | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: A few large buyers of scan-dye and drug intermediates (part-made chemicals) decide sales and cash. Sales rose 44.7% in FY25, fell 8.0% in FY26, then hit a record in the Sep 2026 quarter.
+KPIs (standalone, no subsidiaries):
+1. Sales: ₹375.7 cr, Sep 2026 quarter
+2. Gross margin (sales less materials): 48.6%, Sep 2026 quarter
+3. Cash from operations: minus ₹25.6 cr, half to Sep 2026; profit ₹180.8 cr
+4. Customer bills ₹444.7 cr; stock ₹251.3 cr, 30 Sep 2026
+5. Two largest customers: 71.09% of product sales, FY26
+Strengthens: gross margin above 48.6% as price rises (management) land; bills and stock falling; Mahad Unit 3 running by Mar 2027.
+Breaks: a large buyer cutting stock again; bills above ₹444.7 cr with cash still negative; Mahad slipping again; losing the ₹193.4 cr tax appeal.
+Linked entities: Arora family (73.15%); GE HealthCare, Guerbet, Bracco, Colgate-Palmolive (India), Unilever (customers); Aarti Pharmalabs (peer). Suppliers are not named.
+Open threads: early 2027 Dec quarter margin and cash; 31 Mar 2027 three contrast launches; about May 2027 FY27 capex against about ₹250 cr; 13 Nov 2027 ₹500 cr Andhra memorandum lapses or firms up; FY28 Anakapalli Phase 1.
+
+## SSWL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Alloy wheels are lifting sales and margin, but bank money carries much of the working capital. Under supplier finance a bank pays the supplier and the company repays later. It sits in trade payables, not debt.
+KPIs (consolidated):
+1. Operating margin: 12.2%, Sep 2026 quarter
+2. Operating profit per wheel: ₹404, Sep 2026 quarter (parent, management)
+3. Supplier finance: ₹677 cr, Mar 2026
+4. Borrowings: ₹911 cr, 30 Sep 2026
+5. Cash after plant, interest and leases: minus ₹78 cr, half to Sep 2026
+Strengthens: profit per wheel holding ₹404; supplier finance below ₹677 cr; India Ratings' leverage measure below 2.5 times.
+Breaks: profit per wheel below ₹404; leverage staying above 2.5 times with weaker operations, a stated downgrade trigger (3.2 times, nine months to Dec 2025); Bhuj slipping again.
+Linked entities: Garg family (61.21%); Tata Steel, Sumitomo Metal (holders); Maruti, Hyundai, Mahindra, Tata, Ashok Leyland, Escorts (customers); Uno Minda, Wheels India (peers).
+Open threads: Jan to Mar 2027 Bhuj knuckles (steering parts); early 2027 rating review; Apr 2027 Bhuj alloy line; about May 2027 FY27 capex against ₹610 cr; Oct to Dec 2027 hot stamping; Jan to Mar 2028 Sambhajinagar trials.
+
+## KIRLOSENG | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Engine sales are rising while margins and cash lag. The lender Arka Fincap drives group debt and leans on gains from selling loans.
+KPIs (consolidated unless marked):
+1. B2B (engines, gensets) margin: 8.5%, Sep 2026 quarter; 11.2% a year earlier
+2. Group profit to shareholders: ₹131 cr, down 19.1%, Sep 2026 quarter
+3. Arka profit before tax without loan-sale gains: ₹0.30 cr, Sep 2026 quarter
+4. Parent cash after plant, finance costs and leases: minus ₹176.18 cr, half to Sep 2026
+5. Group stock: ₹1,121 cr, 30 Sep 2026
+Strengthens: B2B margin back to 10.25%, its five-year middle; stock falling as orders ship; a firm HyperNext delivery date.
+Breaks: B2B margin below 8.5%; stock above ₹1,121 cr with HyperNext still delayed; Kagal Phase 1 missing Apr 2027.
+Linked entities: Kirloskar family (41.03%); Arka Fincap, KOEL Fluid Dynamics (subsidiaries); TPG (Arka investor); HyperNext, ONGC, Indian Navy, Nuclear Power Corporation (customers); DEUTZ (partner); Cummins India, Greaves Cotton (peers).
+Open threads: 31 Dec 2026 end of Arka's investment phase; early 2027 Dec quarter margin; Apr 2027 Kagal first line; about May 2027 FY27 capex against ₹600–700 cr; FY28 to FY29 Kagal Phase 2.
+
+## WELCORP | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: US customers gave 94% of FY26 net sales growth, served by a line pipe plant (large pipe for oil, gas and water) in Arkansas. Tonnes are falling. Most first-half FY27 cash came from higher current liabilities, which in Mar 2026 were mainly customer advances.
+KPIs (consolidated):
+1. Order book: US$5.4 bn, 17 Dec 2026 (management)
+2. Line pipe sold, India and US: 197 thousand tonnes, down 22%, Sep 2026 quarter
+3. Operating margin: 15.7%, Sep 2026 quarter
+4. Operating cash: ₹3,108 cr, half to Sep 2026; ₹2,708 cr from other current liabilities
+5. Other current liabilities: ₹6,029 cr, 30 Sep 2026
+Strengthens: tonnes above 197 thousand; FY27 revenue of ₹20,000 cr and EBITDA (here operating profit plus other income) of ₹2,850 cr (management targets).
+Breaks: a large US order cancelled or delayed; liabilities falling without matching sales; gross debt staying above 1.5 times EBITDA, Crisil's review trigger.
+Linked entities: Goenka family (47.46%); EPIC (22% Saudi associate, sells to Aramco); Perma-Pipe (partner); Jindal Saw, Ratnamani (peers). US buyers are not named.
+Open threads: 31 Dec 2026 Saudi plants; early 2027 Dec quarter tonnes; 31 Mar 2027 new US LSAW (welded pipe) plant; end-2027 Aqaba plant; FY28 first US$1.8 bn order deliveries; Mar 2028 US spiral expansion.
