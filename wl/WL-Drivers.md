@@ -45,6 +45,8 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (INDUSINDBK): Credit cost and deposit cost (down = good): provisions fell Rs1,409 cr on the year in the Sep 2026 quarter, 63% of the profit swing; margin is 3.23% with CASA at 27.93%. Micro and vehicle arrears and RBI rates decide both.
 - 2026-12-23 map (NORTHARC): RBI repo rate: up is negative. About 63% of Rs14,107 cr debt is not fixed-rate, so each 50 bp adds about Rs44 cr a year to funding cost before loans reprice. Consumer-loan overdue levels are the second driver.
 - 2026-12-24 map (SOUTHBANK): Falling rupee gold hurts (24.3% of loans, about 70% loan-to-value); RBI rate rises help first, as 23% of loans reprice next day, then hurt as Rs1,37,279 cr of deposits reprice (0.25 points is about Rs343 cr a year).
+- 2026-12-24 map (EQUITASBNK): Small-borrower repayment in south India: Tamil Nadu is 44% of loans and microfinance 12%. Fewer defaults lift profit fast (Rs218 cr in Q2 FY27 after a 0.18% FY26 return on assets); new stress or a delayed CEO approval hurts.
+- 2026-12-24 map (KARURVYSYA): RBI repo rate and gold: 57% of loans float off the repo rate, so rises lift yields before deposit costs catch up; 29% of loans (Rs32,153 cr) rest on gold, so a sharp price fall hurts (Sep 2026).
 
 ## G3. Payments, insurance and health-fintech
 - Watch: NPCI and UPI rules, RBI payment-aggregator norms, IRDAI commission and distribution rules.
@@ -71,6 +73,8 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (IVALUE): Indian bank and government security budgets plus makers' credit: security is about 48% of billings. H1 FY27 billings fell 8.1%; when supplier credit stopped growing, operating cash was minus Rs97 cr.
 - 2026-12-23 map (IKS): US provider outsourcing demand: stronger is positive. Revenue is all from outside India and about 47% of Q2 FY27 came from newly bought TruBridge. Hospital customer losses would hit both fees and the ability to service Rs5,810 cr of debt.
 - 2026-12-23 map (RATEGAIN): Hotel and destination ad budgets, mainly in North America (63.7% of revenue), drive Sojern-led marketing technology (80% of H1 FY27 revenue). Each point of gross margin is about Rs15 cr per half; it slipped to 68.5% from 70.6% in FY26.
+- 2026-12-24 map (BLS): Schengen visa volume and tenders: visa work is 52% of Q2 FY27 sales at a 41.9% margin. Travel growth and renewals lift profit; conflict, or harm to the Spain contract from the Algiers probe, cuts it.
+- 2026-12-24 map (CYIENT): Aerospace and telecom client spending, with the dollar: transport is 46.2% and the Americas 53.9% of engineering sales (Q2 FY27). More outsourcing or a weaker rupee lifts sales and margin; fewer flying hours or chip-arm losses hurt.
 
 ## G5. Power, electrical equipment and energy
 - Watch: transmission and renewable tenders, CERC orders, copper and electrical-steel prices, data-centre and grid capex, results of foreign parents (GE Vernova, Hitachi, Cummins Inc), LNG prices and gas policy, battery-storage tenders and graphite-anode prices.
@@ -109,6 +113,7 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-24 map (SJVN): Tariff orders and river flow drive income: two Satluj hydro stations made 72% of FY26 units. A cut in Buxar's final tariff hurts (Rs1,337 cr of cost under review). A half-point rise in interest rates costs about Rs156 cr a year before tax.
 - 2026-12-24 map (GVT&D): Indian grid and HVDC awards: more is positive. Unfilled orders Rs21,443 cr, 3.0 times 12-month sales, but H1 FY27 orders were 0.93 times sales. Export orders from GE Vernova group companies matter as much: they earn 4-6 points more margin and group buyers took 29.5% of sales.
 - 2026-12-24 map (PTC): State utility payment speed and power trading volume: faster payment cuts late-payment income (Rs28.96 cr in H1 FY27 against Rs80.26 cr). H1 volume rose 18.3% but trading income slipped to Rs246.96 cr, since most new units trade on exchanges at under one paise.
+- 2026-12-24 map (PACEDIGITK): Battery-storage tenders and lithium cell prices: state buyers drive energy, 80% of H1 FY27 sales; imported cells are 60-65% of container cost, so a cell price rise cuts margin on fixed-price orders.
 
 ## G6. Defence, aerospace and shipbuilding (older notes here also cover G17 electronics and G18 capital goods)
 - Watch: Defence Ministry and DAC approvals, export orders, aerospace OEM build rates, the domestic capex cycle, raw-material prices.
@@ -140,6 +145,8 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-24 map (AZAD): Global gas and steam turbine orders drive blade demand: energy, oil and gas was 81.1% of H1 FY27 sales and exports 88.0%. Sales follow only once customers approve the new plants' lines.
 - 2026-12-24 map (CENTUM): Indian defence and space orders plus one unnamed chip-equipment customer (over Rs100 cr in FY26) drive sales; scarce parts tie up cash. Order book Rs1,952 cr, inventory Rs538 cr at September 2026.
 - 2026-12-24 map (PTCIL): Aircraft build rates and Indian defence titanium orders fill Aerolloy's new furnaces, the source of 67% of FY26 profit; gains depend on customer qualification and imported titanium sponge.
+- 2026-12-24 map (KMEW): Port and river dredging and tug tenders set growth: New Mangalore alone is about Rs86 cr a year and Paradip about Rs148 cr with GST from FY28, against FY26 sales of Rs256 cr. One large dredger serves both.
+- 2026-12-24 map (MIDHANI): Indian defence and space orders lift sales (72% and 9% of FY26). Nickel, cobalt and titanium prices work the other way: imported raw material was 21% of sales, on mostly fixed-price contracts.
 
 ## G7. Autos, forgings, bearings and components
 - Watch: monthly auto sales, US Class 8 truck orders, European car production, EV policy and incentives, rare-earth supply, steel and aluminium prices, EUR/INR.
@@ -172,6 +179,8 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-24 map (ENDURANCE): Indian two-wheeler output, led by Bajaj Auto (35% of FY26 income): growth lifts sales, a drop hurts. Dearer aluminium, diesel and gas thins the margin, which fell to 11.7% in the Sep 2026 quarter from 13.3%.
 - 2026-12-24 map (MOTHERSON): Global car and truck output: cuts at Volkswagen group (17% of H1 FY27 sales) hurt, while US truck and Indian growth helps wiring. One point of margin on a quarter's sales is about Rs 383 cr of operating profit.
 - 2026-12-24 map (TVSMOTOR): Indian two-wheeler demand and exports (25.8% of H1 FY27 parent sales) drive volume; metal costs, at 73% materials to sales, and Norton losses (Rs723 cr in FY26) hold profit back.
+- 2026-12-24 map (BALKRISIND): Rubber and crude-linked costs, up is bad: materials rose to 56.70% of Q2 FY27 sales from 46.30% and margin fell to 18.2% from 21.4%; price rises of 2 to 3% did not cover it. Farm and mining tyre demand and US tariffs set volume; Rs 4,431 cr of debt falls due within a year.
+- 2026-12-24 map (LUMAXTECH): Mahindra SUV and Bajaj output sets sales: the two were 46% of H1 FY27 revenue, and cars 53%. Dearer crude-linked plastics cut margin for about a quarter before vehicle makers pay.
 
 ## G8. Pipes, metals and recycling
 - Watch: steel, nickel and lead prices, oil and gas line-pipe tenders, anti-dumping and import duties, battery-waste rules.
@@ -180,6 +189,12 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (WELCORP): US gas pipeline building drives orders and profit: the US unit equals 49% of FY26 pre-tax profit and the order book is about US$5.4 bn. More awards help; project delays, tariff cuts or a slow India water programme hurt.
 - 2026-12-23 map (MANINDS): Saudi and Indian pipeline awards raise volumes; exports were 80% of FY26 sales. Steel (62.5% of sales) and freight (11.3%) cut margins when they rise, as bids are at fixed price. Shipping trouble delayed about Rs320 cr of Q2 FY27 sales.
 - 2026-12-23 map (VENUSPIPES): Stainless steel cost and freight against selling price: materials are 66% of sales and exports 34%, so a jump in either cuts margin until prices reset (14.3% in Q2 FY27, from 16.3%). Process-plant, power and data-centre orders set volume.
+- 2026-12-24 map (CMPDI): Coal India's mine spending and the Ministry of Coal's exploration budget, together 94.4% of revenue (Apr-Dec 2025). More metres drilled means more sales; the FY27 plan is 12.00 lakh metres against 11.50 in FY26.
+- 2026-12-24 map (GMDCLTD): Landed imported steam coal price. Lignite is 85-90% of income and is repriced every 15 days against it: prices were 50-60% above March by 17 Sep 2026 after a 9% fall in FY26. Higher is positive.
+- 2026-12-24 map (GRAVITA): Imported battery scrap: when Gulf and other supply tightens, lead volume falls (about 11% in Q2 FY27) while lead is 88% of FY26 sales; price itself is hedged. Freer scrap or the GST change on battery scrap lifts volume.
+- 2026-12-24 map (LLOYDSME): Indian iron ore and pellet prices. Ore, pellets and sponge iron were about two-thirds of H1 FY27 group segment sales, from own ore, so price rises flow to profit; Congo copper delay and debt pull the other way.
+- 2026-12-24 map (MIDWESTLTD): China stone restocking (January-March) and diesel. China was about 40% of FY25 sales and diesel is almost 13% of costs, so stronger Chinese buying lifts profit and a diesel jump cuts it (190 basis points in Q1 FY27).
+- 2026-12-24 map (SAMBHV): Hot-rolled coil price against ore and coal: it makes over 80% of its coil, so a coil price fall cuts profit directly (to Rs5,245 a tonne in the Dec 2025 quarter from about Rs8,000 for FY26). Import curbs on Chinese stainless would help.
 
 ## G9. Pharma formulations, biologics and distribution (older notes here also cover G10)
 - Watch: USFDA inspections and letters by plant, CDSCO and NPPA orders, biotech funding, innovator pipeline and patent events, US tariff and sourcing rules.
@@ -193,13 +208,15 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (AKUMS): Indian drug brands' outsourcing volume: up helps. Contract work was 83% of H1 FY27 sales; its 38.6% growth in Q2 FY27 lifted operating margin to 14.5% from 9.3% as fixed costs spread. European supply (over EUR200m) is the second driver, from FY28.
 - 2026-12-23 map (RUBICON): US generic prices and FDA approvals: firm prices and launches help, erosion or plant action hurts. The US was about 99% of sales before Arinna; five buyers were 72% of FY26 revenue and deductions took 53.8% of contract value.
 - 2026-12-23 map (JUBLPHARMA): US FDA status of the Montreal sterile plant: clearance helps, further action hurts. It lost Rs157 cr in H1 FY27, Rs111 cr more than a year earlier, and cut supply of high-margin SPECT kits; group operating margin fell to 10.6% from 16.3%.
+- 2026-12-24 map (BIOCON): US and European biosimilar demand and prices: biosimilars were 61.3% of FY26 sales. New approvals and tenders help, price cuts hurt. Interest took about 5.9% of FY26 sales, so small margin moves swing profit; the biosimilar segment margin fell to 1.2% in Q2 FY27.
+- 2026-12-24 map (GLENMARK): US generic approvals and the IGI licence: AbbVie's payments and new inhaler approvals lift sales, price erosion cuts them. North America was 28% of H1 FY27 sales; operating margin was 20.3% in Q2 FY27, about 17% without licence income.
 
 ## G10. CDMO, CRDMO and APIs
 - Watch: USFDA inspections and letters by plant, BIOSECURE implementation (OMB list, T54), innovator and biotech funding, China API/KSM prices, GLP-1 supply chains.
 - 2026-12-19 map build (G10 complete, 14 of 14 names):
   - SYNGENE: Biocon 52.59%; Zoetis stopped biologics offtake (~$50 mn single-client hit, Q1 call 30 Jul).
   - SAILIFE: TPG sold its entire 14.7% in Aug 2025 (no TPG link).
-  - COHANCE: Advent controls via Berhyanda (50.1%); FDA warning letter at Nacharam FDF (Jan 2026) and OAI at Jaggaiahpet API (Dec 2026), each <2% of revenue (T50); promoter pledge 94.56% of its stake (Sep-26).
+  - COHANCE: Advent controls via Berhyanda (50.1%); FDA warning letter at Nacharam FDF (Jan 2026) and OAI at Jaggaiahpet API (Dec 2026), each <2% of revenue (T50); promoter shares encumbered, 94.56% of the stake by one data service; the Sep-26 filing shows the whole stake under a non-disposal undertaking, not a pledge.
   - DIVISLAB, LAURUSLABS, NEULANDLAB: GLP-1 links unconfirmed (Divi's declined to comment); innovator customers mostly unnamed.
   - SUVEN: pure CNS developer, FY26 turnover Rs 7.11 cr - removed from the CDMO theme row.
   - AARTIPHARM: xanthine 50%, API 30%, CDMO 13% (Q2 FY27); 25-30% of raw materials from China.
@@ -219,6 +236,9 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (AARTIPHARM): World caffeine prices set by China and energy-drink demand: xanthines are half of sales, so firm prices lift profit and cheap Chinese supply cuts it. Contract orders fall mostly in the second half.
 - 2026-12-23 map (SUDEEPPHRM): Approvals and orders from global drug and infant-food makers fill mineral plants at about 37% margin; phosphoric acid cost and the paused rice scheme cut the other way, and battery contracts decide the return on Dahej.
 - 2026-12-23 map (COHANCE): Innovator drug makers' reorders: restocking helps, run-downs and generic entry hurt. Pharma contract sales fell 32.7% in H1 FY27, about 69% of the group's Rs206 cr decline; fixed costs took operating margin to 7.4% in Q2 from 21.8%.
+- 2026-12-24 map (BAJAJHCARE): Drug-ingredient prices and input and freight costs: materials are 51.8% of sales, so a 1-point change in their share moves operating profit by about Rs 6 cr. Exports (30.8% of FY26 sales) and finished medicines carry the growth.
+- 2026-12-24 map (INDSWFTLAB): European generic demand through partners, plus the rupee: one tablet sold by Tiefenbacher was about 24% of Q2 FY27 sales, so repeat orders lift profit and stock run-down cuts it. Exports are unhedged, so a weaker rupee helps.
+- 2026-12-24 map (SYNGENE): Large drug makers' research budgets and one animal-health order: fewer outsourced projects and no Zoetis supply expected in FY28 cut sales over a fixed cost base. H1 FY27 sales fell 12.1% and operating profit 41.3%.
 
 ## G11. Specialty chemicals
 - Watch: China prices and dumping, refrigerant-gas quotas and prices, agrochemical inventories, crude-linked feedstock, anti-dumping duties.
@@ -234,6 +254,12 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (DEEPAKNTR): Phenol spread up, profit up: Phenolics gave 98% of the Q2 FY27 rise in pre-tax profit, at a 22.5% margin against about 13% before. Import duty and shipping disruption drive it.
 - 2026-12-23 map (NAVINFLUOR): R-32 price up, profit up: high-performance products were 51.2% of H1 FY27 sales and 67% of FY26 sales were exports. Quotas abroad lift price; Indian oversupply lowers it.
 - 2026-12-23 map (PIIND): Pyroxasulfone price down, profit down: generics squeeze Kumiai and PI. Agrochemical exports fell 18% in Q2 FY27 and gross margin went from 57% to 49%; the molecule was about 43% of FY25 revenue by one estimate.
+- 2026-12-24 map (ACI): Bromine price and freight: bromine is 24.6% of FY26 group sales and gains with a 3 to 9 month lag when China prices rise, while freight at 39.4% of sales squeezes the salt business when fuel or route costs rise.
+- 2026-12-24 map (ALKYLAMINE): Ammonia and alcohol prices and supply: alcohols alone 23% of FY26 sales, ammonia near Rs100/kg in Dec 2026. Rises are passed on with little delay by management's account; shortage stops plants. Fewer Chinese acetonitrile imports lift price and share.
+- 2026-12-24 map (BALAMINES): Methanol and ammonia prices: raw materials were 56% of group revenue in H1 FY27. Tight supply lifted prices and EBITDA margin to 24% from 18%, while Q2 volume fell 6%. Easing prices or Chinese dumping cut margin; dimethyl ether and acetonitrile ramp-up adds volume.
+- 2026-12-24 map (JUBLINGREA): Acetyl and pyridine spreads set by acetic acid and Chinese supply (Chemical Intermediates 38% of FY26 revenue, speciality 75% of segment EBITDA). Long contracts add volume: over Rs7,000 cr across 15 years once production starts (press); cuts in the crop chemical contract hurt.
+- 2026-12-24 map (VALIANTORG): Spread between Aarti-supplied feedstock, phenol and Chinese-set selling prices: materials were 60% of FY26 sales. In Q2 FY27 sales rose 31% on the quarter but margin fell to 12.8% from 18.0% as costs outran prices. Para amino phenol volume helps.
+- 2026-12-24 map (VINATIORGA): Oil and freight: ATBS (27-28% of H1 FY27 revenue) sells into oilfield polymers and inputs are oil-linked. Formula prices lag, and energy and freight are not fully recovered: Q2 FY27 EBITDA fell 27% on 21% higher sales. End of customer destocking helps H2.
 
 ## G12. Healthcare services and medtech
 - 2026-12-23 map (APOLLOHOSP): Insurer price resets and inpatient volume: about 10% sought every two years on a payer group that is 82% of inpatient revenue; higher rates lift hospital margin (19.1% segment, FY26), while late new beds and slow payers hurt.
@@ -300,6 +326,9 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 ## G17. Electronics, durables and engineered components
 - 2026-12-23 map (SYRMA): Component supply: long lead times (36-42 weeks) and a 3-5% raw-material cost push hurt SYRMA by delaying shipments and tying up cash (inventory Rs 1,570 cr, Sep 2026); easing helps turn the Rs 7,420 cr order book into sales.
 - 2026-12-24 map (AVALON): US customer orders and stocking: US buyers are 61% of FY26 sales. When they cut stock in FY24, sales fell 8.2% and operating profit 44%, because 45-50% of costs below gross margin are nearly fixed. US duty decides whether work sits in India or Atlanta.
+- 2026-12-24 map (AEROFLEX): Data-centre liquid-cooling spending: more orders lift skids, which were 52% of the Q2 FY27 sales rise and 23% of H1 sales, but the buyer is unnamed and visibility about three months. US demand and the rupee drive hose exports, 66.5% of FY26 sales.
+- 2026-12-24 map (AMBER): Room-AC demand and copper prices: a metal rise cuts margin for a quarter because air-conditioner prices reset one quarter late (bare boards two). Materials are 81.6% of FY26 sales; only half of the Q2 FY27 rise was recovered by Nov 2026.
+- 2026-12-24 map (KRN): Data-centre and commercial cooling orders with copper prices: orders fill the second plant (17.84% used in FY26); a copper rise lifts sales but lowers margin %, as prices reset quarterly. Data centres were about 31% of H1 FY27 sales by the chairman.
 
 ## G18. Capital goods and machine tools
 - 2026-12-23 map (INOXINDIA): Global cryogenic project orders (space, LNG, industrial gas) up is good: Rs2,268 cr book, 72% export, about half space. Stainless steel, freight or customer delays up is bad: Q2 FY27 margin fell to 19.5% from 21.8%.
@@ -308,6 +337,10 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (JASH): Public water spending in India, the US and UK up is good: Rs1,030 cr order book at 1 Dec 2026, 55.5% of FY26 sales abroad. Higher US duty, Gulf freight delays and slow contractor payments are bad; the March quarter earns most profit.
 - 2026-12-23 map (MACPOWER): Indian factory capex up is good: 99.4% of FY26 sales are in India and the plant is near full, with Rs476.7 cr of orders at Sep 2026. A capex slump, control-system delays or stock build-up is bad; FY20 sales fell to Rs82 cr.
 - 2026-12-23 map (ZETWERK): Grid, solar and US data-centre equipment demand up is good: Rs14,595 cr backlog, energy 64% of manufacturing sales. US metal tariffs, stock build-up and interest cost are bad: first-half FY27 operations used Rs675 cr of cash.
+- 2026-12-24 map (ACE): More road, metro and building work helps: cranes and construction machines were 90% of FY26 sales. Dearer steel hurts: materials are 67.5% of sales and defence prices are fixed. A duty on Chinese heavy cranes would help only the heavy-crane venture.
+- 2026-12-24 map (GMMPFAUDLR): Pharma contract-maker plant spending up helps: record Rs 1,198 cr orders in Q2 FY27. European chemical weakness hurts: loss-making units cut first-half EBITDA by about Rs 43 cr (reported Rs 204 cr).
+- 2026-12-24 map (HLEGLAS): Indian pharma and chemical plant spending up helps: order book rose from Rs 662 cr to Rs 1,087 cr in the Sep 2026 quarter, about a fifth of it one tunnel order. Price rivalry in glass-lined equipment and steel cost hurt margin.
+- 2026-12-24 map (SETL): Hyderabad pharma and contract-maker plant spending up helps: 72% of first-half FY27 sales, and the core is guided to grow about 50% in FY27. Data-centre orders decide a further Rs 250 cr target.
 
 ## G19. Textile exports
 - Watch: cotton and yarn prices, US, EU and UK tariffs and trade deals, US retail demand and inventories, USD/INR.
@@ -319,6 +352,7 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-23 map (KPRMILL): Yarn-cotton spread and European garment orders up is good: textiles earned 91% of FY26 segment profit, Europe 63.1% of overseas sales. Cotton spikes, a RoSCTL lapse (incentives 18.5% of pre-tax profit) or ethanol curbs are bad.
 - 2026-12-23 map (ICIL): US retail bedding demand and duty on Indian goods: about 70% of core sales go to the US, so firmer orders or lower duty lift volume and margin; higher cotton (materials 41% of sales) cuts margin for one to two quarters.
 - 2026-12-23 map (SPAL): UK, European and US children's wear and innerwear orders: 85% of sales are exports, so orders and duty access move machine use (74% in Q2 FY27). Export incentives equal 37% of FY26 operating profit, so a rebate cut hurts.
+- 2026-12-24 map (WELSPUNLIV): US tariff on Indian textiles: the US is about 58% of FY26 revenue, and operating margin fell to 9.1% from 13.6% in FY26 amid tariff disruption. A final Section 301 rate above rivals' hurts orders and price; parity helps.
 
 ## G20. Adani group and aviation
 - Watch: crude and jet-fuel prices, DGCA orders, airport and port volumes, group debt, ratings and overseas legal proceedings.
