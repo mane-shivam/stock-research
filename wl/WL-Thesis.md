@@ -2306,3 +2306,157 @@ Strengthens: operating cash catching up with profit; five Ambernath FDA observat
 Breaks: factored bills above ₹186.8 cr; overdue bills above ₹89.8 cr (Mar 2026); bank borrowings above ₹398.4 cr (Sep 2026); FY27 margin under 24%.
 Linked entities: General Atlantic (promoter, 27.34%), Advagen, Validus, Arinna (85%), HSBC (factor). Customers and suppliers not named. Peers: Ipca, Ajanta Pharma, Granules.
 Open threads: Early 2027: December quarter results. Jan to Mar 2027: Pithampur start, CFO handover. 31 Mar 2027: ₹67.1 cr of listing money. Mid-2027: annual report. June 2027: research spend. During 2027: New Jersey start. FY28: Pithampur revenue.
+
+## RATNAVEER | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Profit grew while cash went out. FY22 to FY26 profit was ₹177 cr, but cash after plant and interest was −₹390 cr. New shares and loans covered the gap. A first copper clad laminate (circuit-board base) plant is next.
+KPIs:
+1. Cash after plant and interest: −₹147.6 cr, H1 FY27
+2. Customer bills: ₹220.4 cr, Sep 2026
+3. Operating margin: 9.4%, Q2 FY27
+4. Laminate plant: about 75% complete, Nov 2026 (management)
+5. Pledged deposits: ₹137 cr, Sep 2026
+Strengthens: first laminate invoice to a named buyer; positive operating cash; pledged deposits released; subsidy cash received
+Breaks: line one not producing by April 2027; customer bills above ₹220.4 cr with operating cash still negative; FY27 profit margin below about 6.25% (management guidance)
+Linked entities: Vijay Sanghavi (promoter); Vertex Fasteners, Owlett Jaton, Bollhoff (clients); Syrma, Wipro Global (laminate approvals); Jindal Stainless, Ratnamani, Aeroflex (peers)
+Open threads: laminate trial run, 20 Dec 2026 to 20 Jan 2027; December quarter results, early 2027; line one at 85% use by April 2027; FY27 results, about May 2027; ₹45.40 cr due on warrants, Sep 2027
+
+## SIGMAADV | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: A former shell now owns UK aerospace parts makers bought since October 2025. Over 18 months to Sep 2026 it reported ₹352 cr of profit while operations used ₹423 cr, of which ₹171 cr moved into deposits.
+KPIs:
+1. Operating cash: −₹212.9 cr, or −₹41.8 cr before deposits, H1 FY27
+2. Customer bills: ₹517.5 cr, Sep 2026
+3. Operating margin: 20.66%, Q2 FY27
+4. Sales: ₹417.1 cr, Q2 FY27
+5. Sri City plant use: 10 to 15%, Q2 FY27 (management)
+Strengthens: operating cash turns positive; sales of ₹554 to ₹604 cr a quarter, the pace FY27 guidance needs; paid repeat orders from Sri City
+Breaks: customer bills above ₹517 cr and stock above ₹291 cr without cash; net adjusted debt above 3.0 times operating profit, India Ratings' downgrade level; FY27 sales below ₹1,900 cr (guidance)
+Linked entities: Chintalapati Holdings (promoter); Nasmyth, Bromford, AS Strategic (units); Rolls-Royce (customer); Munitions India (partner); Azad Engineering, Unimech (peers)
+Open threads: December quarter results, early 2027; acquisition targeted January to March 2027; deposits mature 28 Jan and 9 Apr 2027; FY27 results, about May 2027; ₹76 cr of term loans due in 2027 (management)
+
+## GREAVESCOT | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Engines earn a profit. Electric vehicles and lending lose part of it. Group operations used ₹341 cr of cash over FY22 to FY26. Borrowings are rising.
+KPIs:
+1. Engines and engineering segment result: ₹210.55 cr, H1 FY27
+2. Electric segment result: −₹94.44 cr, H1 FY27
+3. Core operating margin: 11.5%, Q2 FY27 (management)
+4. Group operating cash: −₹211.82 cr, H1 FY27
+5. Borrowings before leases: ₹513.19 cr, Sep 2026
+Strengthens: core margin back in the 13% to 15% target range; smaller electric segment loss; positive group operating cash
+Breaks: core margin below 11.5% after price rises take full effect; borrowings above ₹513 cr with operating cash still negative; Greaves Electric (GEML) needs more money before its rights funds were due to run out
+Linked entities: DBH Investment Capital India (promoter); GEML, Greaves Finance, Excel Controlinkage, Bestway (units); Abdul Latif Jameel (GEML investor); Ather, TVS, Cummins India (peers)
+Open threads: December quarter results, early 2027; full effect of price rises, January to March 2027; rare-earth-free motor in scooters by March 2027; GEML funding cover ends late 2027 to early 2028; scooter subsidy ends 31 Mar 2028
+
+## NELCAST | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Sales rose 55% from FY19 to FY26 but tonnes made did not. The foundries ran at about 57% of stated capacity in FY26. The case rests on filling them at a higher profit per kilo.
+KPIs:
+1. Tonnes produced: 91,304, FY26
+2. Operating profit per kilo, other income included: ₹14.3, Q2 FY27; ₹12.1, H1 FY27 (management)
+3. Export sales: ₹140.9 cr, Q2 FY27
+4. Operating margin: 8.08%, Q2 FY27
+5. Past-due customer bills: ₹72.20 cr, Mar 2026
+Strengthens: about 100,000 tonnes and ₹15 a kilo in FY27 (guidance); Pedapariya plant above 40% use; new products at ₹200 to ₹250 cr a year
+Breaks: FY27 tonnes at or below 91,304; exports back to ₹79.0 cr a quarter, the Q2 FY26 level; past-due bills above ₹72.20 cr; Ponneri plant consents not renewed
+Linked entities: P. Deepak (promoter); Tata Motors, Ashok Leyland, Daimler India, TAFE, Dana, Meritor (customers named by ICRA); Kirloskar Ferrous, Magna Electro Castings (peers)
+Open threads: Ponneri renewal filing by 30 Jan 2027, expiry 31 Mar 2027; December quarter results, early 2027; ₹75 cr machining unit starts early 2027, full ramp-up H2 FY28; new order on the 2013 mines demand
+
+## ICIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: A bed-sheet exporter is adding US bedding plants and brands that have earned less than its old business. FY26 profit halved to ₹127 cr. Q2 FY27 profit was ₹131.88 cr.
+KPIs:
+1. Operating margin on sales: 13.93%, Q2 FY27
+2. Core sheet volume: 28.1 million metres, Q2 FY27
+3. US arm operating profit: $0.79 million, FY26
+4. Trade payables: ₹625.97 cr, Sep 2026
+5. New business income: ₹890 cr, H1 FY27 (management)
+Strengthens: FY27 margin above 13% and 105 to 110 million metres (guidance); higher US arm profit; cash that holds without higher payables
+Breaks: margin back to FY26's 9.5%; FY27 total income below ₹5,500 cr (guidance); debt-service cover staying below 2.5 times, ICRA's rating trigger (FY26: 1.7)
+Linked entities: Jain family (promoter); Walmart, Costco, Kohl's, JC Penney, Revman (customers); Fluvitex, Modern Home, Wamsutta (US units and brand); Welspun Living, Trident, Himatsingka (peers)
+Open threads: export rebate and cotton duty exemption end 31 Dec 2026; new CFO and the reason 31.31% of shares moved to Lhochhar Trust, early 2027; December quarter results, about Feb 2027; FY27 results, about June 2027; Fluvitex 19% option from Oct 2027
+
+## APOLLO | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Sales of missile and torpedo electronics rose from ₹243 cr in FY22 to ₹904 cr in FY26. Profit was ₹228 cr over those five years but operations used ₹170 cr. Share issues and debt filled the gap.
+KPIs:
+1. Operating cash: ₹22 cr, H1 FY27
+2. Stock and customer bills: ₹1,549 cr, Sep 2026
+3. Order book: ₹1,765 cr, Sep 2026 (management)
+4. Borrowings: ₹654 cr, Sep 2026
+5. Promoter shares pledged: 35.57%, Sep 2026
+Strengthens: naval mine (MIGM) order with its 20% advance; positive operating cash for FY27; IDL Explosives in profit; lower pledge
+Breaks: no MIGM order by March 2027; H2 FY27 sales below ₹700 cr (management's need); operating cash negative again with stock above ₹909 cr
+Linked entities: Baddam Karunakar Reddy (promoter); IDL Explosives (unit); Premier Explosives (stake); DRDO, Bharat Dynamics, Bharat Electronics (customers); Data Patterns, Astra Microwave (peers)
+Open threads: Pinaka and heavyweight torpedo orders by 31 Dec 2026; December quarter results, about Feb 2027; MIGM order and full Unit III by March 2027; ₹1,550 cr Premier purchase closing, early 2027; ₹1,282.52 cr of warrant money by Dec 2027
+
+## AXISCADES | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: It is selling engineering services to Akkodis and keeping defence, embedded hardware and aerospace. Spending on the new business comes before most sale money arrives.
+KPIs:
+1. Retained sales: ₹378.95 cr, up 55.0%, H1 FY27
+2. Retained operating margin: 3.95%, H1 FY27 (10.93% a year earlier)
+3. Group operating cash: −₹57.74 cr, H1 FY27 (FY26: −₹1.36 cr)
+4. Group borrowings: ₹624.39 cr, Sep 2026; ₹368.56 cr due within a year
+Strengthens: Sale stage two closes and ₹504 cr after tax arrives (management: by February 2027); debt is repaid from it; core margin reaches 15 to 16% in Q3 FY27 (management).
+Breaks: Stage two misses the 31 March 2027 long-stop date; retained margin stays near 3.95%; borrowings rise above ₹624 cr; operating cash stays negative for FY27.
+Linked entities: Promoter Jupiter Capital; buyer Akkodis; units Mistral Solutions, Cloud Wave; customers DRDO, Humanoid Inc (management); partners MBDA, Indra; peers Apollo Micro Systems, Paras Defence, Dynamatic.
+Open threads: Cloud Wave ₹74.02 cr conditional payment, 31 Dec 2026; new finance chief, 1 Jan 2027; Q3 results, about Feb 2027, with any corrected segment table (₹202.02 cr asset gap); CARE rating watch; Devanahalli factory Phase 1, Jul to Sep 2027.
+
+## CENTUM | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Overseas losses and interest used up a decade of group cash. The French and Canadian units are gone. The test is whether the Indian order book turns into cash.
+KPIs:
+1. Order book, Indian company: ₹1,952.2 cr, Sep 2026 (management)
+2. Adjusted EBITDA margin (before interest, tax and depreciation), Indian company: 12.11%, H1 FY27
+3. Group cash after assets, interest and leases: −₹12.9 cr, H1 FY27
+4. Group inventory: ₹538.1 cr, Sep 2026 (₹456.2 cr in March)
+Strengthens: Inventory falls and cash after costs turns positive; FY27 Indian sales grow about 25% at a 12.5 to 13% margin (management guidance).
+Breaks: Inventory and borrowings rise above ₹538.1 cr and ₹133.5 cr with cash still negative; FY27 margin ends below 12.5%; French creditors bring claims; the unnamed chip-equipment customer cuts orders.
+Linked entities: Mallavarapu family; customers ISRO, HAL, GRSE, DRDO; partners BEL, Indra, Rafael, Pixxel; peers Kaynes, Syrma SGS, Cyient DLM, Avalon.
+Open threads: Q3 results, early 2027; family trust transfer of 28.60%; first naval navigation deliveries, early 2027 (management); Virupaksha radar orders, Q4 FY27 or Q1 FY28; ₹10.6 cr gap in French exit figures, FY27 annual report; Rafael venture, 2027.
+
+## ASTRAMICRO | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Astra makes radio-frequency parts and radars for Indian defence and space. Profit is booked well before cash: FY22 to FY26 operating cash was ₹204 cr against ₹575 cr of profit.
+KPIs:
+1. Order book, parent: ₹3,937 cr, Sep 2026 (management)
+2. Group operating cash: −₹147.85 cr, H1 FY27 (FY26: ₹387 cr)
+3. Group inventory: ₹806.85 cr, Sep 2026
+4. Group borrowings: ₹486.28 cr, Sep 2026
+5. Working-capital cycle (days cash is tied up): 374, FY26
+Strengthens: 2 Uttam radar sets delivered, cash credit (bank overdraft) at zero and a cycle near 350 days by March 2027 (management targets).
+Breaks: FY27 operating cash stays negative; inventory and borrowings rise from September levels; Uttam's 12 sets slip past March 2028; the Rafael venture's dues grow from ₹195.79 cr (March 2026).
+Linked entities: Customers HAL, BEL, DRDO, ISRO; joint venture Astra Rafael Comsys; units Aelius, Astra Space Technologies; peers MTAR, Apollo Micro Systems, Paras Defence, Zen.
+Open threads: Q3 results, early 2027; BEL's main QRSAM missile contract, Dec 2026 to Mar 2027; space business split, proposed date 1 Apr 2027; FY27 results, about May 2027; SEBI information request, no published outcome.
+
+## POLYMED | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Poly Medicure makes disposable hospital devices and has bought two European businesses. H1 FY27 sales rose 30.6% but profit before tax, without a one-off gain, fell 5%.
+KPIs:
+1. Sales growth without purchases: 14.4%, H1 FY27 (management)
+2. Group operating margin: 24.0%, H1 FY27 (26.3% a year earlier)
+3. Acquired businesses' loss after tax: ₹15.5 cr, H1 FY27
+4. Group cash after plant, interest and leases: −₹31.7 cr, H1 FY27
+5. Unspent plant money from the 2024 share sale: ₹404.3 cr, Sep 2026
+Strengthens: Acquired businesses turn profitable; Palwal and Yamuna Expressway plants start; FY27 sales reach ₹2,300 to 2,400 cr (management guidance).
+Breaks: The acquired loss widens; group margin falls below the guided 23%; receivables grow from ₹558.9 cr (Sep 2026) faster than sales; goodwill of ₹315.7 cr is written down.
+Linked entities: Baid family; units PendraCare, Citieffe, Plan1 Health; contractor Vitromed (related party); peers BD, Nipro, Terumo, Romsons.
+Open threads: Q3 results, early 2027; dialysis-filter anti-dumping finding, early 2027; Palwal plant, Mar to Jun 2027; Yamuna plant, Apr to Jun 2027; PendraCare's new customer, mid-2027; audit of the Dutch units, FY27 annual report.
+
+## VINYAS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Vinyas builds electronics to other companies' designs, mostly for defence. Profit has not become cash: FY21 to FY26 profit was ₹75.2 cr and operating cash −₹47.4 cr.
+KPIs:
+1. Order book: ₹1,430 cr, Sep 2026 (management)
+2. Group operating cash: ₹3.54 cr, H1 FY27 (FY26: −₹32.30 cr)
+3. Trade working capital (receivables plus stock less payables), group: ₹290.91 cr, Sep 2026
+4. Group operating margin: 11.6%, H1 FY27
+5. Group borrowings: ₹166.17 cr, Sep 2026
+Strengthens: H2 FY27 sales reach ₹378 to 404 cr (implied by guidance) with positive operating cash; bills over six months past due fall from ₹27.27 cr (parent, March 2026).
+Breaks: Inventory rises above ₹179 cr and borrowings above ₹166 cr; overdue bills grow; margin falls below 9%, a Crisil downgrade trigger.
+Linked entities: Narayanan family; customer HAL Korwa (management); ventures Nexus, United Vinyas; peers Syrma SGS, Kaynes, Avalon.
+Open threads: US venture production, end Dec 2026; main-board vote result, by 19 Jan 2027; 728,000 open warrants (rights to buy shares), by 2 Mar 2027; new assembly area, 31 Mar 2027; FY27 results, after March 2027.
+
+## SMT | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: SMT sells heart stents and valves in about 70 countries. Margins are rising, but cash after plant, interest and leases was negative every year from FY22 to FY26.
+KPIs:
+1. Group operating margin: 17.6%, Q2 FY27 (FY26: 14.1%)
+2. Group cash after plant, interest and leases: −₹13.9 cr, H1 FY27 (FY26: −₹28.8 cr)
+3. Group borrowings: ₹301.7 cr, Sep 2026
+4. Constant-currency sales growth: about 15%, H1 FY27 (management)
+5. Cash cycle: 128 days, H1 FY27 (management)
+Strengthens: Full-year cash turns positive; the next Hydra heart valve launches by March 2027 (management); cash cycle nears 100 to 110 days.
+Breaks: Borrowings rise above ₹301.7 cr with cash still negative; margin falls below 9%, a Crisil downgrade trigger; Hydra misses EU certification by 31 Dec 2027.
+Linked entities: Kotadia family; holders Samara, NHPEA Sparkle, Invesco; distributor Eu Kon; suppliers Cambus, Insight Lifetech; peers Medtronic, Edwards, Boston Scientific, Poly Medicure.
+Open threads: Q3 results, early 2027; first shareholding pattern after listing; FY27 results, about May 2027; first Technology Development Board loan repayment, 15 Jul 2027; GST intelligence summons, 2027.
