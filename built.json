@@ -52,13 +52,11 @@
 },
 "sona-comstar": {
 "built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T21:15Z"
+"checked": ""
 },
 "hdfc-bank": {
 "built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T21:15Z"
+"checked": ""
 },
 "icici-bank": {
 "built": "2026-12-17",
@@ -165,8 +163,7 @@
 },
 "mcx": {
 "built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T21:15Z"
+"checked": ""
 },
 "cohance": {
 "built": "2026-12-24",
