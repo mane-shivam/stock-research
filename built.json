@@ -319,7 +319,8 @@
 },
 "tvs-motor": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T01:15Z"
 },
 "neuland-laboratories": {
 "built": "2026-12-18",
@@ -405,7 +406,8 @@
 },
 "glenmark-pharmaceuticals": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T01:15Z"
 },
 "mankind-pharma": {
 "built": "2026-12-18",
@@ -459,7 +461,8 @@
 },
 "poonawalla-fincorp": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T01:15Z"
 },
 "rubicon-research": {
 "built": "2026-12-23",
@@ -467,7 +470,8 @@
 },
 "ind-swift-laboratories": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T01:15Z"
 },
 "ratnaveer-precision-engineering": {
 "built": "2026-12-23",
@@ -491,7 +495,8 @@
 },
 "emudhra": {
 "built": "2026-12-18",
-"checked": ""
+"checked": "",
+"wip": "2026-12-24T01:15Z"
 },
 "apollo-micro-systems": {
 "built": "2026-12-24",
