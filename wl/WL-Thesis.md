@@ -2787,3 +2787,51 @@ Strengthens: margin rises as space passes 15% of sales; value added above ₹709
 Breaks: margin stays near 20% with more space work; book keeps falling; ₹1,000 cr plan funded mostly by loans; PTC wins volume at HAL or ISRO.
 Linked entities: Government of India (74.00%), HAL, ISRO, PTC Industries, NALCO, Azad Engineering, MTAR, Garden Reach.
 Open threads: PSLV return Jan 2027 (press); Q3 orders of ₹450 to 500 cr; Q3 results by 14 Feb 2027; metal bank by Mar 2027; capex sanction; FY27 results by 30 May 2027; two vacant board seats.
+
+## FIBE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-25
+
+Why on the list: App lender of mostly unsecured loans whose profit moves mainly with credit losses: ₹9.99 per ₹100 of average loans in FY25, ₹6.06 in FY26. Larger, longer loans have not yet tested the lower rate.
+
+KPIs:
+1. Credit losses ÷ average loans: 5.31%, yearly rate (H1 FY27)
+2. Loans 31 to 89 days late: ₹101 cr, 1.62% of own book (Sep 2026)
+3. New bad loans: ₹167 cr (H1 FY27); ₹198 cr in all of FY26
+4. Profit ÷ average loans: 4.62%, yearly rate (H1 FY27); aim 4.5% to 5%
+5. Loans managed ÷ equity: 4.30× (Sep 2026)
+
+Strengthens: early arrears fall from ₹101 cr; loans made since Aug 2025 hold near the 1.84% nine-month late rate; guarantee premium exceeds losses paid.
+Breaks: half-year realised losses pass ₹177 cr; new bad loans pass ₹167 cr a half; loans managed pass 5× equity; new bonds cost more than 10.25%.
+Linked entities: lender EarlySalary Services; holders Rise Fund (TPG), Norwest, Eight Roads, IFC; partners HDB Financial, Northern Arc, Vivriti, Axis Bank; peers Kissht, Moneyview, KreditBee, InCred.
+Open threads: mid-Jan and mid-Mar 2027 anchor shares free; Q3 results; bonds due 4 Jan, 5 Mar, 6 Aug; ₹400 cr into lender by 31 Mar; May FY27 results; mid-Jun six-month lock ends.
+
+## MEESHO | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-25
+
+Why on the list: Low-price marketplace whose order margin has recovered while overheads absorb the gain: from Q1 to Q2 FY27 contribution rose ₹244 cr, overheads ₹235 cr. Stated cash also leans on dues to sellers and suppliers.
+
+KPIs: (NMV = value of goods delivered)
+1. Contribution margin: 6.0% of NMV (Q2 FY27); 2.3% in Q3 FY26
+2. Overheads: 7.0% of NMV (Q2 FY27); goal about 3%
+3. NMV growth: 23% (Q2 FY27)
+4. Free cash flow, company measure: −₹565 cr (12 months to Sep 2026)
+5. Cash less payables and other dues: ₹3,451 cr (Sep 2026); ₹3,793 cr in Mar
+
+Strengthens: contribution holds near 6.0% as overheads fall; servers return to 1.8% of NMV from 2.3%.
+Breaks: 12-month free cash flow still negative by Jul 2027; new initiatives lose over ₹200 cr in FY27; tax demands of ₹2,072 cr upheld; GST change raises Valmo's costs.
+Linked entities: founders (16.34%, Sep 2026); Naspers, Elevation, Peak XV, SoftBank; units Valmo, Meesho Payments, Kirana Club; courier Shadowfax; rivals Flipkart (Shopsy), Amazon.
+Open threads: 1 Jan 2027 e-commerce rules; end-Jan Q3 results; late Feb ex-director Bhagat takes over Flipkart; 31 Mar server cost and loss budget; undated: tax and GST orders, last 7.04% of Kirana Club, block sales.
+
+## MONEYVIEW | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-25
+
+Why on the list: Loan app with a lender's costs: interest and loan losses took 42.1% of income in H1 FY27. In the June 2026 quarter losses met rose 79% but the charge only 30%, as fewer provisions were added.
+
+KPIs:
+1. Losses and provisions ÷ average loans: 4.94%, yearly rate (Q2 FY27); limit 5%
+2. Own-loan charge: ₹184 cr (Q2 FY27), up 33% in a year
+3. Guarantees outstanding: ₹1,061 cr, 43.9% of net worth (Jun 2026)
+4. Average borrowing cost: 14.1% (Sep 2026)
+5. Profit after tax: ₹374.5 cr (H1 FY27); FY27 aim above ₹800 cr
+
+Strengthens: loss cost stays within 5% as own loans grow; borrowing cost falls below 14.1%; rating rises from A−.
+Breaks: loss cost passes 5%; guarantee charge climbs well above ₹102 cr a quarter; lender's capital ratio falls below 21.7% despite ₹250 cr of new equity; FY27 profit misses ₹800 cr.
+Linked entities: promoters (19.31%); Accel, Tiger Global, Ribbit; lender Whizdm Finance; Jify; partners South Indian Bank, Aditya Birla Capital, SMFG India Credit; peers KreditBee, Fibe, Kissht, Navi.
+Open threads: 27 Dec 2026 4.82 cr shares free to trade; Q3 results; by 31 Mar 2027 ₹125 cr for guarantees; May FY27 results; annual report audit-trail remark; undated: SEBI bond settlement, Capwise complaint.
