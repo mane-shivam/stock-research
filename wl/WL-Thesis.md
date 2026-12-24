@@ -1851,262 +1851,194 @@ Linked entities: Synthimed, Essix, Viatris, Tiefenbacher, Manx, Arrotex; peers M
 Open threads: Q3 results about Jan-Feb 2027; Behra ₹15.54 cr and warehouse by about May 2027; 4.6m warrants (₹67.62 cr) to March 2028; status of ₹62.9 cr society loan; ₹25.4 cr of unnamed related-party advances; section 187 compounding.
 
 ## NSE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
-
-Why on the list: one product, weekly Nifty options, brings in about two-fifths of operating revenue. NSE lost share of index option premium to BSE in FY26 and most of its reported cash belongs to members.
-
+Why on the list: India's main stock and derivatives exchange leans on one product: weekly Nifty options were about 42% of Q2 FY27 operating revenue. Most of its reported cash belongs to trading members.
 KPIs:
-1. Weekly Nifty options fees: ₹1,699 crore, Q2 FY27
-2. All options fees: ₹2,216 crore, Q2 FY27 (₹2,744 crore in Q1)
-3. Share of NSE and BSE index option premium: 72.2%, FY26 (85.9% in FY25)
-4. Parent cash after capex and leases: ₹5,547 crore, H1 FY27, against ₹8,664 crore of dividends paid
-5. Members' money in cash: ₹17,914 crore of ₹20,708 crore, Sep 2026
-
-Strengthens: options fees above ₹2,216 crore; premium share steady or higher; bond index futures start earning; parent cash covers the dividend.
-
-Breaks: further share loss to BSE; tighter SEBI rules on weekly expiry; options fees keep falling; dividends stay above parent cash.
-
-Linked entities: NSE Clearing, NSE Indices, NSE IFSC, NSDL, Indian Gas Exchange. Peers BSE, MCX. No promoter. Top customers not named.
-
-Open threads:
-- Early 2027: Q3 FY27 results; bond index futures start date; gold receipt centres
-- 31 Mar 2027: H2 capex near ₹450 crore
-- About May 2027: FY27 results, dividend against parent cash
-- During 2027: sale of up to 40% of coal exchange; Hercules project
+1. Options fees: ₹2,216 cr in Q2 FY27 v ₹2,744 cr in Q1; weekly Nifty ₹1,699 cr
+2. Share of index option premium (NSE and BSE): 72.2% in FY26 v 85.9% in FY25
+3. Operating margin: 75.7% in Q2 FY27 v 77.9% in Q1
+4. Parent cash after capex and leases: ₹5,547 cr in H1 FY27 v ₹8,664 cr dividends paid
+5. Cash share trading fees: ₹474 cr in Q2 FY27, up 30%
+Strengthens: options fees back above ₹2,216 cr; premium share holds at management's 70 to 72%; bond index futures start.
+Breaks: SEBI changes weekly expiry rules; more premium moves to BSE; premium stays at September's level or lower; dividends keep exceeding parent cash.
+Linked entities: BSE, MCX, NSE Clearing, NSDL, Indian Gas Exchange, Groww, LIC, SEBI
+Open threads: Q3 results (early 2027); bond futures start date and gold receipt centres (early 2027); H2 capex near ₹450 cr (31 Mar 2027); FY27 dividend v parent cash (about May 2027); sale of up to 40% of the coal exchange and Hercules completion (2027).
 
 ## MILKYMIST | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
-
-Why on the list: sales of branded dairy foods grow fast and the operating margin has risen, but operating cash covered only 56% of plant spending from FY22 to FY26. New shares in 2026 cut the debt.
-
+Why on the list: a branded paneer, cheese and curd maker growing above 40% whose plant spending has outrun its operating cash. New shares sold in 2026 cut the debt; the test is whether its own cash can now pay for growth.
 KPIs:
-1. Sales growth: 41.6%, Q2 FY27
-2. Operating margin: 14.6%, H1 FY27 (13.7% in FY26)
-3. Cash after plant, interest, leases and supplier payments: minus ₹141.50 crore, H1 FY27 (minus ₹289.01 crore a year earlier)
-4. Net receivables: ₹284 crore, Sep 2026 (₹177 crore in Mar 2026)
-5. Borrowings: ₹906 crore, Sep 2026
-
-Strengthens: growth above the 40% guided for Q3; H2 margin at 15%; operating cash covers plant spending; direct farmer milk share rises from 74.34% (FY26).
-
-Breaks: receivables keep outgrowing sales; new borrowing for Perundurai or Baramati; milk cost rises not recovered in prices; Baramati slips.
-
-Linked entities: Asal Food Products, Jongsong Investments, Innoterra (milk supplier). Peers Hatsun, Heritage, Dodla, Parag. No major customer disclosed.
-
-Open threads:
-- Early 2027: Q3 FY27 results
-- 31 Mar 2027: Salem consent expires; Maharashtra milk at 1 lakh litres a day
-- 30 Jul 2027: first milk at Baramati
-- Aug 2027: ₹801 crore of deposits mature
-- By 31 May 2028: whey protein and lactose plant
+1. Sales growth: 41.6% in Q2 FY27, to ₹1,089 cr; guide above 40% for Q3
+2. Operating margin: 14.5% in Q2 FY27; guide 15% for H2
+3. Cash after plant, interest, leases and plant suppliers: minus ₹141.50 cr in H1 FY27 v minus ₹289.01 cr
+4. Net receivables: ₹284.17 cr in Sep 2026 v ₹176.51 cr in Mar 2026
+5. Borrowings: ₹906 cr in Sep 2026 v ₹1,672 cr in Mar 2026
+Strengthens: operating cash covers plant spending; margin reaches 15%; Baramati takes first milk on time.
+Breaks: receivables keep outgrowing sales; debt rises again for the ₹675 cr and ₹250 cr projects; milk cost rises are not passed on; margin held below 9% (Crisil downgrade signal).
+Linked entities: Innoterra (MilkLane), Jongsong Investments, IFC, Hatsun Agro, Heritage Foods, Dodla Dairy, Parag Milk Foods, Amul
+Open threads: Q3 results (early 2027); Salem consent expiry and 1 lakh litres a day in Maharashtra (31 Mar 2027); Baramati first milk (30 Jul 2027); ₹801 cr deposits mature (Aug 2027); whey plant (by 31 May 2028).
 
 ## AMBER | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
-
-Why on the list: sales grew 2.9 times from FY22 to FY26 on borrowing and acquisitions, but profit lagged. Electronics now nearly matches air conditioners in quarterly sales.
-
+Why on the list: a contract maker of air conditioners that used debt and acquisitions to add electronics, now almost as large in quarterly sales. Borrowings have quadrupled since March 2022 while 12-month profit is below FY22's.
 KPIs:
-1. Borrowings: ₹4,288 crore, Sep 2026 (₹2,306 crore in Mar 2026)
-2. Cash after plant, interest and leases: minus ₹1,774 crore, H1 FY27
-3. Profit after tax: ₹89 crore, 12 months to Sep 2026
-4. Operating margin: 4.6%, Q2 FY27 (7.7% in FY26)
-5. Electronics segment result: ₹104.57 crore, Q2 FY27 (₹37.43 crore a year earlier)
-
-Strengthens: IL JIN share sale approved; consumer segment back to profit; borrowings fall; clean FY27 audit opinion.
-
-Breaks: IL JIN sale delayed while capex stays at ₹1,800-2,000 crore a year; cost rises not passed on; railway guidance cut again; Hosur slips again.
-
-Linked entities: IL JIN, Sidwal, Ascent Circuits, Power-One, Shogini. Brands Voltas, Daikin, Blue Star. Partners Oppo, Korea Circuit, Yujin. Peers Dixon, PG Electroplast.
-
-Open threads:
-- Early 2027: Q3 FY27 results
-- By about Mar 2027: SEBI decision on IL JIN
-- Jan-Mar 2027: phone trials; Yujin approval
-- Mid-Feb to Jun 2027: Ascent Hosur start
-- Apr 2027: commercial phone output
-- About May 2027: FY27 results, audit opinion and net debt
+1. Borrowings: ₹4,288 cr in Sep 2026 v ₹2,306 cr in Mar 2026
+2. Cash after plant, interest and leases: minus ₹1,774 cr in H1 FY27 v minus ₹1,361 cr
+3. Operating margin: 4.6% in Q2 FY27 v 6.0%
+4. Electronics: sales ₹1,248 cr in Q2 FY27, up 94%; result ₹104.57 cr
+5. Consumer durables result: loss of ₹13.86 cr in Q2 FY27 v profit of ₹33.00 cr
+Strengthens: IL JIN share sale of up to ₹2,500 cr completes; consumer margins normalise by Mar 2027; phone trials bring a first order.
+Breaks: IL JIN sale delayed while capex runs at ₹1,800-2,000 cr a year; ICRA cuts the rating (its signal: debt held above 2.5 times operating profit); Hosur slips again; another qualified audit.
+Linked entities: IL JIN, Sidwal, Ascent, Shogini, Power-One, Voltas, Daikin, Blue Star, Oppo, Korea Circuit, Yujin; peers Dixon, PG Electroplast
+Open threads: Q3 results (early 2027); SEBI on IL JIN (by about Mar 2027); phone trials and Yujin approval (Jan-Mar 2027); Hosur start (mid-Feb to Jun 2027); FY27 audit opinion (about May 2027).
 
 ## DIXON | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
-
-Why on the list: sales rose four times from FY23 to FY26 on a thin margin. Supplier credit funds stock and customer bills, so cash moves far more than profit when that balance shifts.
-
+Why on the list: a contract maker of phones and electronics whose sales quadrupled in three years on a very thin margin. Suppliers fund its stock and customer bills, so cash can swing by far more than profit.
 KPIs:
-1. Operating margin: 2.7%, Q2 FY27 (3.8% a year earlier)
-2. Cash after plant, interest and leases: minus ₹1,055 crore, H1 FY27
-3. Net debt with leases: ₹848 crore, Sep 2026 (₹227 crore in Mar 2026)
-4. Phone volumes: about 0.97 crore units, Q2 FY27
-5. Phone incentive booked but not yet determined by government: ₹1,110.06 crore, flagged in FY26 audit report
-
-Strengthens: H2 operating cash recovers; margin rises from 2.7%; vivo venture enters the accounts; incentive claim accepted and paid.
-
-Breaks: suppliers shorten credit or customers pay late; Q3 phone volumes below 0.7 crore; vivo or display dates slip again; incentive claim cut.
-
-Linked entities: Padget, Ismartu, Q Tech India, Adivistar (vivo). Customers Motorola, Xiaomi, Transsion, Bharti Airtel. Partners HKC, Inventec, Signify, Gemtek. Peers Syrma SGS, Kaynes, Amber.
-
-Open threads:
-- 7 Jan 2027: postal vote on Prithvi Vachani
-- Early 2027: Q3 FY27 results
-- By 3 Feb 2027: Gemtek closing
-- Feb-Mar 2027: HKC mobile display line trials
-- Q4 FY27: vivo venture in accounts
-- About May 2027: FY27 cash and capex
+1. Operating margin: 2.7% in Q2 FY27 v 3.8%
+2. Phone volumes: about 0.97 cr units in Q2 FY27; guide 0.7-0.75 cr for Q3
+3. Cash after plant, interest and leases: minus ₹1,055 cr in H1 FY27 v plus ₹226 cr
+4. Net debt with leases: ₹848 cr in Sep 2026 v ₹227 cr in Mar 2026
+5. Owners' profit without the Aditya Infotech gain: ₹293 cr in Q2 FY27
+Strengthens: 80 to 85% of the working capital returns by Mar 2027, as guided; vivo venture enters the accounts in Q4; margin recovers.
+Breaks: memory stock does not unwind; suppliers shorten credit; the ₹1,110.06 cr incentive claim is cut or refused; vivo or display dates slip again; Q Tech units stay near November's 2.283 mn.
+Linked entities: Motorola, Xiaomi, Transsion, vivo, Bharti Airtel, Q Technology, HKC, Inventec, Signify, Gemtek; peers Amber, Kaynes, Syrma SGS
+Open threads: postal vote (7 Jan 2027); Q Tech bulletin (early Jan 2027); Q3 results (early 2027); Gemtek closing (by 3 Feb 2027); HKC phone line trials (Mar 2027); FY27 cash v ₹1,200 cr capex (about May 2027).
 
 ## MINDACORP | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
-
-Why on the list: sales doubled from FY22 to FY26 and the margin rose each year, but plant, interest and leases left only ₹76 crore of ₹2,061 crore of operating cash. The Flash stake was bought largely with debt.
-
+Why on the list: a maker of vehicle wiring, locks and clusters with rising sales and margin but little cash left after plant, interest and leases: ₹76 cr over FY22 to FY26. Its 49% of Flash Electronics was bought largely with debt.
 KPIs:
-1. Operating cash: ₹80 crore, H1 FY27 (₹308 crore a year earlier)
-2. Cash after plant, interest and leases: minus ₹215 crore, H1 FY27
-3. Borrowings: ₹1,432 crore, Sep 2026, of which ₹1,108 crore current
-4. Operating margin: 11.8%, Q2 FY27
-5. Customer bills ₹1,341 crore and stock ₹1,001 crore, Sep 2026
-
-Strengthens: working capital releases cash; promoter money shown to repay debt; margin reaches 12%; growth without VAST disclosed.
-
-Breaks: another cash shortfall in H2; borrowings rise; capex above "₹400-odd crore"; new plants slip.
-
-Linked entities: Flash Electronics (49%), Minda VAST (50%), Minda Instruments, Toyodenso, HCMF, Furukawa. Peers Motherson Sumi Wiring, Sansera.
-
-Open threads:
-- 28 Dec 2026: ₹100 crore commercial paper due
-- 3 Jan 2027: vote on ₹1,500 crore borrowing limit
-- Early 2027: Q3 FY27 results; ₹45.36 crore of fire claim
-- Apr-Jun 2027: switches, charger and Greater Noida start
-- Jul-Sep 2027: Pithampur lines
-- Nov 2027-May 2028: display plant
+1. Sales: ₹2,189 cr in Q2 FY27, up 42.6%, with Minda VAST now counted in full
+2. Operating margin: 11.8% in Q2 FY27; guide 11.5-12%
+3. Operating cash: ₹80 cr in H1 FY27 v ₹308 cr
+4. Borrowings: ₹1,432 cr in Sep 2026, ₹1,108 cr of it current
+5. Customer bills ₹1,341 cr and stock ₹1,001 cr in Sep 2026 v ₹995 cr and ₹710 cr in Mar 2026
+Strengthens: H2 cash recovers; the ₹315.56 cr of promoter money is shown to cut debt; margin reaches 12%.
+Breaks: customer bills and stock keep outgrowing sales; borrowings rise above ₹1,432 cr; capex overshoots about ₹400 cr; margin falls below 11.5%.
+Linked entities: Flash Electronics, VAST, Toyodenso, HCMF, Furukawa, Turntide; Mahindra, Tata Motors, Bajaj, Hero, TVS; peers Motherson Sumi Wiring, Pricol
+Open threads: ₹100 cr commercial paper due (28 Dec 2026); vote on ₹1,500 cr borrowing limit (3 Jan 2027); Q3 results, Noida restart and ₹45.36 cr insurance (early 2027); Toyodenso and charger start (Apr-Jun 2027).
 
 ## PRICOLLTD | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
-
-Why on the list: sales are growing while cash collection has slowed and five plastics plants are being built. The display business, 60% of FY26 sales, is to be split off and the family has agreed to sell its stake in it to Topaz.
-
+Why on the list: a maker of vehicle displays, pumps and plastics that plans to split off its display business, 60% of sales. The promoters have agreed to sell their stake in that half to a Warburg Pincus affiliate while operating cash has halved and five plastics plants are being built.
 KPIs:
-1. Operating cash: ₹72 crore, H1 FY27 (₹146 crore a year earlier)
-2. Customer bills: ₹813 crore, Sep 2026 (₹577.80 crore in Mar 2026)
-3. Borrowings: ₹511 crore, Sep 2026 (₹363 crore in Mar 2026)
-4. Operating margin: 11.2%, Q2 FY27 (11.7% a year earlier)
-5. Plastics sales: ₹312 crore, Q2 FY27
-
-Strengthens: customer bills fall; customers agree to pay new costs; plastics plants start on time; split approved with profit by business shown.
-
-Breaks: operating cash stays below plant spending; margin falls further; borrowings keep rising; split blocked or delayed.
-
-Linked entities: Pricol Autotech, Pricol Precision Products, Topaz (Warburg Pincus affiliate). Customers TVS, Bajaj, Hero, Honda. Peers Minda Instruments, Visteon.
-
-Open threads:
-- Early 2027: Q3 FY27 results and cost talks
-- No date: regulator's view on the split
-- 1 Apr 2027: draft appointed date
-- Apr-Jun 2027: Hosur production
-- About May 2027: FY27 results
-- By Sep 2027: Bhiwadi; polymer centre
+1. Operating cash: ₹72 cr in H1 FY27 v ₹146 cr
+2. Customer bills: ₹812.77 cr in Sep 2026 v ₹577.80 cr in Mar 2026
+3. Borrowings: ₹511 cr in Sep 2026 v ₹363 cr in Mar 2026
+4. Operating margin: 11.2% in Q2 FY27 v 11.7%; target 12.5-13%
+5. Plastics: sales ₹312 cr in Q2 FY27 at a 9.9% margin
+Strengthens: customers agree to pay the new input costs; customer bills fall; the split is approved; new plastics plants fill.
+Breaks: another half of falling cash; debt above 2 to 2.25 times operating profit (Crisil downgrade signal); the scheme or Topaz sale fails; margin slips below 11.2%.
+Linked entities: Pricol Autotech, Topaz (Warburg Pincus), TVS Motor, Bajaj, Honda, Hero, Royal Enfield, BOE Varitronix; peers Minda Corporation, Uno Minda, Visteon
+Open threads: Q3 results and cost talks (early 2027); regulator's view on the scheme; draft split date (1 Apr 2027); Hosur (Apr-Jun 2027); Bhiwadi and polymer centre (by Sep 2027).
 
 ## PIDILITIND | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
 
-Why on the list: A cash-rich adhesives brand business is absorbing a jump in its main input, vinyl acetate monomer (VAM), while bills and stock take up cash. In Q2 FY27 sales rose 20.9% and operating profit 3.1%.
+Why on the list: Pidilite is a cash-rich brand business absorbing an input-cost shock and a working-capital build together. In Q2 FY27 sales rose ₹743 crore on a year earlier while operating profit rose ₹27 crore.
 
 KPIs:
-1. VAM consumed: $1,630 a tonne, Q2 FY27 ($883 a year earlier)
-2. Operating margin: 20.4%, Q2 FY27 (23.9% a year earlier)
-3. Underlying volume growth, parent: 10.7%, Q2 FY27
-4. Cash from operations: ₹1,098 crore, H1 FY27, down 23.4%
-5. Bills over six months overdue: ₹149 crore, Mar 2026
+1. Operating margin: 20.4%, Q2 FY27 (company range 20 to 24%)
+2. VAM (main raw material) consumed: $1,630 a tonne, Q2 FY27 ($883 a year earlier)
+3. Underlying volume growth: 10.7%, Q2 FY27
+4. Operating cash: ₹1,098 crore, first half FY27, down 23.4%
+5. Bills over six months overdue: ₹149 crore, Mar 2026 (₹107 crore, Mar 2025)
 
-Strengthens: margin in the upper part of management's 20-24% range in H2 FY27; volume growth holds after the 1 October price rise; receivables and stock release cash.
+Strengthens: the 1 October price rise restores margin without losing volume; receivables and stock release cash.
 
-Breaks: margin below 20%; volume growth slows after price rises; overdue bills rise again; dividends keep exceeding cash after capex.
+Breaks: margin falls out of the 20 to 24% range; volume growth drops below double digits; dividends again exceed cash after capex; overdue bills keep rising.
 
-Linked entities: Parekh family (69.18%); Vinyl Chemicals (40.64% associate, VAM supplier); Nina Percept; ICA Pidilite; Hwaseung; Jowat; Asian Paints (rival, VAM plant planned).
+Linked entities: Parekh family (69.18%); Vinyl Chemicals (40.64% associate, VAM supplier); partners Jowat, CollTech, Hwaseung, Grupo Puma; Asian Paints (VAE maker).
 
-Open threads: second price rise, late Q3 or early Q4 FY27; December quarter results, early 2027; FY27 accounts, about May 2027; CFO handover and Finemake closing, during 2027; Asian Paints VAM plant, first half of 2028.
+Open threads: second price rise, late Q3 or early Q4 FY27; December quarter results, early 2027; Finemake sale closing; CFO handover, 2027; Asian Paints' VAM plant, first half 2028.
 
 ## BIOCON | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 
-Why on the list: Buying Viatris's biosimilars business in November 2022 helped double sales from FY22 to FY26, but owners' profit fell from ₹648 crore to ₹386 crore. Capital added from FY23 to FY26 earned 0.87%.
+Why on the list: The November 2022 Viatris purchase doubled the business but has not raised earnings. From FY23 to FY26 operating profit after depreciation rose ₹100 crore on ₹11,548 crore of added capital.
 
 KPIs:
-1. Biosimilars segment result: ₹32.5 crore, 1.2% of sales, Q2 FY27
-2. Cash after capex, interest and leases: minus ₹541 crore, H1 FY27
-3. Borrowings: ₹15,110 crore, Sep 2026
-4. Interest cover: 1.25 times, H1 FY27
-5. Inventory: 405 days, H1 FY27
+1. Biosimilars segment result: ₹32.5 crore, 1.2% of sales, Q2 FY27 (6.1% a year earlier)
+2. Cash after capex, interest and leases: minus ₹541 crore, first half FY27
+3. Borrowings: ₹15,110 crore, Sep 2026; ₹6,548 crore due within a year at Mar 2026
+4. Interest: ₹240 crore, Q2 FY27, down 12%
+5. Inventory: 405 days, first half FY27 (353, FY26)
 
-Strengthens: deferred Q2 biosimilar sales appear in Q3; FY27 biosimilar margin reaches 25% before research; pertuzumab approvals become billed sales; interest keeps falling.
+Strengthens: deferred sales of about $20 million land in Q3; pertuzumab turns into billed sales; interest savings near ₹300 crore a year.
 
-Breaks: segment margin stays near 1.2%; cash after capex and interest stays negative; goodwill is written down; short-term debt is not refinanced.
+Breaks: biosimilar margin misses 25% before research in FY27; goodwill of ₹18,378 crore is written down; "Project 12" slips again; Syngene does not return to growth in FY28.
 
-Linked entities: Syngene (52.41%, Mar 2026); Biocon Biologics; Viatris; Civica; Eris Lifesciences; Bristol Myers Squibb; Janssen; Duopharma; Bionovis; Zoetis; Sandoz; Organon; Celltrion.
+Linked entities: Syngene (52.41%), Biocon Biologics; Viatris, Civica, Eris, Bristol Myers Squibb, Zoetis, Duopharma, Bionovis; rivals Sandoz, Organon, Celltrion.
 
-Open threads: December quarter results, early 2027; first Brazil pertuzumab supplies, Jan to Mar 2027; FY27 margin targets, 31 March 2027; "Project 12" and the ₹2,469 crore debt gap, about May 2027; US pertuzumab, Jul to Sep 2028; $800 million notes, October 2029.
+Open threads: Brazil supplies, Jan to Mar 2027; Europe pertuzumab launch, early 2027; new operating chief, April 2027; US pertuzumab, Jul to Sep 2028; $800 million notes, Oct 2029.
 
 ## SUNPHARMA | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
 
-Why on the list: A drug maker with ten-year operating cash of 126% of profit bought Organon on 11 December 2026 with a secured bridge loan. S&P puts the loan at $8.3 billion, due October 2027.
+Why on the list: Sun turned profit into cash for ten years (₹78,481 crore from operations, FY17 to FY26) and now carries a large short loan. It closed the Organon purchase on 11 December 2026.
 
 KPIs:
-1. Combined net debt: $8.1 billion, 2.2 times operating profit (company figure, 11 Dec 2026)
-2. Cash from operations: ₹3,141 crore, H1 FY27 (₹4,781 crore a year earlier)
-3. Operating margin: 29.3%, Q2 FY27
-4. US sales in dollars: down 8.2%, Q2 FY27
-5. Innovative medicines: $356 million, Q2 FY27
+1. Organon bridge loan: $8.3 billion by S&P's account, due Oct 2027
+2. Combined net debt: $8.1 billion, 2.2 times operating profit (company, 11 Dec 2026)
+3. Operating cash: ₹3,141 crore, first half FY27, down 34%
+4. Innovative medicines sales: $356 million, Q2 FY27 ($333 million a year earlier)
+5. US sales: down 8.2% in dollars, Q2 FY27
 
-Strengthens: signed long-term refinancing of the bridge; Organon savings reported against the $350 million-plus target; Halol cleared by the US regulator; operating cash recovers.
+Strengthens: signed long-term refinancing; savings reported against the $350 million target; Halol import alert lifted.
 
-Breaks: no refinancing as October 2027 nears; Organon sales keep falling; US price deductions take a larger share; Assam stays paused.
+Breaks: no replacement before October 2027; debt stays above 2 times operating profit (S&P's stated trigger); Organon sales keep falling; Assam stays paused.
 
-Linked entities: Shanghvi Finance (40.30%); Organon; Taro; Almirall; CMS; Hikma; Philogen; LIB Therapeutics; Samsung Bioepis; Merck; Lupin; Cipla; Dr Reddy's.
+Linked entities: Shanghvi family (52.68%); Organon; partners Almirall, CMS, Hikma, Philogen, LIB Therapeutics; Samsung Bioepis (supplier); peers Lupin, Cipla, Dr Reddy's.
 
-Open threads: US tariff hearing, 25 January 2027; first balance sheet with Organon, early 2027; Assam remediation, early 2027; FY27 sales and research guidance, 31 March 2027; bridge due October 2027; Series A debenture put, 27 March 2028.
+Open threads: US Section 301 hearing, 25 Jan 2027; first accounts with Organon, early 2027; auditor vote, FY27 annual meeting; debenture put, 27 Mar 2028.
 
 ## BOSCHLTD | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 
-Why on the list: The German parent is owner, supplier, licensor and customer. On 1 July 2026 the company paid ₹9,015 crore in cash to the group for Bosch Chassis Systems India, equal to 61% of March 2026 shareholders' funds.
+Why on the list: Much of Bosch Limited's money flows to and from its German parent. Payments to three group companies were 30.6% of FY26 sales. In July 2026 it paid ₹9,015 crore in cash for a sister company, Bosch Chassis.
 
 KPIs:
-1. Bosch Chassis operating margin: 15.5%, Q2 FY27 (above 18% in FY26)
+1. Bosch Chassis operating margin: 15.5%, Q2 FY27 (above 18%, FY26)
 2. Automotive segment margin: 13.8%, Q2 FY27 (15.5% a year earlier)
-3. Sales growth, restated: 28.2%, Q2 FY27
-4. Purchases, royalty and fees to three group companies: 30.6% of sales, FY26
-5. Cash from operations: ₹1,168 crore, H1 FY27
+3. Cash after capex, leases and interest: ₹767 crore, first half FY27 (₹964 crore)
+4. Royalty and technical fees: ₹475 crore, FY26, up 28%
+5. Cash ₹289 crore, investments ₹2,337 crore, Sep 2026
 
-Strengthens: Bosch Chassis margin returns to 18%; cost increases recovered from customers; new rules add parts per vehicle.
+Strengthens: chassis margin recovers; customers accept cost increases; new emission and safety rules add parts per vehicle.
 
-Breaks: margins stay down past the December quarter; royalty keeps outgrowing sales; a large Nashik labour bill; more cash paid to the group.
+Breaks: margin squeeze outlasts the December quarter; royalty keeps outgrowing sales; GST and customs claims (₹744 crore, Mar 2026) turn into payments.
 
-Linked entities: Robert Bosch GmbH; Bosch Automotive Electronics India; Tata AutoComp; Wheels India; Brakes India; TAFE; Escorts Kubota; Uno Minda; Endurance; Bharat Forge.
+Linked entities: Robert Bosch GmbH (parent, supplier), Bosch Automotive Electronics India; Tata AutoComp, Wheels India, Brakes India (ventures); TAFE, Escorts Kubota; peers Uno Minda, Endurance.
 
-Open threads: Nashik order, about 31 December 2026; Zexel pump line at Jaipur, end 2026; results, 3 February 2027; CAFE Phase 3, April 2027; claims and royalty, about May 2027; joint venture production, mid-2027 and end-2027.
+Open threads: Nashik labour order, about 31 Dec 2026; Jaipur pump line, end 2026; results, 3 Feb 2027; CAFE Phase 3, April 2027; ventures, mid and end-2027.
 
 ## BALKRISIND | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 
-Why on the list: An off-highway tyre exporter is spending more on plant than its operations bring in. From FY22 to FY26 plant took ₹8,943 crore against ₹8,452 crore of operating cash.
+Why on the list: BKT, an off-highway tyre maker, is spending more than its cash. FY22 to FY26 operating cash was ₹8,452 crore against ₹8,943 crore of plant spending. The gap widened in first-half FY27.
 
 KPIs:
-1. Cash from operations: ₹27 crore, H1 FY27 (₹1,263 crore a year earlier)
-2. Borrowings: ₹6,047 crore, Sep 2026 (₹4,106 crore in March)
+1. Operating cash: ₹27 crore, first half FY27 (₹1,263 crore a year earlier)
+2. Borrowings: ₹6,047 crore, Sep 2026 (₹4,106 crore, Mar 2026); ₹4,431 crore due within a year
 3. Operating margin: 18.2%, Q2 FY27 (21.4% a year earlier)
-4. Inventory: ₹2,563 crore, Sep 2026
-5. Tonnes sold: 185,167, H1 FY27, up 22.7%
+4. Inventory: ₹2,563 crore, Sep 2026 (₹1,808 crore, Mar 2026)
+5. Tonnes sold: 185,167, first half FY27, up 22.7%
 
-Strengthens: stock falls and operating cash recovers; margin returns to management's 20-25% range; Pirelli production starts with a disclosed minimum volume.
+Strengthens: stock unwinds; margin returns to management's 20 to 25% range; Pirelli minimum volume disclosed.
 
-Breaks: margin stays below 18-20%, the level Crisil flagged; borrowings keep rising; capex again exceeds guidance; short-term debt is not renewed.
+Breaks: margin falls below Crisil's 18 to 20% level; FY27 capex passes ₹3,000 crore; borrowings keep rising; own car tyres slip again.
 
-Linked entities: Poddar family group (58.29%); Pirelli; John Deere, Caterpillar, JCB and CLAAS (named by the company); Michelin; Titan; Yokohama; CEAT; Apollo Tyres; MRF.
+Linked entities: Poddar family (58.29%); Pirelli (customer, technical partner); John Deere, Caterpillar, JCB, CLAAS (customers, company claim); peers CEAT, Apollo Tyres, Michelin, Titan.
 
-Open threads: ₹200 crore commercial paper due 24 December 2026; own car tyres, January 2027; December quarter results, early 2027; FY27 capex against ₹2,500-3,000 crore, 31 March 2027; first Pirelli output, during 2027; Waluj consent expiry, 31 December 2027.
+Open threads: ₹200 crore commercial paper due 24 Dec 2026; car tyre launch, Jan 2027; first Pirelli output, 2027; ₹24.08 crore tax credit appeal; Waluj consent ends 31 Dec 2027.
 
 ## GRSE | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
 
-Why on the list: A government-owned warship yard whose profit has run far ahead of cash. From FY22 to FY26 it reported ₹2,050 crore of profit and ₹113 crore of operating cash. A corvette contract of "₹32,000 crore plus" was signed on 2 November 2026.
+Why on the list: GRSE's profit has run far ahead of its cash. FY22 to FY26 profit was ₹2,050 crore and operating cash ₹113 crore. A corvette contract of ₹32,000 crore plus, signed 2 November 2026, refilled a shrinking order book.
 
 KPIs:
-1. Cash from operations: minus ₹354.69 crore, H1 FY27
-2. Order book: about ₹44,846 crore, Nov 2026 (management); ₹12,978 crore, Sep 2026
-3. Operating margin: 10.7%, Q2 FY27
-4. Customer bills: ₹1,103 crore, Sep 2026
-5. Overdraft: ₹136 crore, Sep 2026
+1. Operating cash: minus ₹355 crore, first half FY27 (minus ₹290 crore, FY26)
+2. Order book: about ₹44,846 crore, Nov 2026, management (₹12,978 crore, Sep 2026)
+3. Customer bills: ₹1,103 crore, Sep 2026 (₹1,221 crore, Mar 2026)
+4. Operating margin: 10.7%, Q2 FY27 (9.3% a year earlier)
+5. Overdraft: ₹136 crore, Sep 2026 (nil, Mar 2026)
 
-Strengthens: corvette advances arrive; operating cash turns positive; the P-17B frigate bid is won; the interceptor boat bid becomes a contract.
+Strengthens: corvette advances arrive; P-17B lowest-bidder result; interceptor boat contract signed.
 
-Breaks: cash stays negative despite the new order; the revenue dip after FY27 is deeper or longer than management says; new yards are funded by debt; ship deliveries slip again.
+Breaks: operating cash stays negative; overdraft grows; revenue dip runs past FY29; Raichak (₹2,896 crore) starts without stated funding.
 
-Linked entities: President of India (74.50%); Indian Navy; Coast Guard; Carsten Rehder; ONGC; NCPOR; DRDO; Rolls-Royce Solutions; Mazagon Dock; Cochin Shipyard; Goa Shipyard.
+Linked entities: Government of India (74.50%); Navy, Coast Guard, ONGC, Carsten Rehder, NCPOR (customers); Rolls-Royce Solutions (engine licence); peers Mazagon Dock, Cochin Shipyard, Goa Shipyard.
 
-Open threads: 32-ship capacity, December 2026; December quarter results, early 2027; P-17B result, about March 2027; Bangladesh dredger, by April 2027; last anti-submarine craft, first half of 2027; Raichak permits and funding, during 2027.
+Open threads: third P-17A frigate and 32-ship capacity, Dec 2026; P-17B result, about four months from 19 Nov 2026; dredger, by April 2027; last anti-submarine craft, first half 2027.
+
