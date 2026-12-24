@@ -2150,3 +2150,159 @@ Strengthens: KPMG findings show no wider fault; H2 income of ₹398 cr or more; 
 Breaks: proof the weak keys were misused; regulator action on the Indian licence; a cut below ₹800 cr or ₹125 cr; order book below ₹238 cr in May 2027; Cryptas goodwill write-down.
 Linked entities: Cryptas, PrimeSign, Two95, Ikon, InCommon, Bluesky Infotech, 3i Infotech, Protean, Capricorn, DigiCert, Sectigo.
 Open threads: CCA dates 30 Dec 2026 and 1 Jan 2027; KPMG review (due 4 Dec, unpublished); UAE licence; Cryptas payment; 3i dispute (three SEBI complaints, no finding; chairman's group held 11.05% of 3i on 21 Sep 2026); stage II surveillance.
+
+## ZENTEC | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: A few government orders drive sales of simulators and counter-drone systems. Cash arrives well after profit: ₹58 cr of operating cash on ₹770 cr of profit, Apr 2021 to Sep 2026.
+KPIs:
+1. Operating cash: −₹303 cr against ₹124 cr profit, H1 FY27
+2. Working capital, company count: 379 days, Sep 2026 (196, Mar 2026; long-term aim 140-150)
+3. Receivables: ₹479 cr, Sep 2026 (₹224 cr, Mar 2026)
+4. Order book: ₹1,376 cr, Sep 2026 (₹1,239.02 cr, Jun 2026)
+5. Operating margin: 38.2%, Q2 FY27 (37.3% a year earlier)
+Strengthens: September bills collected; FY27 sales reach the company's ₹1,200-1,300 cr; fast-track counter-drone orders placed; overseas sales recover.
+Breaks: working-capital days rise above 379; FY27 sales target cut again; fast-track orders slip past Mar 2027; sustained sales below ₹750 cr or margin below 20% (Crisil sensitivities).
+Linked entities: Atluri family (promoters, 48.51%); units ARI, Unistring, Anawave, Vector Technics; associate AiTuring; peers MTAR, Astra Microwave, Apollo Micro, Paras. Main customers and suppliers not named.
+Open threads: Traana closing, 15 Jan 2027; first Dashagriv tranche, 2 Feb; Q3 results, ARI court case and Cogknit closing, early 2027; fast-track buying deadline, 31 Mar; FY27 results, about May; first HyperStrike orders, FY28.
+
+## MANKIND | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: The ₹13,768 cr purchase of Bharat Serums (BSV) in Oct 2024 turned a net-cash drug maker into a borrower. Sales rose 38% from FY24 to FY26 while owners' profit stayed at ₹1,913 cr.
+KPIs:
+1. Return on capital: 13.1%, FY26 (25.4%, FY24)
+2. Borrowings: ₹5,280 cr, Sep 2026 (₹6,204 cr, Mar 2026)
+3. Operating cash ÷ operating profit: 81%, H1 FY27 (92% a year earlier)
+4. Operating margin: 27.1%, Q2 FY27 (25.0% a year earlier)
+5. BSV growth, management figure: about 20%, Q2 FY27 (about 21%, Q1)
+Strengthens: return on capital moves back towards the missed 20% promise; BSV's recurring profit disclosed; last ₹2,500 cr purchase debenture repaid on time.
+Breaks: customer bills rise above ₹2,179 cr and stock above ₹2,345 cr (Sep 2026); FY27 margin below the 25.5-26.5% guide; price caps cut cancer drug sales; tax demands grow from ₹1,112.94 cr.
+Linked entities: Juneja and Arora families (promoters, 72.62%); BSV; licensors Novartis, AstraZeneca, Takeda, Biocon, Innovent, Roche; peers Sun, Cipla, Torrent, Alkem. Customers not named.
+Open threads: Q3 results, early 2027; FY27 margin and Vadodara plant spending, 31 Mar; Prolijune and Pavi mergers, 1 Apr; annual report, mid-2027; BSV winding-up and Armed Cell deal, 2027; debenture due, 16 Nov 2027; consumer recovery, FY28.
+
+## PAYTM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Payments firm that rebuilt after the 2024 curbs on its associate bank. FY26 brought its first full-year profit, ₹553 cr for owners, but operations used ₹743 cr of cash.
+KPIs:
+1. Cash after asset purchases, interest and leases: −₹43 cr, H1 FY27 (−₹1,274 cr, FY26)
+2. Operating margin: 10.2%, Q2 FY27 (company target 15-20%, FY27-FY28)
+3. Contribution margin: 56%, Q2 FY27 (59% a year earlier)
+4. Loan guarantee expense: ₹180 cr, H1 FY27 (₹64 cr a year earlier)
+5. Financial services distribution revenue: ₹912 cr, Q2 FY27 (+49.3%)
+Strengthens: full-year cash after these costs turns positive; operating profit above ₹270 cr a quarter; final RBI wallet approval; UPI merchant fee gets a date.
+Breaks: guarantee expense above ₹180 cr a half; bills over six months late above 31.8% (Mar 2026); wallet approval refused; adverse SEBI or FEMA order.
+Linked entities: no promoter; founder Vijay Shekhar Sharma 9.02%; unit PPSL; lenders Piramal Finance, UGRO, Suryoday; UPI banks Axis, HDFC, SBI, YES; supplier Groq; peers Pine Labs, MobiKwik, PhonePe.
+Open threads: Q3 results, early 2027; FY27 results, about May 2027; AI revenue line, about Q2 FY28; margin target, FY27-FY28. No date: UPI fee, wallet, CardUp deal, SEBI and FEMA matters, First Games GST case.
+
+## EIHOTEL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Owner and manager of Oberoi and Trident hotels, with no borrowings at Mar 2026. Operating cash was 135% of owners' profit over FY23-FY26, but property spending is now growing faster than cash.
+KPIs:
+1. Cash after property, interest and leases: −₹117 cr, H1 FY27 (+₹69 cr a year earlier)
+2. Property spending: ₹393 cr, H1 FY27 (₹693 cr, FY26)
+3. Operating margin: 27.2%, Q2 FY27 (25.7% a year earlier)
+4. India room rate, all hotels: ₹19,216, Q2 FY27 (+20.4%); occupancy 71% (72%)
+5. Cash, bank and current investments: ₹1,149 cr, Sep 2026
+Strengthens: occupancy recovers with Mumbai rooms back; Rajgarh makes an operating profit; Wildflower Hall deed signed; Hebbal cost published.
+Breaks: yearly capex above the guided ₹600-700 cr; hotel dates slip again; Hyderabad or Tirupati costs exceed ₹777 cr or ₹344 cr.
+Linked entities: Oberoi family (promoters, 32.85%); holders Reliance 18.83%, ITC 16.13%; associate EIH Associated Hotels; peers Indian Hotels, ITC Hotels, Leela, Chalet, Lemon Tree. Suppliers not named.
+Open threads: Q3 results, Hebbal start and Goa approvals, early 2027; Wildflower deed, by Mar; FY27 results, about May; tax orders and Visakhapatnam, 2027; Gandikota, 17 Jan 2028; Kolkata, London, Goa, 2028; Tirupati, Hyderabad, 2030.
+
+## MAXHEALTH | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Hospital chain whose operating cash was 117% of profit over FY22-FY26. Hospital spending took 91% of FY26 operating cash (28%, FY23), before acquisitions.
+KPIs:
+1. Cash after property, interest, leases and acquisitions: −₹120 cr, H1 FY27 (−₹169.78 cr a year earlier)
+2. Net debt, company network figure: ₹2,369 cr, Sep 2026 (₹1,908 cr, Mar 2026)
+3. Network receivable days: 93, Sep 2026 (87, Mar 2026)
+4. Occupancy: 77% on 5,518 beds, Q2 FY27 (77% on 4,760)
+5. Operating margin: 27.7%, Q2 FY27 (26.9% a year earlier)
+Strengthens: receivable days fall below 93; free cash conversion returns to the company's 62-65% aim; Gurugram Sector 56 opens on time; sales growth quickens.
+Breaks: net debt rises above ₹2,369 cr; Gurugram slips again; Kalinga petitions succeed; drug margin cap cuts pharmacy income.
+Linked entities: Abhay Soi (promoter, 23.71%); units Crosslay, Alps, Kalinga; partner societies GM Modi, Devki Devi, Balaji; Muthoot (Dwarka); peers Apollo, Fortis, Manipal, Medanta, Narayana. Suppliers not named.
+Open threads: Kalinga hearing, 21 Jan 2027; first renovated Bhubaneswar beds, about Jan; Q3 results, early 2027; Gurugram phase 1, Mar-Apr; FY27 results, about May; Kanpur loan and margin cap ruling, 2027; Zirakpur, Nagpur, Noida beds, Dec 2027.
+
+## APOLLOHOSP | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Hospitals earn most of the profit; a large, thin-margin pharmacy arm is being split off. Owners' profit rose 32.0% in Q2 FY27, but plant, interest and leases used almost all first-half operating cash.
+KPIs:
+1. Cash after capex, interest and leases: ₹22.9 cr, H1 FY27 (₹354.5 cr a year earlier)
+2. Net receivables: ₹4,256.2 cr, Sep 2026 (₹3,484.9 cr, Mar 2026)
+3. Established hospitals' operating margin: 25.8%, Q2 FY27
+4. New-hospital operating loss: ₹73 cr, H1 FY27 (guided limit ₹150 cr, FY27)
+5. HealthCo operating margin: 5.9%, Q2 FY27 (4.5%, FY26)
+Strengthens: receivables fall; three more new hospitals break even by Mar 2027; pharmacy split gets IRDAI and NCLT approval.
+Breaks: supplier credit (₹601 cr, H1 FY27) reverses; new-hospital losses pass ₹150 cr; split delayed again; price caps cut income.
+Linked entities: Reddy family (promoters, 28.02%); customer Apollo Pharmacies; suppliers Keimed, Palepu, Sanjeevani, Vitamed; Advent (HealthCo investor); peers Max, Fortis, Manipal, Narayana.
+Open threads: insurance agency break-even, Dec 2026; Q3 results, early 2027; pharmacy split and listing, Jan-Mar; break-evens and FY27 guidance, 31 Mar; annual report, mid-2027; all 1,395 planned beds, 12-18 months from the Q2 call; Worli, Lucknow, FY29-FY31.
+
+## URBANCO | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: In the four quarters to Sep 2026 the three older businesses made about ₹204 cr of segment profit. InstaHelp, the 15-minute house-help service, lost about ₹485 cr. New shares have met the cash gap.
+KPIs:
+1. InstaHelp segment loss: ₹173 cr, Q2 FY27 (Q1 ₹132 cr)
+2. InstaHelp loss per order ₹279 and order value ₹114, Q2 FY27 (management measures)
+3. Group adjusted operating loss: ₹144 cr, Q2 FY27 (management measure)
+4. India services adjusted margin: 3.5% of net transaction value (NTV), Q2 FY27 (company)
+5. Group cash from operations: minus ₹136.0 cr, H1 FY27
+Strengthens: InstaHelp loss below ₹173 cr; order value rising toward the ₹300 or so management says it needs; group adjusted break-even by Q3 FY28.
+Breaks: InstaHelp loss above ₹173 cr; order value below ₹114; Native NTV growth for Q2 and Q3 FY27 combined under the guided 50–55%.
+Linked entities: No parent. Amber Enterprises (makes some Native products), SMASCO (Saudi venture), SBI Mutual Fund (holder). Foreign peers: Airtasker, Angi.
+Open threads: Early 2027: December quarter results, use of ₹2,500 cr placement. Through 2027: air conditioner deliveries. Mid-2027: annual report, GST disputes. Q3 FY28: break-even date.
+
+## MAHABANK | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Loans are growing faster than cheap deposits. In the year to Sep 2026 loans rose ₹75,241 cr and deposits ₹66,616 cr, of which ₹18,597 cr was current and savings money (CASA).
+KPIs:
+1. CASA share of deposits: 46.47%, Sep 2026 (50.35% a year earlier)
+2. Gross loans to deposits, bank: 87.50%, Sep 2026
+3. Margin in India, bank: 3.97%, Q2 FY27
+4. Tier I ratio, bank: 16.37%, Sep 2026
+5. Gross bad loans: 1.25%, Sep 2026; small business 1.79%, retail 0.37%
+Strengthens: CASA balance above ₹174,576 cr; government approval of the ₹5,000 cr share sale; about ₹1,500 cr of state waiver money received.
+Breaks: CASA share below 46.47%; Tier I nearing Crisil's 11% level; retail or small-business bad loans above 0.37% or 1.79%; another loss at the rural associate (₹173.48 cr share in Q2 FY27).
+Linked entities: Government of India (73.60%), Maharashtra Gramin Bank (35% associate), LIC (holder), SIDBI (lender), IBM (supplier). Peers: Indian Bank, Bank of India, Central Bank of India.
+Open threads: Early 2027: December quarter results. Feb 2027: drought relief applications. 31 Mar 2027: waiver money, ₹10,000 cr corporate payout. 1 Apr 2027: expected-loss rules. FY27: share sale. Sep 2031: US$500 million bond due.
+
+## BANKBARODA | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Loans have outgrown interest income. From FY22 to FY26 group net loans rose 81% and net interest income 52%. Treasury gave most of the latest rise in other income.
+KPIs:
+1. Net interest margin, bank: 2.74%, Q2 FY27 (2.96% a year earlier)
+2. Fee income, bank: ₹1,637 cr, Q2 FY27 (₹1,790 cr a year earlier)
+3. Domestic current and savings share: 36.37%, Sep 2026
+4. Return on equity: 11.63%, H1 FY27 (company)
+5. Gross bad loans, bank: 1.78%, Sep 2026
+Strengthens: margin in the upper half of the guided 2.75 to 2.95%; fees above ₹1,637 cr; FY27 return on equity at the guided 15 to 16%.
+Breaks: margin below 2.74%; current and savings share below 36.37%; group stable funding ratio below 116.27%; FY27 credit cost above the guided 0.6%.
+Linked entities: Government of India (63.97%), IndiaFirst Life, BOBCARD, Nainital Bank, BNP Paribas (fund venture). Peers: State Bank of India, Punjab National Bank, Canara Bank.
+Open threads: 31 Dec 2026: overseas borrowing window ends. Early 2027: December quarter results. 8 Feb 2027: B R Shetty suit hearing. 31 Mar 2027: FY27 guidance test. 1 Apr 2027: expected-loss rules. Mid-2027: annual report. Mar 2028: ₹8,500 cr equity raise.
+
+## KOTAKBANK | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: The group holds more capital than it uses. From FY22 to FY26 shareholders' funds grew 17.0% a year and profit 12.4%. Return on equity fell to 10.7% in FY26 from 14.1% in FY25.
+KPIs:
+1. Return on equity, group: 11.70% annualised, Q2 FY27
+2. Lending margin, bank: 4.31%, Q2 FY27 (4.53% in Q1)
+3. Current and savings share (CASA), bank: 38.2%, Sep 2026
+4. Large loans 61 to 90 days overdue (SMA-2): ₹468 cr, Sep 2026 (₹249 cr in June)
+5. Return on assets, bank: 1.92% annualised, Q2 FY27
+Strengthens: bank return on assets above the 2% aim; the ₹55,344 cr foreign-currency deposits lent to customers; Deutsche deal closed with customers retained.
+Breaks: margin below 4.31%; CASA below 38.2%; SMA-2 above ₹468 cr; expected-loss charge above management's ceiling of 2% of net worth.
+Linked entities: No parent; Uday Kotak (25.69%). Kotak Securities, Kotak Life, Deutsche Bank (seller), IndiGo (card partner). Peers: HDFC Bank, ICICI Bank, Axis Bank.
+Open threads: 1 Jan 2027: Anup Kumar Saha becomes chief executive. Early 2027: December quarter results. 1 Apr 2027: expected-loss rules. FY27 results: returns, dividend. Sep 2027: Deutsche closing. FY28: bonds up to ₹50,000 cr, if shareholders approve.
+
+## AXISBANK | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Size has grown faster than earnings. From FY24 to FY26 group loans rose 30% and net interest income 13.8%, while profit after tax was flat.
+KPIs:
+1. Net interest margin, bank: 3.36%, Q2 FY27; 3.47% without the foreign-currency deposit scheme (management)
+2. Current and savings share (CASA), bank: 36%, Sep 2026 (40% a year earlier)
+3. Retail share of loans: 54%, Sep 2026 (management)
+4. Return on equity, group: 13.96% annualised, Q2 FY27 (management)
+5. Gross bad loans, bank: 1.16%, Sep 2026
+Strengthens: reported margin rising to 3.47% and then toward the 3.80% aim; retail share back to at least 55%; return on equity nearing the bank's 18% aim.
+Breaks: margin below 3.36%; CASA below 36%; retail share below 54%; run-off of the ₹101,800 cr scheme deposits after their one-year lock-in.
+Linked entities: LIC (promoter, 7.86%), Axis Finance, Axis Max Life, Schroders (fund partner), Finacle (software). Peers: HDFC Bank, ICICI Bank, Kotak Mahindra Bank.
+Open threads: Early 2027: December quarter results. 1 Apr 2027: new loan-loss rules. Apr to May 2027: FY27 results. Apr to July 2027: insurance commission rules. Second half of 2027: scheme deposits renew or leave. 31 Mar 2028: ₹1,231 cr write-back deadline.
+
+## RUBICON | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
+Why on the list: Profit is running ahead of cash. In H1 FY27 profit rose 80% while operating cash fell 5%. FY26 cash was helped by selling more customer bills to a finance company (factoring).
+KPIs:
+1. Operating cash: ₹98.9 cr against profit of ₹175.3 cr, H1 FY27
+2. Bills sold to the factor: ₹186.8 cr, Mar 2026
+3. Receivables: ₹577.7 cr, Sep 2026 (₹508.7 cr in Mar)
+4. Operating margin: 25.0%, Q2 FY27
+5. Discounts and returns: 53.8% of contract value, FY26 (46.5% in FY25)
+Strengthens: operating cash catching up with profit; five Ambernath FDA observations closed; Pithampur starting sales; FY27 margin at the guided 24% or more.
+Breaks: factored bills above ₹186.8 cr; overdue bills above ₹89.8 cr (Mar 2026); bank borrowings above ₹398.4 cr (Sep 2026); FY27 margin under 24%.
+Linked entities: General Atlantic (promoter, 27.34%), Advagen, Validus, Arinna (85%), HSBC (factor). Customers and suppliers not named. Peers: Ipca, Ajanta Pharma, Granules.
+Open threads: Early 2027: December quarter results. Jan to Mar 2027: Pithampur start, CFO handover. 31 Mar 2027: ₹67.1 cr of listing money. Mid-2027: annual report. June 2027: research spend. During 2027: New Jersey start. FY28: Pithampur revenue.
