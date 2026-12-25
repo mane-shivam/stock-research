@@ -336,21 +336,21 @@ Breaks: stock and late bills keep growing; margin falls back towards 10.8% (Q4 F
 Linked entities: Pandyan family (parent group); units Mehru, Endoks, Sukrut, Winwin; customers Power Grid, Hitachi Energy, Siemens, GE Vernova T&D, ABB, Hyosung; rivals Trench, Shrihans; peer TARIL. Suppliers not named.
 Open threads: Jan 2027 shareholding filing; Jan to Feb Q3 results and growth guidance review; by Mar Winwin transfer and magnet wire plant; by Apr Sangli audits; May FY27 accounts; Dec 2027 ₹152 cr Endoks battery order.
 
-## TARIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
+## TARIL | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
 
-Why on the list: Transformer maker whose sales rose from ₹1,295 cr (FY24) to ₹2,509 cr (FY26) on grid demand. Only 19% of FY22 to FY26 profit became operating cash; new shares and debt filled the gap.
+Why on the list: Transformer maker whose sales rose from ₹1,295 cr (FY24) to ₹2,509 cr (FY26). Only 19% of FY22 to FY26 profit became operating cash; new shares, customer advances and vendor finance helped fill the gap.
 
 KPIs:
-1. Operating cash: +₹48 cr (H1 FY27); −₹105 cr (FY26)
-2. Borrowings: ₹574 cr, ₹438 cr short-term (Sep 2026)
-3. Bills over six months overdue: ₹238 cr (Mar 2026)
+1. Operating cash: +₹48 cr (H1 FY27) against −₹29 cr a year earlier; −₹105 cr (FY26)
+2. Borrowings: ₹574 cr, ₹438 cr due in a year (Sep 2026)
+3. Bills over six months late: ₹238 cr (Mar 2026)
 4. Operating margin: 17.4% (Q2 FY27)
 5. Order book, company count: ₹7,237 cr (Sep 2026)
 
-Strengthens: old bills collected without new short-term debt; Changodar billing; Moraiya extension started.
-Breaks: FY27 standalone sales miss ₹3,200 cr; debt keeps rising; new share issue; adverse World Bank decision; another bid rejected on capacity.
-Linked entities: Mamtora family (parent group); customers Power Grid, GETCO, RRVPNL, NPCIL; one unnamed buyer is 35.9% of FY26 sales; licensor Fuji Electric; peers CG Power, Siemens Energy India, Hitachi Energy India, Atlanta, Voltamp.
-Open threads: Jan to Feb 2027 Q3 results; by Mar conductor and bushing plants; Apr to Jun Chiyada and tank plants; May FY27 accounts; mid-2027 US order; by Apr 2028 HVDC and Moraiya.
+Strengthens: old bills collected without write-offs; Changodar billing; Moraiya extension started.
+Breaks: second-half sales short of ₹1,888 cr; debt keeps rising; adverse World Bank decision; another bid set aside on capacity; more senior exits.
+Linked entities: Mamtora family; customers Power Grid, GETCO, Megha, Damodar Valley, NPCIL; one unnamed buyer is 35.9% of FY26 sales; licensor Fuji Electric; supplier Jay Bee Laminations; rivals CG Power, Hitachi Energy India, GE Vernova T&D, Siemens Energy India, Voltamp, Atlanta, Kanohar.
+Open threads: Jan to Feb 2027 Q3 results; Apr to Jun Chiyada plants, FY27 accounts; mid-2027 US order; 2027 meeting, auditor term ends; by Apr 2028 HVDC approval.
 
 ## DATAPATTNS | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
 Why on the list: Own-design defence electronics at a 40.4% FY26 margin; only 18% of FY22 to FY26 profit became operating cash because bills fall due after acceptance.
@@ -2835,3 +2835,20 @@ Strengthens: first lignite from Lakhpat; Baitarani coal sold by Mar 2027; regula
 Breaks: lignite below 7 Mt a year; Mata no Madh ends unreplaced; a call on the ₹1,637 cr coal-block guarantees; result per tonne back under ₹771.
 Linked entities: Government of Gujarat (74%), GUVNL, GSECL, GSFS, GIPCL, JK Cement, Goldcrest, NLC India, Coal India, Bukit Asam.
 Open threads: Q3 results about mid-Feb 2027; Baitarani first coal Jan-Mar 2027; GIPCL contract and Valia fuel price 2027; CARE note Sep 2027.
+
+## PACEDIGITK | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Telecom power and BSNL site builder turned battery-storage maker. It books its Maharashtra storage sites as sales when they start and is paid over 12 years, so profit runs far ahead of cash.
+KPIs: 1) Cash from operations −₹549 cr in H1 FY27 (FY26 −₹842 cr). 2) Borrowings ₹1,371 cr, Sep 2026. 3) Customer bills ₹2,177 cr, Sep 2026; ₹388 cr over a year overdue, Mar 2026. 4) Operating margin 19.6% Q2 FY27; guide 16–17%. 5) Containers made 101 in Q2 FY27 against 210 planned.
+Strengthens: MSEDCL rent received; FY27 cash from operations above zero; bills keep falling; outside container sales grow.
+Breaks: damages or a cut in the MSEDCL contract; margin below 14% (Crisil trigger); bond test of 1.33 missed (1.27 in Sep 2026); NTPC Mouda order lapses.
+Linked entities: Lineage Power, BSNL, MSEDCL, SECI, KREDL, NTPC Green, Coal India, G R Infraprojects, RJE Tech, Waaree, HFCL, Bondada, Exicom, IREDA, Crisil.
+Open threads: China rebate ends 1 Jan 2027; last 130 MWh by Jan 2027; 10 GWh and container shop Jan–Mar 2027; two more owned projects and U-Solar Mar 2027; FY27 results May 2027; G R Infra Jul 2027; bond principal Feb 2028.
+
+## GMMPFAUDLR | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Orders are at a record, yet of each ₹100 of FY26 sales ₹11.4 was operating profit and ₹1.5 profit after tax. Weak European units, finance cost and 49% tax take much of the rest.
+KPIs: 1) Operating margin 10.2% in H1 FY27 (13.1% a year earlier). 2) Indian segment margin 9.3% in H1 FY27 (14.2%). 3) Loss at European units about ₹43 cr in H1 FY27. 4) Cash after plant, interest and leases −₹103 cr in H1 FY27; customer advances ₹325 cr. 5) Backlog ₹2,446 cr, Sep 2026.
+Strengthens: Indian margin back near 14%; Germany without a loss in H2 FY27; cash from operations with flat advances; tax near 30%.
+Breaks: FY27 margin under 10%; a new one-off charge; ICRA acting on its 12% margin line; contract provisions (which include foreseeable losses) above ₹55.5 cr.
+Linked entities: HLE Glascoat (Thaletec), Standard Engineering, De Dietrich, Divi's, Sai Life, MSN, Nuclear Power Corporation, Bharat Bijlee.
+Open threads: investor day (early 2027); Poland bays (about Mar 2027); CEO pay vote (Jul to Sep 2027); parent term loans (Sep 2027); overseas loans (20 Aug 2028).
+

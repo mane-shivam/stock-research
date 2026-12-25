@@ -32,9 +32,9 @@
 "checked": ""
 },
 "transformers-and-rectifiers-india": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T23:15Z"
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 6
 },
 "hindustan-aeronautics": {
 "built": "2026-12-25",
@@ -862,5 +862,15 @@
 "built": "2026-12-25",
 "checked": "2026-12-25",
 "errors": 10
+},
+"pace-digitek": {
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 7
+},
+"gmm-pfaudler": {
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 6
 }
 }
