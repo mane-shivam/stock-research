@@ -149,10 +149,10 @@ Open threads: T16, T52.
 
 Log 21 Dec PM: T52 rumour that the PSB bill may go to a standing committee (delay) and the caught-up Supreme Court pension ruling (~Rs 3,520 cr/yr industry, T62) both hit the multiple; PSU Bank index -4.3%, SBIN -2.61%.
 
-From the business file (24 Dec 2026):
-KPIs: 1) Parent operating profit without investment gains ₹28,215 cr, up 15.5% (Q2 FY27). 2) Domestic margin 3.11% (Q2 FY27). 3) Domestic loans over deposits 73.02% (Sep 2026); domestic loans grew by as much as domestic deposits in the year. 4) Low-cost deposit share 38.32% (Sep 2026). 5) Gross bad loans 1.39%; new bad loans ₹5,227 cr (Q2 FY27).
-Breaks: domestic margin below 3% for FY27; low-cost share below 38%; loans 31-90 days late rising past ₹4,801 cr; small-firm bad loans rising past ₹18,977 cr.
-Linked entities: Government of India (55.45%), SBI Life, SBI Cards, SBI Funds, SBI General, Yes Bank (10.78%), LIC, EPFO; peers HDFC Bank, ICICI Bank, PNB, BoB, Canara, Union.
+From the business file (25 Dec 2026):
+KPIs: 1) Parent operating profit without investment gains: ₹28,215 cr (Q2 FY27), up 15.5% on the year and down 4.6% since December 2025 (₹29,583 cr). 2) Domestic loans +16.94% v deposits +11.83% (Sep 2026). 3) Whole-bank margin 2.94%; low-cost deposits 38.32% (Q2 FY27). 4) Credit cost 0.22% (Q2 FY27); guide 0.50%. 5) 31-90 day arrears above ₹5 cr: ₹4,801 cr (Sep 2026) v ₹3,350 cr (Mar 2026).
+Breaks: domestic margin below 3% (3.11% in Q2 FY27); credit cost above 0.50%; loss-rule charge well above the chairman's ₹19,500 cr estimate; more project loans in the process of a later completion date (₹10,458 cr in Sep v ₹5,716 cr in Mar 2026).
+Linked entities: Government of India (55.45%), SBI Life, SBI Cards, SBI Funds, Yes Bank (10.78%), NSE, HDFC Bank, ICICI Bank, Bank of Baroda, Poonawalla Fincorp, HEG Advanced Materials, LIC.
 
 ## INDUSINDBK | 2 | Draft (19 Dec 2026, desk) | last checked 2026-12-19
 
@@ -2844,3 +2844,10 @@ Breaks: FY27 margin under 10%; a new one-off charge; ICRA acting on its 12% marg
 Linked entities: HLE Glascoat (Thaletec), Standard Engineering, De Dietrich, Divi's, Sai Life, MSN, Nuclear Power Corporation, Bharat Bijlee.
 Open threads: investor day (early 2027); Poland bays (about Mar 2027); CEO pay vote (Jul to Sep 2027); parent term loans (Sep 2027); overseas loans (20 Aug 2028).
 
+## SETL | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Sales rose 53% in H1 FY27, yet FY22-26 profit of Rs 290 cr came with minus Rs 20 cr of operating cash. Deposits were then put into GScale (data-centre start-up, no sales by Sep 2026) and GL Hakko.
+KPIs: 1) Bills over six months late: Rs 131.84 cr, 50% of total (Mar 2026). 2) Operating margin 17.3% (Sep 2026 qtr; FY26 15.4%). 3) H1 FY27 operating cash Rs 61.0 cr, with Rs 107.2 cr from supplier credit. 4) GScale sales nil v Rs 250 cr FY27 target. 5) Promoter pledge 21.38% of their shares (Sep 2026).
+Strengthens: late bills fall without large write-offs; named GScale order and paid bill; pledge released; exports reach 7-8%.
+Breaks: margin under 13.5% (Crisil trigger); late bills rise again; debt-funded GScale spending; core FY27 sales well under Rs 1,200 cr.
+Linked entities: S2 Engineering Industry, GScale Energy, GL Hakko/AGI Group, GMM Pfaudler, HLE Glascoat, Laurus, Sai Life, Natco, Hetero, Schneider Electric India.
+Open threads: GScale start due 15 Dec 2026 unconfirmed; power products 15 Jan 2027; Dec quarter results about Feb 2027; swap of 22.2 lakh shares pending; 36-acre plant phase one 1 Apr 2027; Mar 2027 ageing table.
