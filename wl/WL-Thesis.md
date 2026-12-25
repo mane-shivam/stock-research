@@ -2851,3 +2851,32 @@ Strengthens: late bills fall without large write-offs; named GScale order and pa
 Breaks: margin under 13.5% (Crisil trigger); late bills rise again; debt-funded GScale spending; core FY27 sales well under Rs 1,200 cr.
 Linked entities: S2 Engineering Industry, GScale Energy, GL Hakko/AGI Group, GMM Pfaudler, HLE Glascoat, Laurus, Sai Life, Natco, Hetero, Schneider Electric India.
 Open threads: GScale start due 15 Dec 2026 unconfirmed; power products 15 Jan 2027; Dec quarter results about Feb 2027; swap of 22.2 lakh shares pending; 36-acre plant phase one 1 Apr 2027; Mar 2027 ageing table.
+
+## HLEGLAS | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Size has outgrown profit. FY23 to FY26 sales rose ₹421 cr and operating profit ₹3 cr; capital added earned minus 2.9%. Orders are now a record.
+KPIs: 1) Glass-lined margin 5.9% (Sep 2026 quarter; FY26 4.2%). 2) Operating margin 8.9% (H1 FY27; H1 FY26 11.9%). 3) Cash left after plant, interest and leases -₹31 cr (H1 FY27; FY26 +₹63 cr). 4) Stock ₹439.9 cr (Sep 2026). 5) Order book ₹1,087 cr (Sep 2026).
+Strengthens: Stock falls and sales jump by March 2027; Indian glass-lined FY27 sales reach ₹260 to ₹280 cr; Omeras makes a yearly profit; debt under 2.0 times operating profit.
+Breaks: Glass-lined margin stays near 5% as new orders ship; a second half short of cash; ICRA downgrade; write-down of Kinam's ₹152 cr intangible assets.
+Linked entities: Thaletec, Kinam (70%), Omeras; GMM Pfaudler, Standard Engineering, BEW, Anup; Divi's, PI Industries, Laurus, FLC Portals; Clean Max.
+Open threads: December quarter results about Feb 2027; Silvassa line by March 2027; first tunnel panels early to mid 2027; ICRA review about July 2027; auditor term ends 2027 meeting; ₹2,000 cr sales and 15% margin in FY28 (11 of 17 forecasts due were missed).
+
+## VALIANTORG | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Chlorophenol, nitroaniline and PAP maker in the Gogri (Aarti) family. Pharma plants turned from a ₹35.3 cr loss (FY25) to ₹18.2 cr profit (H1 FY27, parent), but 42.85% of FY26 sales went to related parties and H1 FY27 was ₹13.0 cr short of cash.
+KPIs:
+1. Materials as share of sales: 64.2% (Q2 FY27), 57.8% (Q1)
+2. Operating margin: 12.8% (Q2 FY27), 11.9% (FY26)
+3. Owed by Alchemie Speciality and Finechem: ₹48.1 cr (Sep 2026), ₹17.8 cr (Mar)
+4. Parent cash from operations: ₹15.9 cr (H1 FY27)
+5. Sales to buyers other than the four main related ones: ₹178.9 cr (Q2 FY27), ₹163.4 cr (Q1)
+Strengthens: KPI 5 grows; materials fall towards 58%; Alchemie dues paid; PAP approved by outside buyers.
+Breaks: Valiant Laboratories cuts PAP purchases; margin under 8% (Crisil downgrade line); related dues rise again; auditor remark on plant records hardens.
+Linked entities: Aarti Industries (PNCB supplier, customer), Valiant Laboratories (34.26% economic interest), Aarti Pharmalabs (₹15 cr a year plant fee, our reading), Aarti Drugs, Alchemie companies, Meghmani and Sadhana Nitro (PAP).
+Open threads: do related-party figures include GST; why H2 FY26 nitroaniline tonnes doubled at half price; restructuring; investor meeting postponed from 8 Dec 2026.
+
+## VINATIORGA | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Cash from ATBS and IBB pays for newer products that have not paid back. FY23 to FY26 capital rose ₹913 cr, operating profit after depreciation ₹30 cr.
+KPIs: 1) Operating margin 18.5%, Q2 FY27 (30.4% a year ago). 2) Veeral Organics product sales to outsiders ₹10.77 cr, FY26; FY27 guidance ₹75-100 cr in all. 3) Return on closing capital 17.2%, FY26; CARE trigger 15%, own method. 4) Cash after plant ₹95 cr, H1 FY27 (FY26 ₹288 cr). 5) ATBS use 75-80%, May 2026.
+Strengthens: H2 FY27 margin near 27%; commercial MEHQ sales start April 2027; antioxidant duty; second ATBS phase confirmed.
+Breaks: margin stays in the low twenties; MEHQ slips again (called commercial in May 2025); PTBP imports move to new countries; second ₹500 cr begun before Veeral earns cash.
+Linked entities: Suchir Chemicals, Veeral Organics; customers SNF, BASF, Dow, Chemtall, Mitsubishi; suppliers Reliance, Bharat Petroleum; rivals Clean Science, Toagosei, Songwon, Shandong Chengxin.
+Open threads: pollution board refusals of 30 Nov and 2 Dec 2026; Dec quarter results Jan-Feb 2027; antioxidant case 2027; auditor change 2027; FY26 export figure ₹1,309 cr or ₹933 cr.
