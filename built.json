@@ -52,9 +52,9 @@
 "errors": 7
 },
 "sona-comstar": {
-"built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T23:15Z"
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 8
 },
 "hdfc-bank": {
 "built": "2026-12-25",
@@ -66,8 +66,7 @@
 },
 "parag-milk-foods": {
 "built": "2026-12-17",
-"checked": "",
-"wip": "2026-12-24T23:15Z"
+"checked": ""
 },
 "action-construction-equipment": {
 "built": "2026-12-23",
@@ -804,10 +803,9 @@
 "errors": 8
 },
 "ptc-industries": {
-"built": "2026-12-23",
-"checked": "2026-12-23",
-"errors": 12,
-"wip": "2026-12-24T23:15Z"
+"built": "2026-12-25",
+"checked": "2026-12-25",
+"errors": 8
 },
 "nephrocare-health-services": {
 "built": "2026-12-23",

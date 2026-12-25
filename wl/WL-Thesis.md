@@ -381,21 +381,13 @@ Breaks: capex passes ₹800 cr in FY27; borrowings rise well above ₹636 cr (Se
 Linked entities: founding group (24.10% after the sale); customers Bajaj, Maruti, TVS, Yamaha, Suzuki, Cummins, Boeing, Airbus, Safran; units Fitwel, Sansera Sweden, Nichidai Sansera, MMRFIC; peers Happy Forgings, Bharat Forge, Craftsman, Ramkrishna. Suppliers not named.
 Open threads: Jan 2027 shareholding filing; US trade hearing 25 Jan and parts quota; Q3 results; by Mar Nichidai production and loan waiver; May FY27 results; end-2027 ADS building.
 
-## SONACOMS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
-
-Why on the list: Gear and motor maker whose sales grew 66% from FY24 to the 12 months to Sep 2026, helped by a bought rail business and lower-margin motors. Operating profit grew 36%.
-
-KPIs:
-1. Operating margin: 22.5% (Q2 FY27), 23.0% on the company's basis; guided band 23 to 25%
-2. Return on equity: 10.7% (FY26)
-3. Battery-EV revenue, company figure: ₹606 cr (Q2 FY27)
-4. Operating cash: ₹594 cr, 47% from owing suppliers more (H1 FY27)
-5. Receivables over six months overdue: ₹24.7 cr (Mar 2026)
-
-Strengthens: margin rises within the band; DENSO deals close; cash holds without extra supplier credit.
-Breaks: margin band lowered again; H2 sales below ₹3,214 cr; payables unwind and cash drops; DENSO closing fails.
-Linked entities: Aureus Investment (promoter, 27.91%); customers Ford, ClearMotion (NIO cars), Mahindra, Dana, Maruti; partner DENSO; units Comstar, Novelic; peers Bharat Forge, Happy Forgings, Dauch, BorgWarner. Suppliers not named.
-Open threads: by Jan 2027 first DENSO closing; Jan to Feb Q3 results; Feb robotics demonstration; by Mar sales-doubling target; May FY27 accounts; H1 2027 second DENSO venture.
+## SONACOMS | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Sales grew 66% from FY24 to the 12 months to Sep 2026 on a rail purchase and electric motors, but operating profit grew 36%. The margin went from 28.3% to 24.3% in FY26; India Ratings blames rail, which by the file's arithmetic explains only part.
+KPIs: 1. Operating margin 22.5% (Q2 FY27). 2. Return on capital employed 12.8% (FY26). 3. Operating cash 61% of operating profit (FY26), 93% (H1 FY27). 4. BEV revenue ₹606 cr (Q2 FY27). 5. Bills over six months late ₹24.7 cr (Mar 2026).
+Strengthens: margin back above 24%; DENSO deal closes with ₹857.5 cr; second suspension-motor buyer; new rail products approved.
+Breaks: margin below the 23-25% band on the company's basis; supplier credit (₹733 cr) unwinds and cash falls; another large customer cut like FY26's ₹300 cr; ES9 deliveries keep falling (6,413 in Nov 2026).
+Linked entities: Aureus Investment, DENSO, ClearMotion, NIO, Escorts Kubota, Mahindra, Dana, Dauch, Uno Minda, Happy Forgings, Midwest Energy.
+Open threads: DENSO closing by Jan 2027 (filing limit 31 Mar 2027); December quarter results, late Jan or Feb 2027; robotics demonstration Feb 2027; FY27 sales against ₹6,370 cr; auditor rotation 2027; promoter family court case.
 
 ## NORTHARC | tier 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 Why on the list: A non-bank lender with ₹19,003 cr AUM. Its bad-loan ratio is low partly because unsecured loans are written off at 90 days; FY26 write-offs less recoveries were ₹374 cr against ₹171 cr.
@@ -1254,13 +1246,13 @@ Breaks: FY27 group fee rate below 2.72%; share loss in a second quarter; largest
 Linked entities: Medimatter (promoter), Medi Assist Insurance TPA, Paramount TPA, Mayfair, Star Health, SBI General, MIT, HITPA, Vidal, FHPL, MDIndia.
 Open threads: expense-limit panel report 31 Dec 2026; Paramount legal merger (IRDAI clarifications answered, no approval reported); Q3 results Feb 2027; April renewals; tax credit leaves twelve-month profit after Mar 2027; ₹46.5 cr tax case at Supreme Court.
 
-## PTCIL | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
-Why on the list: Profit has moved to the titanium arm Aerolloy (67% of FY26 profit) faster than cash or outside customers have. FY22 to FY26 profit was ₹243 cr while operations used ₹80 cr.
-KPIs: 1. Cash from operations: −₹8.54 cr in H1 FY27. 2. Aerolloy sales to its own parent: 56% in FY26. 3. Group operating margin: 25.1% in Q2 FY27. 4. Unfinished plant: ₹460 cr, Sep 2026. 5. Trac profit: ₹0.03 cr in H1 FY27.
-Strengthens: Airbus, Safran or HAL qualification turning into production orders; a year of positive operating cash; scrap furnace and rolling mill producing.
-Breaks: March 2027 quarter profit well below ₹59.91 cr; 400-tonne contract late past Nov 2027; court ruling for Raheja Leasing (64,800 shares or ₹94.73 cr); more loans to Trac (₹53.45 cr, Sep 2026); bills over a year late above ₹24.66 cr.
-Linked entities: Aerolloy, Trac Precision, Safran, Airbus, BrahMos, HAL, BAE Systems, Blue Origin, Honeywell; peers MIDHANI, Azad Engineering, Howmet.
-Open threads: use of the ₹1,800 cr issue, where ₹621.25 cr is for acquisitions with no target (CRISIL report, Feb 2027); Dec 2026 results; products behind the ₹38.40 cr development asset; new independent director by about 12 Feb 2027; rolling mill, still being installed in Oct 2026.
+## PTCIL | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Profit has moved to the titanium subsidiary Aerolloy faster than cash or outside customers. FY22 to FY26 profit was ₹243.43 cr while operations used ₹79.70 cr; new shares paid for the plant.
+KPIs: (1) cash from operations: −₹68.66 cr FY26, −₹8.54 cr H1 FY27. (2) Aerolloy sales to outsiders ₹76.5 cr of ₹175.27 cr, FY26. (3) Group operating margin 25.1%, Sep-26 quarter. (4) Unfinished plant ₹460.04 cr, Sep-26. (5) Customer bills over a year late ₹24.66 cr, Mar-26.
+Strengthens: HAL, Airbus or second Safran set moves from tests to repeat orders; rolling mill completed; operating cash turns positive.
+Breaks: failed or delayed qualification; March 2027 quarter well below ₹59.91 cr profit; more loans to Trac; a write-off of old bills; Raheja Leasing suit lost (about ₹94.73 cr claimed).
+Linked entities: Aerolloy, Trac; Safran, Airbus, BrahMos, HAL, ISRO, Honeywell, Siemens Energy; AMIC Toho (memorandum); MIDHANI, Azad, Howmet; Fidelity 5.04%.
+Open threads: December shareholding Jan-27; Q3 results and first CRISIL monitoring report by mid-Feb-27; independent director by about 12-Feb-27; BrahMos castings Aug-27; 400 t contract about Nov-27; HAL order Dec-27.
 
 ## NEPHROPLUS | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-23
 Why on the list: India's largest dialysis chain by the study it paid for, with most profit now earned abroad. FY26 margin before group fees: India 6.9%, overseas 44.7%; after fees: parent 14.0%, overseas 33.2% (the file's calculation).
