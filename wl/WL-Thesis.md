@@ -2880,3 +2880,32 @@ Strengthens: H2 FY27 margin near 27%; commercial MEHQ sales start April 2027; an
 Breaks: margin stays in the low twenties; MEHQ slips again (called commercial in May 2025); PTBP imports move to new countries; second ₹500 cr begun before Veeral earns cash.
 Linked entities: Suchir Chemicals, Veeral Organics; customers SNF, BASF, Dow, Chemtall, Mitsubishi; suppliers Reliance, Bharat Petroleum; rivals Clean Science, Toagosei, Songwon, Shandong Chengxin.
 Open threads: pollution board refusals of 30 Nov and 2 Dec 2026; Dec quarter results Jan-Feb 2027; antioxidant case 2027; auditor change 2027; FY26 export figure ₹1,309 cr or ₹933 cr.
+
+## KMEW | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Money goes out before a few contracts pay it back. Operating cash matched profit over FY22-26 (₹227 cr each), but ships and interest left -₹284.5 cr in H1 FY27. Two customers gave about 83% of work done between the order tables of 31 Mar and 6 Nov 2026.
+KPIs: 1) Dredging segment margin after depreciation 50.4%, Q2 FY27. 2) Shipbuilding margin 43.7%, Q2 FY27, against management's 15-30% before subsidy. 3) Cash after ships and interest -₹284.5 cr, H1 FY27. 4) Debt ₹271.8 cr, Sep 2026. 5) FY27 sales: ₹186.2 cr done, ₹461.3 cr needed for +80%.
+Strengthens: River Pearl 48 working at New Mangalore and Paradip; Saphale phase 1 by Feb 2027; bills under 60 days.
+Breaks: dredger idle; green tugs late past Dec 2027; more orders leaving the book unexecuted (Bahrain ₹354 cr, survey vessels ₹30 cr); debt above 1.5x equity.
+Linked entities: Dredging Corporation of India (customer, rival), Inland Waterways Authority, New Mangalore, Paradip, V.O. Chidambaranar, Visakhapatnam, Mumbai ports, Adani Ports (Ocean Sparkle), Echandia, Berg Propulsion.
+Open threads: Q3 results by mid-Feb 2027; two Ganga contracts end May-June 2027; last ₹16.29 cr of the Mangrol claim, in FY27 report; ₹800 cr shipyard dealings limit; first tug hire Dec 2027.
+
+## LUMAXTECH | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: ₹656 crore paid for IAC India earned ₹127 crore in FY26 and tied the group to Mahindra. Cash has lagged: ₹216 crore left in five years against ₹833 crore of purchases.
+KPIs:
+1. Cash left after plant, interest and leases: ₹110 crore, H1 FY27 (₹121 crore, H1 FY26); ₹82 crore, FY26
+2. Operating margin without other income: 13.5%, Sep 2026 quarter
+3. Top two customers: 41.4% of FY26 sales; Mahindra 30%, H1 FY27
+4. Order book: ₹1,879 crore, Sep 2026
+5. Bills overdue up to six months: ₹186 crore, Mar 2026 (₹84 crore, Mar 2025)
+Strengthens: IAC wins a second large carmaker; cash left rises as sales near ₹6,000 crore; Chakan starts by March 2027; return on capital tops 20% (19.6%, FY26).
+Breaks: Mahindra SUV sales fall or it adds a cockpit supplier; overdue bills rise again; Chakan or second Manesar plant is late; a large debt-funded purchase.
+Linked entities: Lumax Industries, Mahindra, Bajaj Auto, Maruti Suzuki, Tata Motors, Alps Alpine, Uno Minda, Motherson, SPR Auto, Bajaj Finance.
+Open threads: December quarter sales, after 40.3% growth a year before (Feb 2027); first Manesar plant's opening date; Mahindra at 82,000 SUVs a month (Mar 2027); bank returns against books (May 2027); second Manesar plant (Oct to Dec 2027); FY28 operating profit target, ₹1,000 crore.
+
+## KARURVYSYA | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Recoveries of old written-off loans fell from 29.5% to 11.6% of pre-tax profit between H1 FY26 and H1 FY27, on management's count, while profit rose 41%. A wider margin took over, part of it from a one-time rise in gold-loan rates.
+KPIs: 1) Margin without one-offs 4.26% (Q2 FY27). 2) Cost of deposits 5.49% (Q2 FY27). 3) Gold loan-to-value 65%, gold 28.8% of loans (Sep 2026). 4) Recoveries ₹82 cr (Q2 FY27). 5) Loans 87.1% of deposits (Sep 2026).
+Strengthens: margin above 4% for FY27; gold loans over 30 days late near 0.08% after November's gold fall (14% by the World Gold Council; press prices give about 11%); new bad loans near ₹123 cr a quarter.
+Breaks: margin below 4%; loan-to-value above 75%; twenty largest depositors above 11.37%; ageing property loans (up 52%) turning bad.
+Linked entities: IFC, Commerzbank, Axio (Amazon), SBI Life, Zurich Kotak General, ICICI fund arm; borrowers Sky Gold, Neogen; peers City Union, South Indian, Federal, CSB.
+Open threads: Q3 results Jan 2027; RBI 3-5 Feb; ICICI approval lapses 10 Feb; FY27 guidance 31 Mar; expected-loss rules 1 Apr; loan-system audit log in FY27 report; new chief executive by Jul 2028.
