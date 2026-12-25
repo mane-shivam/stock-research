@@ -1618,18 +1618,13 @@ Breaks: Lenders invoke pledged shares. Strides goes above the guided 26% of FY27
 Linked entities: Promoters Arun Kumar Pillai and Devicam Capital; customer Strides Pharma Science; subsidiary Synthix; suppliers not named; peers IOL Chemicals and Aarti Drugs.
 Open threads: Mid-January 2027: ibuprofen and Vizag review. Early 2027: Q3 receivables against ₹506 cr. 31 Mar 2027: five US drug filings. Mid-2027: Strides balance and going-concern wording in annual report.
 
-## TATACONSUM | 2 | Draft (from business file 23 Dec 2026, awaiting owner) | last checked 2026-12-24
-Why on the list: Sales tripled from FY17 to FY26 but return on equity did not move, because deals were paid for largely with new shares. It was 7.45% in FY18 and 7.38% in FY26.
-KPIs:
-1. Return on equity: 7.4% (FY26; FY23 7.7%)
-2. India branded margin: 11.14% (Q2 FY27; Q2 FY26 11.49%)
-3. Cash after plant, leases and interest: ₹33 cr (H1 FY27; H1 FY26 −₹93 cr)
-4. Goodwill and other intangibles: 56% of total assets (Sep 2026)
-5. Supplier bills financed by third parties: ₹1,140 cr (Mar 2026; Mar 2025 ₹1,251 cr)
-Strengthens: India branded margin rises toward the 17% goal. FY27 operating cash beats FY26's ₹2,422 cr. Tea sales value grows.
-Breaks: FY27 margin gain misses the guided 50 to 70 basis points. India branded margin falls again. Goodwill is written down beyond FY26's ₹16 cr. Vietnam Plant No. 2 slips past early 2027.
-Linked entities: Tata Sons; Capital Foods (80%), Organic India, Tata Starbucks (joint venture); buyer BigBasket; suppliers Amalgamated Plantations and Kanan Devan Hills; peers Hindustan Unilever, Nestlé India, Britannia.
-Open threads: Early 2027: Q3 results, Vietnam start. About Feb 2027: last 20% of Capital Foods. About May 2027: FY27 results. 2027 annual meeting: auditor vote. Mar 2028: Starbucks at 1,000 stores (505 in Sep 2026).
+## TATACONSUM | 2 | Draft (from business file 25 Dec 2026, awaiting owner) | last checked 2026-12-25
+Why on the list: Sales nearly tripled in nine years to ₹20,290 cr, but return on equity was 7.38% in FY26 against 7.45% in FY18 (low 4.35%), because shares issued and goodwill from bought brands grew the capital too.
+KPIs: 1) India branded margin 11.1% (Q2 FY27; FY24 13.8%). 2) Company operating margin 14.0% (Q2 FY27) against 17% in about three years. 3) Capital Foods + Organic India growth +15% (Q2 FY27) against 25-30%. 4) Tea volume flat, salt +9% (Q2 FY27). 5) Cash left after plant, leases and interest ₹33 cr (H1 FY27); FY26 ₹1,825 cr.
+Strengthens: tea value growing faster than volume; India margin above 13.8%; Vietnam second plant selling.
+Breaks: salt volume falls after the ₹34 pack; a new write-down or funding for Amalgamated Plantations; a high price for the last 20% of Capital Foods; supplier financing (₹1,140 cr) shrinks.
+Linked entities: Tata Sons, Tata Chemicals (salt, 11% of procurement), Hindustan Unilever, Nestlé India, Starbucks, BigBasket, Amalgamated Plantations, Kanan Devan Hills, CCL Products.
+Open threads: Q3 results date; Capital Foods 20% about Feb 2027; revised 2021-22 tax demand; Mahesh Israni retires 31 Jan 2027; auditor vote at the 2027 AGM.
 
 ## CHALET | 2 | Draft (from business file 24 Dec 2026, awaiting owner) | last checked 2026-12-24
 Why on the list: Hotels plus offices grew 18.6% in FY26 and 10.3% in H1 FY27, while flats and a tax credit swing the headline. The ₹3,400–3,600 cr build costs more than operations bring in. The ₹478.5 cr Six Senses Vana deal was agreed after that figure was given.
