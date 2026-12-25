@@ -124,7 +124,7 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-15: G6 sweep: no company items dated 8-15 Dec beyond logged ones; TIMETECHNO 14 Dec BSE filing title: government approval to resume new domestic LPG connections with 10 kg composite cylinders (PDF unread); MTARTECH MOSL Focused Fund at 7.171% (SAST 29(2)); DAC: nothing since 26 Oct AoN (~Rs 2.12 lakh cr).
 
 - 2026-12-19 map build (G6 complete, 13 of 13 names):
-  - DATAPATTNS: MoD 51% of Q2 FY27 revenue; order book ~Rs 1,720 cr + Rs 956 cr under negotiation; triggers: HAL Tejas Mk1A avionics, BrahMos seeker; AMCA consortium with Bharat Forge and BEML.
+  - DATAPATTNS: MoD 51% of Q2 FY27 revenue; order book Rs 1,742 cr (Nov 2026) + Rs 956 cr under negotiation; triggers: HAL Tejas Mk1A avionics, BrahMos seeker; AMCA consortium with Bharat Forge and BEML.
   - APOLLO: buying control of Premier Explosives (CCI, open offer pending); Rs 2,265 cr preferential reported done 11 Dec (T55, unverified); inventory ~369 days.
   - ASTRAMICRO: HAL Rs 1,900 cr Uttam radar order (Q2 FY27); defence book Rs 3,200 cr; Rafael 49% of the Astra Rafael JV; promoter ~6.5%.
   - ZENTEC: FY27 revenue guidance cut to Rs 1,200-1,300 cr from Rs 1,500 cr (TradeBrains 14 Dec, to confirm); order book Rs 1,375.7 cr; ARI debarment lead (T56).
@@ -147,6 +147,8 @@ Seeded 2026-12-07 (first run) from the Watch lines in WL-Master.md. Bellwethers 
 - 2026-12-24 map (PTCIL): Aircraft build rates and Indian defence titanium orders fill Aerolloy's new furnaces, the source of 67% of FY26 profit; gains depend on customer qualification and imported titanium sponge.
 - 2026-12-24 map (KMEW): Port and river dredging and tug tenders set growth: New Mangalore alone is about Rs86 cr a year and Paradip about Rs148 cr with GST from FY28, against FY26 sales of Rs256 cr. One large dredger serves both.
 - 2026-12-24 map (MIDHANI): Indian defence and space orders lift sales (72% and 9% of FY26). Nickel, cobalt and titanium prices work the other way: imported raw material was 21% of sales, on mostly fixed-price contracts.
+- 2026-12-25 map (DATAPATTNS): Defence orders and inspection dates set sales: 10% of a year's sales slipping out cuts profit about Rs44 cr, 16% of FY26. H2 FY27 needs Rs860 cr or more against Rs518 cr a year before. Signed orders (Rs956 cr negotiated) help; late acceptance hurts sales and cash.
+- 2026-12-25 map (GRSE): Navy ship awards and advance payments: five corvettes (Rs 32,000 cr, Nov 2026) add little revenue before FY29, so sales dip after FY27; a fifth less sales is about Rs 175 cr less profit before tax. A P-17B win helps; new advances turn cash, late awards hurt.
 
 ## G7. Autos, forgings, bearings and components
 - Watch: monthly auto sales, US Class 8 truck orders, European car production, EV policy and incentives, rare-earth supply, steel and aluminium prices, EUR/INR.
